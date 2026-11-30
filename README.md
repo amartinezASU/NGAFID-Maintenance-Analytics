@@ -45,8 +45,8 @@ were independently checked against the predictions.
 contains 63 pages, including all 35 figures and 11 tables. Its final appendix
 links to this repository and records the exact analytical-code commit.
 The original full-code PDF is preserved separately in the submission folder.
-Because this repository is private, the instructor needs repository access
-to review its linked code and results.
+This repository is public. The instructor and other readers can view the
+linked code and results without a GitHub account.
 
 ## Where to start
 
