@@ -41,12 +41,12 @@ were independently checked against the predictions.
 
 ## Final report
 
-[Read the final report](docs/NGAFID_Final_Report.pdf). The GitHub-link edition
-contains 63 pages, including all 35 figures and 11 tables. Its final appendix
-links to this repository and records the exact analytical-code commit.
-The original full-code PDF is preserved separately in the submission folder.
-This repository is public. The instructor and other readers can view the
-linked code and results without a GitHub account.
+[Read the final report](docs/Final%20Report.pdf). This is the saved 61-page PDF
+with the completed analysis, pasted figures and tables, corrected contents,
+and the link to the analytical code. It replaces the earlier report PDF.
+Word files and earlier report drafts are kept locally and excluded from Git.
+This repository is public, so the instructor and other readers can view the
+report, code, and results without a GitHub account.
 
 ## Where to start
 
@@ -123,9 +123,10 @@ The main processing sequence was:
 
 For a fresh fit, use a separate clean copy rather than deleting or replacing
 this analysis record. Maintain the original folder layout described in the
-source register. The historical reporting and protection checks refer to course
-documents in the parent `Capstone Project` directory; preserved copies are
-provided under `docs/reproduction_inputs/` for reconstructing that layout.
+source register. Some historical reporting and protection checks refer to course
+documents in the parent `Capstone Project` directory. Those earlier report
+inputs are retained locally and excluded from the published repository; rerunning
+those checks requires the original course documents in that folder layout.
 The earlier notebooks contain local `ROOT` paths that must be adjusted on a
 different computer.
 

@@ -47,3 +47,11 @@ Thumbs.db
 # Tableau recovery files
 *.twbr
 ~*
+
+# Keep report drafts local; publish only the saved final PDF.
+/docs/*.doc
+/docs/*.docx
+/docs/*.pdf
+!/docs/Final Report.pdf
+/docs/NGAFID_Project_Plan_Rough_Draft.md
+/docs/reproduction_inputs/
