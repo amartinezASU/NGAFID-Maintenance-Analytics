@@ -1,0 +1,26 @@
+,data_type
+volt1,float64
+volt2,float64
+amp1,float64
+amp2,float64
+FQtyL,float64
+FQtyR,float64
+E1 FFlow,float64
+E1 OilT,float64
+E1 OilP,float64
+E1 RPM,float64
+E1 CHT1,float64
+E1 CHT2,float64
+E1 CHT3,float64
+E1 CHT4,float64
+E1 EGT1,float64
+E1 EGT2,float64
+E1 EGT3,float64
+E1 EGT4,float64
+OAT,float64
+IAS,float64
+VSpd,float64
+NormAc,float64
+AltMSL,float64
+timestep,int64
+cluster,string

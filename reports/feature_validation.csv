@@ -1,0 +1,7 @@
+flight_id,sensor,check,feature_value,source_value,passed
+1,E1 OilT,n_total,4723.0,4723.0,True
+1,E1 OilT,n_observed,4723.0,4723.0,True
+1,E1 OilT,mean,138.07419648528477,138.07419648528477,True
+1,E1 OilT,std,29.844460419143065,29.844460419143065,True
+1,E1 OilT,min,62.99,62.99,True
+1,E1 OilT,max,172.57,172.57,True

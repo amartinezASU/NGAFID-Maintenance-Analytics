@@ -1,0 +1,56 @@
+{
+  "scope": "Exploratory development-only RQ1 and RQ2 comparisons",
+  "input_sha256": {
+    "data/associations_wide.csv": "1ae0b517fd56b7fff64408b4d25a5b431cb18216cf5da127a13aa6755a68fd75",
+    "data/split_manifest.csv": "446041bf1bb42a6e2dccbffb79b65067f03f7558eb899fbe6040b8b29c16217d",
+    "data/preparation_summary.json": "3989d238f743fb5ec6c90e16d8a99de546c4139f3995fa2cbe507cbed1efd6c2",
+    "reference/development_oof_predictions.csv": "eaf67c638cb2fc199a07c0dab4bf9696383fe9d0d10908a2745e8a1c061c82e6",
+    "reference/fold_metrics.csv": "520e758df28415a19318e65ea2bedc0f062f54526a09dfcdb6e9593b56e78ce1",
+    "reference/cv_summary.csv": "b6554dab9f96ec4c975c4ba593bd9f409cfb45c6ab19dfe7a36ae8cb810be558",
+    "reference/run_metadata.json": "ef9e995a46940d2b474f8b702b23305715052eecf9507f6f4734b632cf7fe841",
+    "paper/NGAFID Maintenance Analytics - Data Viz.docx": "656959bafb5a13747d306771a55ee3a82c0409d8d66a9f7c1790deeff382acd4",
+    "paper/NGAFID Maintenance Analytics - Data Viz.pdf": "1100c6e6d33d11e1708d80158e49ad5002e3f4348cdaec5c5cc571b443228a1e",
+    "paper/EDA.docx": "56fa41ed01a019f0a2a2b07bcf8f4bcc7297099ae48858f1c7ef7aa264b0ce37",
+    "paper/EDA.pdf": "310b7b08aa0969e8682f03977e8f9e55fd5e55338cba85053881399b80f4b7cb",
+    "paper/DAT 490 Methodology (revised).docx": "909250721a9d36e473110462e4a7631e3b271261482ad4618290a93a14acbf36"
+  },
+  "rq1_records": 711,
+  "rq2_records": 710,
+  "estimators_fitted": 240,
+  "holdout_records_fitted_or_scored": 0,
+  "folds_reassigned": false,
+  "imputation": false,
+  "balancing": false,
+  "tuning": false,
+  "model": "Pipeline(steps=[('scale', StandardScaler()),\n                ('classifier', LogisticRegression(max_iter=5000))])",
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0"
+  },
+  "output_sha256": {
+    "cohort_counts.csv": "a98f542a824ee41548b7bfe5fdaf74d6426b576bfa20816e086825b3c3f18cb3",
+    "context_review.csv": "be24611e27ccf39dd1b0e1bea6b5770ea43d7c1cc99f731b851b9c741d49fb76",
+    "fold_metrics.csv": "af6d6c31a17c162bb48644a4dc183fed64386ed2347ad0e72870974e3385bbdf",
+    "length_cutoffs.csv": "c9ea3847bdafe7dcc48b3aafefc8d9787c121114baeb3dc6d445f8a245358f99",
+    "length_group_results.csv": "e277c059398847d182d09f502a8f7942651af47052d1a59cd84c5694dc658b15",
+    "model_summary.csv": "ef9d0ef554bb1cc8157f8254c9a9bd05200f0a2680ed3f76be1798aef4085167",
+    "paired_changes.csv": "0f8ff44fda5e63a0bbf92ece97f02d93cbf3bcbcd5d50751620e2ffcef6016f6",
+    "predictions.csv": "4a879e3045e6a00444d34cf96863dc46bd0eb5c6015046c5ad85ff0ee820974b",
+    "rq1_development_records.csv": "8de6274a1beb26515f1639d4a6e9fa825172a612ce1cb3284dab9c7b4f795d79",
+    "temporal_exclusions.csv": "0a782272e88f2b3cc0f8fa97858f2552a48f29e5499152b142f5c779645b1acb",
+    "temporal_features.csv": "7a2f95e55b9fe345cce1d2283ae1933e210e0e8dafc0313ec979e26f4a7ec264",
+    "temporal_quality.csv": "d7e84ded93d9e06000907c703e5bcc0d8fc5bfc6e92c6d3b2a8688f78c12a9d4",
+    "training_support.csv": "3feb43528783834e0e3b9b7ea29a55bac7c7226ae5f55c20634d354f953c6ef2"
+  },
+  "limitations": [
+    "Unknown aircraft/event overlap; association-level splits only.",
+    "Prior EDA inspected the full source; the reserved test split is unscored, not a guarantee of untouched exploratory information.",
+    "Recording rows are not verified airborne duration.",
+    "Context covariates do not match operating conditions or remove all confounding.",
+    "Oil length groups have small training samples and some validation folds lack one class.",
+    "Length-panel scores pool OOF predictions routed using each fold's training-only boundaries; they are not mean five-fold scores.",
+    "Fold SD is descriptive, not a confidence interval or significance test.",
+    "Classification predicts timing labels, not faults, health or a causal maintenance effect."
+  ]
+}

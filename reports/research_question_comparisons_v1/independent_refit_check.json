@@ -1,0 +1,42 @@
+{
+  "models_replicated": 6,
+  "checks": [
+    {
+      "category": "engine failure/fire/time out",
+      "question": "RQ1",
+      "fold": 1,
+      "validation_records": 61
+    },
+    {
+      "category": "engine failure/fire/time out",
+      "question": "RQ2",
+      "fold": 1,
+      "validation_records": 18
+    },
+    {
+      "category": "oil leak/pressure issue",
+      "question": "RQ1",
+      "fold": 1,
+      "validation_records": 15
+    },
+    {
+      "category": "oil leak/pressure issue",
+      "question": "RQ2",
+      "fold": 1,
+      "validation_records": 3
+    },
+    {
+      "category": "cylinder compression issue",
+      "question": "RQ1",
+      "fold": 1,
+      "validation_records": 64
+    },
+    {
+      "category": "cylinder compression issue",
+      "question": "RQ2",
+      "fold": 1,
+      "validation_records": 26
+    }
+  ],
+  "holdout_fitted_or_scored": 0
+}

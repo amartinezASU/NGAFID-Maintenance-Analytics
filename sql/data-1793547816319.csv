@@ -1,0 +1,1657 @@
+maintenance_label,feature,before_after,candidate_flight_associations,eligible_flight_associations,excluded_flight_associations,undefined_mean_values,missing_quality_records,feature_availability_pct,recorded_reading_completeness_pct
+aircraft start/external issue,AltMSL__mean,before,90,70,20,16,0,77.78,99.38
+aircraft start/external issue,AltMSL__mean,after,88,77,11,5,0,87.5,99.84
+aircraft start/external issue,amp1__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,amp1__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,amp2__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,amp2__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT1__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT1__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT2__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT2__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT3__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT3__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT4__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 CHT4__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT1__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT1__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT2__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT2__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT3__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT3__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT4__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 EGT4__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 FFlow__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 FFlow__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 OilP__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 OilP__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 OilT__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 OilT__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,E1 RPM__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,E1 RPM__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,FQtyL__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,FQtyL__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,FQtyR__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,FQtyR__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,IAS__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,IAS__mean,after,88,88,0,0,0,100,100
+aircraft start/external issue,NormAc__mean,before,90,70,20,6,0,77.78,99.08
+aircraft start/external issue,NormAc__mean,after,88,78,10,4,0,88.64,99.79
+aircraft start/external issue,OAT__mean,before,90,88,2,0,0,97.78,99.99
+aircraft start/external issue,OAT__mean,after,88,88,0,0,0,100,100
+aircraft start/external issue,volt1__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,volt1__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,volt2__mean,before,90,90,0,0,0,100,99.99
+aircraft start/external issue,volt2__mean,after,88,88,0,0,0,100,99.99
+aircraft start/external issue,VSpd__mean,before,90,88,2,0,0,97.78,99.99
+aircraft start/external issue,VSpd__mean,after,88,88,0,0,0,100,100
+baffle bracket loose/damage,AltMSL__mean,before,35,24,11,8,0,68.57,99.33
+baffle bracket loose/damage,AltMSL__mean,after,30,27,3,3,0,90,99.81
+baffle bracket loose/damage,amp1__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,amp1__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,amp2__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,amp2__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 CHT1__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 CHT1__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 CHT2__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 CHT2__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 CHT3__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 CHT3__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 CHT4__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 CHT4__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 EGT1__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 EGT1__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 EGT2__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 EGT2__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 EGT3__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 EGT3__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 EGT4__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 EGT4__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 FFlow__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,E1 FFlow__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 OilP__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,E1 OilP__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 OilT__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,E1 OilT__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,E1 RPM__mean,before,35,35,0,0,0,100,99.98
+baffle bracket loose/damage,E1 RPM__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,FQtyL__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,FQtyL__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,FQtyR__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,FQtyR__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,IAS__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,IAS__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,NormAc__mean,before,35,25,10,3,0,71.43,99.55
+baffle bracket loose/damage,NormAc__mean,after,30,27,3,1,0,90,99.92
+baffle bracket loose/damage,OAT__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,OAT__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,volt1__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,volt1__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,volt2__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,volt2__mean,after,30,30,0,0,0,100,99.99
+baffle bracket loose/damage,VSpd__mean,before,35,35,0,0,0,100,99.99
+baffle bracket loose/damage,VSpd__mean,after,30,30,0,0,0,100,99.99
+baffle crack/damage/loose/miss,AltMSL__mean,before,545,469,76,49,0,86.06,99.77
+baffle crack/damage/loose/miss,AltMSL__mean,after,487,410,77,58,0,84.19,99.82
+baffle crack/damage/loose/miss,amp1__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,amp1__mean,after,487,484,3,0,0,99.38,99.99
+baffle crack/damage/loose/miss,amp2__mean,before,545,539,6,6,0,98.9,98.79
+baffle crack/damage/loose/miss,amp2__mean,after,487,479,8,5,0,98.36,98.69
+baffle crack/damage/loose/miss,E1 CHT1__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 CHT1__mean,after,487,483,4,0,0,99.18,99.98
+baffle crack/damage/loose/miss,E1 CHT2__mean,before,545,539,6,6,0,98.9,98.78
+baffle crack/damage/loose/miss,E1 CHT2__mean,after,487,477,10,5,0,97.95,98.64
+baffle crack/damage/loose/miss,E1 CHT3__mean,before,545,539,6,6,0,98.9,98.78
+baffle crack/damage/loose/miss,E1 CHT3__mean,after,487,477,10,5,0,97.95,98.68
+baffle crack/damage/loose/miss,E1 CHT4__mean,before,545,539,6,6,0,98.9,98.78
+baffle crack/damage/loose/miss,E1 CHT4__mean,after,487,477,10,5,0,97.95,98.68
+baffle crack/damage/loose/miss,E1 EGT1__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 EGT1__mean,after,487,482,5,0,0,98.97,99.98
+baffle crack/damage/loose/miss,E1 EGT2__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 EGT2__mean,after,487,482,5,0,0,98.97,99.98
+baffle crack/damage/loose/miss,E1 EGT3__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 EGT3__mean,after,487,483,4,0,0,99.18,99.98
+baffle crack/damage/loose/miss,E1 EGT4__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 EGT4__mean,after,487,483,4,0,0,99.18,99.98
+baffle crack/damage/loose/miss,E1 FFlow__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 FFlow__mean,after,487,484,3,0,0,99.38,99.98
+baffle crack/damage/loose/miss,E1 OilP__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 OilP__mean,after,487,482,5,0,0,98.97,99.98
+baffle crack/damage/loose/miss,E1 OilT__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 OilT__mean,after,487,482,5,0,0,98.97,99.98
+baffle crack/damage/loose/miss,E1 RPM__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,E1 RPM__mean,after,487,482,5,0,0,98.97,99.98
+baffle crack/damage/loose/miss,FQtyL__mean,before,545,544,1,0,0,99.82,99.99
+baffle crack/damage/loose/miss,FQtyL__mean,after,487,485,2,2,0,99.59,99.98
+baffle crack/damage/loose/miss,FQtyR__mean,before,545,544,1,0,0,99.82,99.99
+baffle crack/damage/loose/miss,FQtyR__mean,after,487,485,2,2,0,99.59,99.98
+baffle crack/damage/loose/miss,IAS__mean,before,545,543,2,0,0,99.63,99.87
+baffle crack/damage/loose/miss,IAS__mean,after,487,485,2,0,0,99.59,99.99
+baffle crack/damage/loose/miss,NormAc__mean,before,545,470,75,28,0,86.24,99.57
+baffle crack/damage/loose/miss,NormAc__mean,after,487,420,67,35,0,86.24,99.89
+baffle crack/damage/loose/miss,OAT__mean,before,545,541,4,0,0,99.27,99.86
+baffle crack/damage/loose/miss,OAT__mean,after,487,477,10,4,0,97.95,99.66
+baffle crack/damage/loose/miss,volt1__mean,before,545,544,1,1,0,99.82,99.98
+baffle crack/damage/loose/miss,volt1__mean,after,487,483,4,0,0,99.18,99.99
+baffle crack/damage/loose/miss,volt2__mean,before,545,539,6,6,0,98.9,98.79
+baffle crack/damage/loose/miss,volt2__mean,after,487,479,8,5,0,98.36,98.69
+baffle crack/damage/loose/miss,VSpd__mean,before,545,541,4,0,0,99.27,99.87
+baffle crack/damage/loose/miss,VSpd__mean,after,487,480,7,0,0,98.56,99.99
+baffle mount loose/damage,AltMSL__mean,before,42,38,4,3,0,90.48,99.89
+baffle mount loose/damage,AltMSL__mean,after,40,31,9,4,0,77.5,99.65
+baffle mount loose/damage,amp1__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,amp1__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,amp2__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,amp2__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,E1 CHT1__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 CHT1__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,E1 CHT2__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 CHT2__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 CHT3__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 CHT3__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 CHT4__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 CHT4__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 EGT1__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 EGT1__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 EGT2__mean,before,42,41,1,0,0,97.62,99.98
+baffle mount loose/damage,E1 EGT2__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 EGT3__mean,before,42,41,1,0,0,97.62,99.98
+baffle mount loose/damage,E1 EGT3__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 EGT4__mean,before,42,41,1,0,0,97.62,99.98
+baffle mount loose/damage,E1 EGT4__mean,after,40,40,0,0,0,100,99.98
+baffle mount loose/damage,E1 FFlow__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 FFlow__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,E1 OilP__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 OilP__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,E1 OilT__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 OilT__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,E1 RPM__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,E1 RPM__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,FQtyL__mean,before,42,42,0,0,0,100,99.99
+baffle mount loose/damage,FQtyL__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,FQtyR__mean,before,42,42,0,0,0,100,99.99
+baffle mount loose/damage,FQtyR__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,IAS__mean,before,42,42,0,0,0,100,99.99
+baffle mount loose/damage,IAS__mean,after,40,40,0,0,0,100,100
+baffle mount loose/damage,NormAc__mean,before,42,39,3,2,0,92.86,99.95
+baffle mount loose/damage,NormAc__mean,after,40,32,8,2,0,80,99.8
+baffle mount loose/damage,OAT__mean,before,42,42,0,0,0,100,99.99
+baffle mount loose/damage,OAT__mean,after,40,40,0,0,0,100,100
+baffle mount loose/damage,volt1__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,volt1__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,volt2__mean,before,42,41,1,0,0,97.62,99.99
+baffle mount loose/damage,volt2__mean,after,40,40,0,0,0,100,99.99
+baffle mount loose/damage,VSpd__mean,before,42,42,0,0,0,100,99.99
+baffle mount loose/damage,VSpd__mean,after,40,40,0,0,0,100,100
+baffle plug need repair/replace,AltMSL__mean,before,465,399,66,35,0,85.81,99.68
+baffle plug need repair/replace,AltMSL__mean,after,417,360,57,35,0,86.33,99.76
+baffle plug need repair/replace,amp1__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,amp1__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,amp2__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,amp2__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 CHT1__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 CHT1__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 CHT2__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 CHT2__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 CHT3__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 CHT3__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 CHT4__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 CHT4__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 EGT1__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 EGT1__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 EGT2__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 EGT2__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 EGT3__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 EGT3__mean,after,417,415,2,1,0,99.52,99.92
+baffle plug need repair/replace,E1 EGT4__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 EGT4__mean,after,417,415,2,1,0,99.52,99.92
+baffle plug need repair/replace,E1 FFlow__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 FFlow__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 OilP__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 OilP__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 OilT__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 OilT__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,E1 RPM__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,E1 RPM__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,FQtyL__mean,before,465,465,0,0,0,100,99.99
+baffle plug need repair/replace,FQtyL__mean,after,417,415,2,0,0,99.52,99.93
+baffle plug need repair/replace,FQtyR__mean,before,465,465,0,0,0,100,99.99
+baffle plug need repair/replace,FQtyR__mean,after,417,415,2,0,0,99.52,99.93
+baffle plug need repair/replace,IAS__mean,before,465,465,0,0,0,100,99.96
+baffle plug need repair/replace,IAS__mean,after,417,417,0,0,0,100,99.99
+baffle plug need repair/replace,NormAc__mean,before,465,410,55,18,0,88.17,99.78
+baffle plug need repair/replace,NormAc__mean,after,417,367,50,25,0,88.01,99.84
+baffle plug need repair/replace,OAT__mean,before,465,464,1,0,0,99.78,99.96
+baffle plug need repair/replace,OAT__mean,after,417,416,1,0,0,99.76,99.98
+baffle plug need repair/replace,volt1__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,volt1__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,volt2__mean,before,465,464,1,1,0,99.78,99.99
+baffle plug need repair/replace,volt2__mean,after,417,415,2,1,0,99.52,99.93
+baffle plug need repair/replace,VSpd__mean,before,465,464,1,0,0,99.78,99.96
+baffle plug need repair/replace,VSpd__mean,after,417,416,1,0,0,99.76,99.98
+baffle rivet loose/miss/damage,AltMSL__mean,before,92,76,16,8,0,82.61,99.76
+baffle rivet loose/miss/damage,AltMSL__mean,after,85,72,13,7,0,84.71,99.89
+baffle rivet loose/miss/damage,amp1__mean,before,92,91,1,0,0,98.91,99.99
+baffle rivet loose/miss/damage,amp1__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,amp2__mean,before,92,91,1,0,0,98.91,99.99
+baffle rivet loose/miss/damage,amp2__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 CHT1__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 CHT1__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 CHT2__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 CHT2__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 CHT3__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 CHT3__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 CHT4__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 CHT4__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 EGT1__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 EGT1__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 EGT2__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 EGT2__mean,after,85,85,0,0,0,100,99.96
+baffle rivet loose/miss/damage,E1 EGT3__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 EGT3__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 EGT4__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 EGT4__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 FFlow__mean,before,92,91,1,0,0,98.91,99.99
+baffle rivet loose/miss/damage,E1 FFlow__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 OilP__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 OilP__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 OilT__mean,before,92,90,2,1,0,97.83,99.98
+baffle rivet loose/miss/damage,E1 OilT__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,E1 RPM__mean,before,92,91,1,0,0,98.91,99.98
+baffle rivet loose/miss/damage,E1 RPM__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,FQtyL__mean,before,92,92,0,0,0,100,99.99
+baffle rivet loose/miss/damage,FQtyL__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,FQtyR__mean,before,92,92,0,0,0,100,99.99
+baffle rivet loose/miss/damage,FQtyR__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,IAS__mean,before,92,92,0,0,0,100,99.73
+baffle rivet loose/miss/damage,IAS__mean,after,85,85,0,0,0,100,99.98
+baffle rivet loose/miss/damage,NormAc__mean,before,92,76,16,5,0,82.61,99.52
+baffle rivet loose/miss/damage,NormAc__mean,after,85,76,9,4,0,89.41,99.92
+baffle rivet loose/miss/damage,OAT__mean,before,92,90,2,0,0,97.83,99.72
+baffle rivet loose/miss/damage,OAT__mean,after,85,85,0,0,0,100,99.98
+baffle rivet loose/miss/damage,volt1__mean,before,92,91,1,0,0,98.91,99.99
+baffle rivet loose/miss/damage,volt1__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,volt2__mean,before,92,91,1,0,0,98.91,99.99
+baffle rivet loose/miss/damage,volt2__mean,after,85,85,0,0,0,100,99.99
+baffle rivet loose/miss/damage,VSpd__mean,before,92,90,2,0,0,97.83,99.72
+baffle rivet loose/miss/damage,VSpd__mean,after,85,85,0,0,0,100,99.98
+baffle screw miss/loose,AltMSL__mean,before,348,313,35,24,0,89.94,99.83
+baffle screw miss/loose,AltMSL__mean,after,325,290,35,22,0,89.23,99.88
+baffle screw miss/loose,amp1__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,amp1__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,amp2__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,amp2__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 CHT1__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 CHT1__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 CHT2__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 CHT2__mean,after,325,321,4,1,0,98.77,99.88
+baffle screw miss/loose,E1 CHT3__mean,before,348,347,1,0,0,99.71,99.98
+baffle screw miss/loose,E1 CHT3__mean,after,325,323,2,1,0,99.38,99.95
+baffle screw miss/loose,E1 CHT4__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 CHT4__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 EGT1__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 EGT1__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 EGT2__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 EGT2__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 EGT3__mean,before,348,348,0,0,0,100,99.98
+baffle screw miss/loose,E1 EGT3__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 EGT4__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 EGT4__mean,after,325,323,2,1,0,99.38,99.98
+baffle screw miss/loose,E1 FFlow__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 FFlow__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 OilP__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 OilP__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 OilT__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 OilT__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,E1 RPM__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,E1 RPM__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,FQtyL__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,FQtyL__mean,after,325,324,1,0,0,99.69,99.99
+baffle screw miss/loose,FQtyR__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,FQtyR__mean,after,325,324,1,0,0,99.69,99.99
+baffle screw miss/loose,IAS__mean,before,348,348,0,0,0,100,99.97
+baffle screw miss/loose,IAS__mean,after,325,325,0,0,0,100,99.98
+baffle screw miss/loose,NormAc__mean,before,348,318,30,14,0,91.38,99.87
+baffle screw miss/loose,NormAc__mean,after,325,297,28,14,0,91.38,99.89
+baffle screw miss/loose,OAT__mean,before,348,346,2,0,0,99.43,99.96
+baffle screw miss/loose,OAT__mean,after,325,324,1,0,0,99.69,99.98
+baffle screw miss/loose,volt1__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,volt1__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,volt2__mean,before,348,348,0,0,0,100,99.99
+baffle screw miss/loose,volt2__mean,after,325,323,2,1,0,99.38,99.99
+baffle screw miss/loose,VSpd__mean,before,348,346,2,0,0,99.43,99.96
+baffle screw miss/loose,VSpd__mean,after,325,324,1,0,0,99.69,99.98
+baffle seal loose/damage,AltMSL__mean,before,336,293,43,25,0,87.2,99.84
+baffle seal loose/damage,AltMSL__mean,after,307,272,35,23,0,88.6,99.83
+baffle seal loose/damage,amp1__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,amp1__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,amp2__mean,before,336,331,5,5,0,98.51,99.05
+baffle seal loose/damage,amp2__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 CHT1__mean,before,336,334,2,0,0,99.4,99.92
+baffle seal loose/damage,E1 CHT1__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 CHT2__mean,before,336,329,7,5,0,97.92,98.98
+baffle seal loose/damage,E1 CHT2__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 CHT3__mean,before,336,331,5,5,0,98.51,99.05
+baffle seal loose/damage,E1 CHT3__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 CHT4__mean,before,336,331,5,5,0,98.51,99.05
+baffle seal loose/damage,E1 CHT4__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 EGT1__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 EGT1__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 EGT2__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 EGT2__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 EGT3__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 EGT3__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 EGT4__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 EGT4__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 FFlow__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 FFlow__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 OilP__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 OilP__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 OilT__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 OilT__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,E1 RPM__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,E1 RPM__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,FQtyL__mean,before,336,336,0,0,0,100,99.99
+baffle seal loose/damage,FQtyL__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,FQtyR__mean,before,336,336,0,0,0,100,99.99
+baffle seal loose/damage,FQtyR__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,IAS__mean,before,336,336,0,0,0,100,99.99
+baffle seal loose/damage,IAS__mean,after,307,307,0,0,0,100,99.97
+baffle seal loose/damage,NormAc__mean,before,336,296,40,18,0,88.1,99.85
+baffle seal loose/damage,NormAc__mean,after,307,276,31,16,0,89.9,99.89
+baffle seal loose/damage,OAT__mean,before,336,334,2,0,0,99.4,99.99
+baffle seal loose/damage,OAT__mean,after,307,306,1,0,0,99.67,99.97
+baffle seal loose/damage,volt1__mean,before,336,335,1,0,0,99.7,99.99
+baffle seal loose/damage,volt1__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,volt2__mean,before,336,331,5,5,0,98.51,99.05
+baffle seal loose/damage,volt2__mean,after,307,307,0,0,0,100,99.99
+baffle seal loose/damage,VSpd__mean,before,336,334,2,0,0,99.4,99.99
+baffle seal loose/damage,VSpd__mean,after,307,306,1,0,0,99.67,99.97
+baffle spring damage,AltMSL__mean,before,79,68,11,8,0,86.08,99.83
+baffle spring damage,AltMSL__mean,after,74,65,9,6,0,87.84,99.23
+baffle spring damage,amp1__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,amp1__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,amp2__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,amp2__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 CHT1__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 CHT1__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 CHT2__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 CHT2__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 CHT3__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 CHT3__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 CHT4__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 CHT4__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 EGT1__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 EGT1__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 EGT2__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 EGT2__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 EGT3__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 EGT3__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 EGT4__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 EGT4__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 FFlow__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 FFlow__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 OilP__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 OilP__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 OilT__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 OilT__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,E1 RPM__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,E1 RPM__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,FQtyL__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,FQtyL__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,FQtyR__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,FQtyR__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,IAS__mean,before,79,79,0,0,0,100,100
+baffle spring damage,IAS__mean,after,74,74,0,0,0,100,99.93
+baffle spring damage,NormAc__mean,before,79,67,12,6,0,84.81,99.75
+baffle spring damage,NormAc__mean,after,74,69,5,3,0,93.24,99.81
+baffle spring damage,OAT__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,OAT__mean,after,74,74,0,0,0,100,99.93
+baffle spring damage,volt1__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,volt1__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,volt2__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,volt2__mean,after,74,74,0,0,0,100,99.99
+baffle spring damage,VSpd__mean,before,79,79,0,0,0,100,99.99
+baffle spring damage,VSpd__mean,after,74,74,0,0,0,100,99.93
+baffle tie/tie rod loose or damage,AltMSL__mean,before,303,259,44,27,0,85.48,99.77
+baffle tie/tie rod loose or damage,AltMSL__mean,after,215,188,27,24,0,87.44,99.88
+baffle tie/tie rod loose or damage,amp1__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,amp1__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,amp2__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,amp2__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT1__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT1__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT2__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT2__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT3__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT3__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT4__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 CHT4__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT1__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT1__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT2__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT2__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT3__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT3__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT4__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 EGT4__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 FFlow__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 FFlow__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 OilP__mean,before,303,302,1,1,0,99.67,99.91
+baffle tie/tie rod loose or damage,E1 OilP__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 OilT__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 OilT__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 RPM__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,E1 RPM__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,FQtyL__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,FQtyL__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,FQtyR__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,FQtyR__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,IAS__mean,before,303,303,0,0,0,100,99.91
+baffle tie/tie rod loose or damage,IAS__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,NormAc__mean,before,303,261,42,15,0,86.14,99.7
+baffle tie/tie rod loose or damage,NormAc__mean,after,215,191,24,15,0,88.84,99.92
+baffle tie/tie rod loose or damage,OAT__mean,before,303,303,0,0,0,100,99.9
+baffle tie/tie rod loose or damage,OAT__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,volt1__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,volt1__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,volt2__mean,before,303,303,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,volt2__mean,after,215,215,0,0,0,100,99.99
+baffle tie/tie rod loose or damage,VSpd__mean,before,303,303,0,0,0,100,99.9
+baffle tie/tie rod loose or damage,VSpd__mean,after,215,215,0,0,0,100,99.99
+cowling miss/loose/damage,AltMSL__mean,before,89,77,12,8,0,86.52,99.83
+cowling miss/loose/damage,AltMSL__mean,after,77,68,9,5,0,88.31,99.83
+cowling miss/loose/damage,amp1__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,amp1__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,amp2__mean,before,89,82,7,7,0,92.13,93.25
+cowling miss/loose/damage,amp2__mean,after,77,72,5,5,0,93.51,92.56
+cowling miss/loose/damage,E1 CHT1__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 CHT1__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 CHT2__mean,before,89,82,7,7,0,92.13,93.25
+cowling miss/loose/damage,E1 CHT2__mean,after,77,72,5,5,0,93.51,92.55
+cowling miss/loose/damage,E1 CHT3__mean,before,89,82,7,7,0,92.13,93.24
+cowling miss/loose/damage,E1 CHT3__mean,after,77,72,5,5,0,93.51,92.56
+cowling miss/loose/damage,E1 CHT4__mean,before,89,82,7,7,0,92.13,93.25
+cowling miss/loose/damage,E1 CHT4__mean,after,77,72,5,5,0,93.51,92.56
+cowling miss/loose/damage,E1 EGT1__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT1__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT2__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT2__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT3__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT3__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT4__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 EGT4__mean,after,77,76,1,0,0,98.7,99.73
+cowling miss/loose/damage,E1 FFlow__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 FFlow__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 OilP__mean,before,89,87,2,2,0,97.75,99.82
+cowling miss/loose/damage,E1 OilP__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 OilT__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 OilT__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,E1 RPM__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,E1 RPM__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,FQtyL__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,FQtyL__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,FQtyR__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,FQtyR__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,IAS__mean,before,89,89,0,0,0,100,99.91
+cowling miss/loose/damage,IAS__mean,after,77,77,0,0,0,100,100
+cowling miss/loose/damage,NormAc__mean,before,89,78,11,7,0,87.64,99.77
+cowling miss/loose/damage,NormAc__mean,after,77,67,10,3,0,87.01,99.85
+cowling miss/loose/damage,OAT__mean,before,89,89,0,0,0,100,99.91
+cowling miss/loose/damage,OAT__mean,after,77,77,0,0,0,100,100
+cowling miss/loose/damage,volt1__mean,before,89,89,0,0,0,100,99.99
+cowling miss/loose/damage,volt1__mean,after,77,77,0,0,0,100,99.99
+cowling miss/loose/damage,volt2__mean,before,89,82,7,7,0,92.13,93.25
+cowling miss/loose/damage,volt2__mean,after,77,72,5,5,0,93.51,92.56
+cowling miss/loose/damage,VSpd__mean,before,89,89,0,0,0,100,99.91
+cowling miss/loose/damage,VSpd__mean,after,77,77,0,0,0,100,100
+cylinder compression issue,AltMSL__mean,before,302,227,75,41,0,75.17,98.29
+cylinder compression issue,AltMSL__mean,after,215,187,28,20,0,86.98,99.86
+cylinder compression issue,amp1__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,amp1__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,amp2__mean,before,302,268,34,34,0,88.74,89.82
+cylinder compression issue,amp2__mean,after,215,185,30,30,0,86.05,85.2
+cylinder compression issue,E1 CHT1__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 CHT1__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 CHT2__mean,before,302,268,34,34,0,88.74,89.82
+cylinder compression issue,E1 CHT2__mean,after,215,185,30,30,0,86.05,85.2
+cylinder compression issue,E1 CHT3__mean,before,302,268,34,34,0,88.74,89.82
+cylinder compression issue,E1 CHT3__mean,after,215,185,30,30,0,86.05,85.2
+cylinder compression issue,E1 CHT4__mean,before,302,268,34,34,0,88.74,89.79
+cylinder compression issue,E1 CHT4__mean,after,215,185,30,30,0,86.05,85.2
+cylinder compression issue,E1 EGT1__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 EGT1__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 EGT2__mean,before,302,300,2,1,0,99.34,99.82
+cylinder compression issue,E1 EGT2__mean,after,215,215,0,0,0,100,99.98
+cylinder compression issue,E1 EGT3__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 EGT3__mean,after,215,215,0,0,0,100,99.96
+cylinder compression issue,E1 EGT4__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 EGT4__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 FFlow__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 FFlow__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 OilP__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 OilP__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 OilT__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 OilT__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,E1 RPM__mean,before,302,301,1,1,0,99.67,99.98
+cylinder compression issue,E1 RPM__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,FQtyL__mean,before,302,300,2,0,0,99.34,99.99
+cylinder compression issue,FQtyL__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,FQtyR__mean,before,302,299,3,0,0,99.01,99.98
+cylinder compression issue,FQtyR__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,IAS__mean,before,302,301,1,0,0,99.67,99.91
+cylinder compression issue,IAS__mean,after,215,215,0,0,0,100,99.92
+cylinder compression issue,NormAc__mean,before,302,238,64,17,0,78.81,99.51
+cylinder compression issue,NormAc__mean,after,215,190,25,10,0,88.37,99.83
+cylinder compression issue,OAT__mean,before,302,296,6,0,0,98.01,99.9
+cylinder compression issue,OAT__mean,after,215,215,0,0,0,100,99.92
+cylinder compression issue,volt1__mean,before,302,301,1,1,0,99.67,99.99
+cylinder compression issue,volt1__mean,after,215,215,0,0,0,100,99.99
+cylinder compression issue,volt2__mean,before,302,268,34,34,0,88.74,89.82
+cylinder compression issue,volt2__mean,after,215,185,30,30,0,86.05,85.2
+cylinder compression issue,VSpd__mean,before,302,297,5,0,0,98.34,99.9
+cylinder compression issue,VSpd__mean,after,215,215,0,0,0,100,99.92
+cylinder crack/fail/need part repair,AltMSL__mean,before,196,170,26,12,0,86.73,99.8
+cylinder crack/fail/need part repair,AltMSL__mean,after,163,144,19,14,0,88.34,99.88
+cylinder crack/fail/need part repair,amp1__mean,before,196,195,1,0,0,99.49,99.99
+cylinder crack/fail/need part repair,amp1__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,amp2__mean,before,196,172,24,23,0,87.76,87.75
+cylinder crack/fail/need part repair,amp2__mean,after,163,143,20,20,0,87.73,89.68
+cylinder crack/fail/need part repair,E1 CHT1__mean,before,196,193,3,0,0,98.47,99.73
+cylinder crack/fail/need part repair,E1 CHT1__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,E1 CHT2__mean,before,196,172,24,23,0,87.76,87.75
+cylinder crack/fail/need part repair,E1 CHT2__mean,after,163,143,20,20,0,87.73,89.68
+cylinder crack/fail/need part repair,E1 CHT3__mean,before,196,172,24,23,0,87.76,87.74
+cylinder crack/fail/need part repair,E1 CHT3__mean,after,163,143,20,20,0,87.73,89.68
+cylinder crack/fail/need part repair,E1 CHT4__mean,before,196,172,24,23,0,87.76,87.75
+cylinder crack/fail/need part repair,E1 CHT4__mean,after,163,143,20,20,0,87.73,89.68
+cylinder crack/fail/need part repair,E1 EGT1__mean,before,196,191,5,0,0,97.45,99.77
+cylinder crack/fail/need part repair,E1 EGT1__mean,after,163,159,4,0,0,97.55,99.47
+cylinder crack/fail/need part repair,E1 EGT2__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 EGT2__mean,after,163,160,3,0,0,98.16,99.42
+cylinder crack/fail/need part repair,E1 EGT3__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 EGT3__mean,after,163,160,3,0,0,98.16,97.6
+cylinder crack/fail/need part repair,E1 EGT4__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 EGT4__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,E1 FFlow__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 FFlow__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,E1 OilP__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 OilP__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,E1 OilT__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 OilT__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,E1 RPM__mean,before,196,195,1,0,0,99.49,99.98
+cylinder crack/fail/need part repair,E1 RPM__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,FQtyL__mean,before,196,196,0,0,0,100,99.99
+cylinder crack/fail/need part repair,FQtyL__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,FQtyR__mean,before,196,196,0,0,0,100,99.99
+cylinder crack/fail/need part repair,FQtyR__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,IAS__mean,before,196,196,0,0,0,100,99.91
+cylinder crack/fail/need part repair,IAS__mean,after,163,163,0,0,0,100,100
+cylinder crack/fail/need part repair,NormAc__mean,before,196,173,23,8,0,88.27,99.75
+cylinder crack/fail/need part repair,NormAc__mean,after,163,146,17,11,0,89.57,99.9
+cylinder crack/fail/need part repair,OAT__mean,before,196,196,0,0,0,100,99.91
+cylinder crack/fail/need part repair,OAT__mean,after,163,163,0,0,0,100,100
+cylinder crack/fail/need part repair,volt1__mean,before,196,195,1,0,0,99.49,99.99
+cylinder crack/fail/need part repair,volt1__mean,after,163,163,0,0,0,100,99.99
+cylinder crack/fail/need part repair,volt2__mean,before,196,172,24,23,0,87.76,87.76
+cylinder crack/fail/need part repair,volt2__mean,after,163,143,20,20,0,87.73,89.68
+cylinder crack/fail/need part repair,VSpd__mean,before,196,196,0,0,0,100,99.91
+cylinder crack/fail/need part repair,VSpd__mean,after,163,163,0,0,0,100,100
+cylinder exhaust valve/stuck valve issue,AltMSL__mean,before,48,36,12,9,0,75,99.52
+cylinder exhaust valve/stuck valve issue,AltMSL__mean,after,30,24,6,3,0,80,99.51
+cylinder exhaust valve/stuck valve issue,amp1__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,amp1__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,amp2__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,amp2__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT1__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT1__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT2__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT2__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT3__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT3__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT4__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 CHT4__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 EGT1__mean,before,48,48,0,0,0,100,99.98
+cylinder exhaust valve/stuck valve issue,E1 EGT1__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 EGT2__mean,before,48,48,0,0,0,100,99.98
+cylinder exhaust valve/stuck valve issue,E1 EGT2__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 EGT3__mean,before,48,48,0,0,0,100,99.98
+cylinder exhaust valve/stuck valve issue,E1 EGT3__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 EGT4__mean,before,48,48,0,0,0,100,99.98
+cylinder exhaust valve/stuck valve issue,E1 EGT4__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 FFlow__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 FFlow__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 OilP__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 OilP__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 OilT__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 OilT__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 RPM__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,E1 RPM__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,FQtyL__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,FQtyL__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,FQtyR__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,FQtyR__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,IAS__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,IAS__mean,after,30,30,0,0,0,100,100
+cylinder exhaust valve/stuck valve issue,NormAc__mean,before,48,34,14,3,0,70.83,99.5
+cylinder exhaust valve/stuck valve issue,NormAc__mean,after,30,25,5,2,0,83.33,99.78
+cylinder exhaust valve/stuck valve issue,OAT__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,OAT__mean,after,30,30,0,0,0,100,100
+cylinder exhaust valve/stuck valve issue,volt1__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,volt1__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,volt2__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,volt2__mean,after,30,30,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,VSpd__mean,before,48,48,0,0,0,100,99.99
+cylinder exhaust valve/stuck valve issue,VSpd__mean,after,30,30,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,AltMSL__mean,before,71,54,17,8,0,76.06,99.62
+cylinder head/exhaust gas temperature issue,AltMSL__mean,after,50,47,3,3,0,94,99.93
+cylinder head/exhaust gas temperature issue,amp1__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,amp1__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,amp2__mean,before,71,62,9,9,0,87.32,80.52
+cylinder head/exhaust gas temperature issue,amp2__mean,after,50,45,5,5,0,90,90.23
+cylinder head/exhaust gas temperature issue,E1 CHT1__mean,before,71,65,6,0,0,91.55,98.57
+cylinder head/exhaust gas temperature issue,E1 CHT1__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 CHT2__mean,before,71,60,11,9,0,84.51,80.5
+cylinder head/exhaust gas temperature issue,E1 CHT2__mean,after,50,45,5,5,0,90,90.23
+cylinder head/exhaust gas temperature issue,E1 CHT3__mean,before,71,62,9,9,0,87.32,80.52
+cylinder head/exhaust gas temperature issue,E1 CHT3__mean,after,50,45,5,5,0,90,90.23
+cylinder head/exhaust gas temperature issue,E1 CHT4__mean,before,71,62,9,9,0,87.32,80.52
+cylinder head/exhaust gas temperature issue,E1 CHT4__mean,after,50,45,5,5,0,90,90.23
+cylinder head/exhaust gas temperature issue,E1 EGT1__mean,before,71,70,1,0,0,98.59,99.82
+cylinder head/exhaust gas temperature issue,E1 EGT1__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT2__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT2__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT3__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT3__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT4__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 EGT4__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 FFlow__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 FFlow__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 OilP__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 OilP__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 OilT__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 OilT__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 RPM__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,E1 RPM__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,FQtyL__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,FQtyL__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,FQtyR__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,FQtyR__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,IAS__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,IAS__mean,after,50,50,0,0,0,100,99.79
+cylinder head/exhaust gas temperature issue,NormAc__mean,before,71,52,19,5,0,73.24,99.58
+cylinder head/exhaust gas temperature issue,NormAc__mean,after,50,47,3,3,0,94,99.72
+cylinder head/exhaust gas temperature issue,OAT__mean,before,71,71,0,0,0,100,100
+cylinder head/exhaust gas temperature issue,OAT__mean,after,50,50,0,0,0,100,99.75
+cylinder head/exhaust gas temperature issue,volt1__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,volt1__mean,after,50,50,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,volt2__mean,before,71,62,9,9,0,87.32,80.52
+cylinder head/exhaust gas temperature issue,volt2__mean,after,50,45,5,5,0,90,90.23
+cylinder head/exhaust gas temperature issue,VSpd__mean,before,71,71,0,0,0,100,99.99
+cylinder head/exhaust gas temperature issue,VSpd__mean,after,50,50,0,0,0,100,99.78
+cylinder/exhaust push rod/tube damage,AltMSL__mean,before,106,77,29,16,0,72.64,99.59
+cylinder/exhaust push rod/tube damage,AltMSL__mean,after,95,83,12,5,0,87.37,99.87
+cylinder/exhaust push rod/tube damage,amp1__mean,before,106,104,2,0,0,98.11,99.99
+cylinder/exhaust push rod/tube damage,amp1__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,amp2__mean,before,106,98,8,7,0,92.45,95.89
+cylinder/exhaust push rod/tube damage,amp2__mean,after,95,89,6,6,0,93.68,89.24
+cylinder/exhaust push rod/tube damage,E1 CHT1__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 CHT1__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 CHT2__mean,before,106,98,8,7,0,92.45,95.88
+cylinder/exhaust push rod/tube damage,E1 CHT2__mean,after,95,89,6,6,0,93.68,89.24
+cylinder/exhaust push rod/tube damage,E1 CHT3__mean,before,106,98,8,7,0,92.45,95.88
+cylinder/exhaust push rod/tube damage,E1 CHT3__mean,after,95,89,6,6,0,93.68,89.24
+cylinder/exhaust push rod/tube damage,E1 CHT4__mean,before,106,98,8,7,0,92.45,95.88
+cylinder/exhaust push rod/tube damage,E1 CHT4__mean,after,95,89,6,6,0,93.68,89.24
+cylinder/exhaust push rod/tube damage,E1 EGT1__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT1__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT2__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT2__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT3__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT3__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT4__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 EGT4__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 FFlow__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 FFlow__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 OilP__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 OilP__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 OilT__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 OilT__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,E1 RPM__mean,before,106,104,2,0,0,98.11,99.98
+cylinder/exhaust push rod/tube damage,E1 RPM__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,FQtyL__mean,before,106,105,1,0,0,99.06,99.99
+cylinder/exhaust push rod/tube damage,FQtyL__mean,after,95,94,1,0,0,98.95,99.99
+cylinder/exhaust push rod/tube damage,FQtyR__mean,before,106,105,1,0,0,99.06,99.99
+cylinder/exhaust push rod/tube damage,FQtyR__mean,after,95,94,1,0,0,98.95,99.99
+cylinder/exhaust push rod/tube damage,IAS__mean,before,106,106,0,0,0,100,99.95
+cylinder/exhaust push rod/tube damage,IAS__mean,after,95,95,0,0,0,100,100
+cylinder/exhaust push rod/tube damage,NormAc__mean,before,106,79,27,12,0,74.53,99.55
+cylinder/exhaust push rod/tube damage,NormAc__mean,after,95,84,11,4,0,88.42,99.91
+cylinder/exhaust push rod/tube damage,OAT__mean,before,106,106,0,0,0,100,99.94
+cylinder/exhaust push rod/tube damage,OAT__mean,after,95,94,1,0,0,98.95,99.99
+cylinder/exhaust push rod/tube damage,volt1__mean,before,106,104,2,0,0,98.11,99.99
+cylinder/exhaust push rod/tube damage,volt1__mean,after,95,94,1,1,0,98.95,99.98
+cylinder/exhaust push rod/tube damage,volt2__mean,before,106,98,8,7,0,92.45,95.89
+cylinder/exhaust push rod/tube damage,volt2__mean,after,95,89,6,6,0,93.68,89.24
+cylinder/exhaust push rod/tube damage,VSpd__mean,before,106,106,0,0,0,100,99.94
+cylinder/exhaust push rod/tube damage,VSpd__mean,after,95,94,1,0,0,98.95,99.99
+drain line/tube damage,AltMSL__mean,before,127,101,26,14,0,79.53,99.61
+drain line/tube damage,AltMSL__mean,after,65,55,10,8,0,84.62,99.86
+drain line/tube damage,amp1__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,amp1__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,amp2__mean,before,127,117,10,10,0,92.13,94.19
+drain line/tube damage,amp2__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,E1 CHT1__mean,before,127,117,10,10,0,92.13,94.18
+drain line/tube damage,E1 CHT1__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,E1 CHT2__mean,before,127,117,10,10,0,92.13,94.18
+drain line/tube damage,E1 CHT2__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,E1 CHT3__mean,before,127,117,10,10,0,92.13,94.18
+drain line/tube damage,E1 CHT3__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,E1 CHT4__mean,before,127,117,10,10,0,92.13,94.18
+drain line/tube damage,E1 CHT4__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,E1 EGT1__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 EGT1__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 EGT2__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 EGT2__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 EGT3__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 EGT3__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 EGT4__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 EGT4__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 FFlow__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 FFlow__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 OilP__mean,before,127,124,3,1,0,97.64,99.96
+drain line/tube damage,E1 OilP__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 OilT__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 OilT__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,E1 RPM__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,E1 RPM__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,FQtyL__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,FQtyL__mean,after,65,65,0,0,0,100,99.98
+drain line/tube damage,FQtyR__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,FQtyR__mean,after,65,65,0,0,0,100,99.98
+drain line/tube damage,IAS__mean,before,127,127,0,0,0,100,99.99
+drain line/tube damage,IAS__mean,after,65,65,0,0,0,100,99.99
+drain line/tube damage,NormAc__mean,before,127,105,22,4,0,82.68,99.77
+drain line/tube damage,NormAc__mean,after,65,57,8,5,0,87.69,99.93
+drain line/tube damage,OAT__mean,before,127,127,0,0,0,100,99.99
+drain line/tube damage,OAT__mean,after,65,65,0,0,0,100,99.99
+drain line/tube damage,volt1__mean,before,127,125,2,0,0,98.43,99.97
+drain line/tube damage,volt1__mean,after,65,61,4,3,0,93.85,99.93
+drain line/tube damage,volt2__mean,before,127,117,10,10,0,92.13,94.19
+drain line/tube damage,volt2__mean,after,65,56,9,8,0,86.15,91.16
+drain line/tube damage,VSpd__mean,before,127,126,1,0,0,99.21,99.99
+drain line/tube damage,VSpd__mean,after,65,65,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,AltMSL__mean,before,99,81,18,10,0,81.82,99.48
+engine crankcase/crankshaft/firewall near repair,AltMSL__mean,after,58,50,8,6,0,86.21,99.74
+engine crankcase/crankshaft/firewall near repair,amp1__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,amp1__mean,after,58,57,1,0,0,98.28,99.99
+engine crankcase/crankshaft/firewall near repair,amp2__mean,before,99,86,13,13,0,86.87,87.49
+engine crankcase/crankshaft/firewall near repair,amp2__mean,after,58,52,6,5,0,89.66,95.44
+engine crankcase/crankshaft/firewall near repair,E1 CHT1__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,E1 CHT1__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 CHT2__mean,before,99,86,13,13,0,86.87,87.49
+engine crankcase/crankshaft/firewall near repair,E1 CHT2__mean,after,58,52,6,5,0,89.66,95.43
+engine crankcase/crankshaft/firewall near repair,E1 CHT3__mean,before,99,86,13,13,0,86.87,87.49
+engine crankcase/crankshaft/firewall near repair,E1 CHT3__mean,after,58,52,6,5,0,89.66,95.43
+engine crankcase/crankshaft/firewall near repair,E1 CHT4__mean,before,99,86,13,13,0,86.87,87.49
+engine crankcase/crankshaft/firewall near repair,E1 CHT4__mean,after,58,52,6,5,0,89.66,95.43
+engine crankcase/crankshaft/firewall near repair,E1 EGT1__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,E1 EGT1__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 EGT2__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,E1 EGT2__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 EGT3__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,E1 EGT3__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 EGT4__mean,before,99,97,2,2,0,97.98,98.5
+engine crankcase/crankshaft/firewall near repair,E1 EGT4__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 FFlow__mean,before,99,99,0,0,0,100,99.96
+engine crankcase/crankshaft/firewall near repair,E1 FFlow__mean,after,58,57,1,0,0,98.28,99.99
+engine crankcase/crankshaft/firewall near repair,E1 OilP__mean,before,99,99,0,0,0,100,99.96
+engine crankcase/crankshaft/firewall near repair,E1 OilP__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 OilT__mean,before,99,99,0,0,0,100,99.96
+engine crankcase/crankshaft/firewall near repair,E1 OilT__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,E1 RPM__mean,before,99,99,0,0,0,100,99.96
+engine crankcase/crankshaft/firewall near repair,E1 RPM__mean,after,58,57,1,0,0,98.28,99.98
+engine crankcase/crankshaft/firewall near repair,FQtyL__mean,before,99,99,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,FQtyL__mean,after,58,58,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,FQtyR__mean,before,99,99,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,FQtyR__mean,after,58,58,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,IAS__mean,before,99,99,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,IAS__mean,after,58,58,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,NormAc__mean,before,99,82,17,6,0,82.83,99.69
+engine crankcase/crankshaft/firewall near repair,NormAc__mean,after,58,49,9,2,0,84.48,99.81
+engine crankcase/crankshaft/firewall near repair,OAT__mean,before,99,98,1,0,0,98.99,99.99
+engine crankcase/crankshaft/firewall near repair,OAT__mean,after,58,58,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,volt1__mean,before,99,99,0,0,0,100,99.99
+engine crankcase/crankshaft/firewall near repair,volt1__mean,after,58,57,1,0,0,98.28,99.99
+engine crankcase/crankshaft/firewall near repair,volt2__mean,before,99,88,11,11,0,88.89,88.98
+engine crankcase/crankshaft/firewall near repair,volt2__mean,after,58,52,6,5,0,89.66,95.44
+engine crankcase/crankshaft/firewall near repair,VSpd__mean,before,99,98,1,0,0,98.99,99.99
+engine crankcase/crankshaft/firewall near repair,VSpd__mean,after,58,58,0,0,0,100,99.99
+engine failure/fire/time out,AltMSL__mean,before,236,215,21,10,0,91.1,99.89
+engine failure/fire/time out,AltMSL__mean,after,221,193,28,17,0,87.33,99.79
+engine failure/fire/time out,amp1__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,amp1__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,amp2__mean,before,236,211,25,25,0,89.41,91.16
+engine failure/fire/time out,amp2__mean,after,221,195,26,26,0,88.24,88.81
+engine failure/fire/time out,E1 CHT1__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 CHT1__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 CHT2__mean,before,236,211,25,25,0,89.41,91.16
+engine failure/fire/time out,E1 CHT2__mean,after,221,194,27,26,0,87.78,88.81
+engine failure/fire/time out,E1 CHT3__mean,before,236,211,25,25,0,89.41,91.16
+engine failure/fire/time out,E1 CHT3__mean,after,221,194,27,26,0,87.78,88.81
+engine failure/fire/time out,E1 CHT4__mean,before,236,211,25,25,0,89.41,91.16
+engine failure/fire/time out,E1 CHT4__mean,after,221,194,27,26,0,87.78,88.81
+engine failure/fire/time out,E1 EGT1__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 EGT1__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 EGT2__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 EGT2__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 EGT3__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 EGT3__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 EGT4__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 EGT4__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 FFlow__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,E1 FFlow__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,E1 OilP__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 OilP__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 OilT__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,E1 OilT__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,E1 RPM__mean,before,236,236,0,0,0,100,99.98
+engine failure/fire/time out,E1 RPM__mean,after,221,220,1,0,0,99.55,99.98
+engine failure/fire/time out,FQtyL__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,FQtyL__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,FQtyR__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,FQtyR__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,IAS__mean,before,236,236,0,0,0,100,99.94
+engine failure/fire/time out,IAS__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,NormAc__mean,before,236,219,17,7,0,92.8,99.85
+engine failure/fire/time out,NormAc__mean,after,221,198,23,8,0,89.59,99.87
+engine failure/fire/time out,OAT__mean,before,236,235,1,0,0,99.58,99.94
+engine failure/fire/time out,OAT__mean,after,221,219,2,0,0,99.1,99.99
+engine failure/fire/time out,volt1__mean,before,236,236,0,0,0,100,99.99
+engine failure/fire/time out,volt1__mean,after,221,221,0,0,0,100,99.99
+engine failure/fire/time out,volt2__mean,before,236,211,25,25,0,89.41,91.17
+engine failure/fire/time out,volt2__mean,after,221,195,26,26,0,88.24,88.81
+engine failure/fire/time out,VSpd__mean,before,236,235,1,0,0,99.58,99.94
+engine failure/fire/time out,VSpd__mean,after,221,219,2,0,0,99.1,99.99
+engine idle/rpm issue,AltMSL__mean,before,150,126,24,14,0,84,99.83
+engine idle/rpm issue,AltMSL__mean,after,127,110,17,11,0,86.61,99.85
+engine idle/rpm issue,amp1__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,amp1__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,amp2__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,amp2__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT1__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT1__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT2__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT2__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT3__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT3__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT4__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 CHT4__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 EGT1__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 EGT1__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 EGT2__mean,before,150,150,0,0,0,100,99.98
+engine idle/rpm issue,E1 EGT2__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 EGT3__mean,before,150,150,0,0,0,100,99.98
+engine idle/rpm issue,E1 EGT3__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 EGT4__mean,before,150,150,0,0,0,100,99.98
+engine idle/rpm issue,E1 EGT4__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 FFlow__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 FFlow__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 OilP__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 OilP__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 OilT__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 OilT__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,E1 RPM__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,E1 RPM__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,FQtyL__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,FQtyL__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,FQtyR__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,FQtyR__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,IAS__mean,before,150,150,0,0,0,100,99.92
+engine idle/rpm issue,IAS__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,NormAc__mean,before,150,127,23,8,0,84.67,99.72
+engine idle/rpm issue,NormAc__mean,after,127,111,16,8,0,87.4,99.88
+engine idle/rpm issue,OAT__mean,before,150,150,0,0,0,100,99.91
+engine idle/rpm issue,OAT__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,volt1__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,volt1__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,volt2__mean,before,150,150,0,0,0,100,99.99
+engine idle/rpm issue,volt2__mean,after,127,127,0,0,0,100,99.99
+engine idle/rpm issue,VSpd__mean,before,150,150,0,0,0,100,99.91
+engine idle/rpm issue,VSpd__mean,after,127,127,0,0,0,100,99.99
+engine need repair/reinstall/clean,AltMSL__mean,before,148,113,35,27,0,76.35,99.66
+engine need repair/reinstall/clean,AltMSL__mean,after,145,102,43,28,0,70.34,99.31
+engine need repair/reinstall/clean,amp1__mean,before,148,146,2,0,0,98.65,99.98
+engine need repair/reinstall/clean,amp1__mean,after,145,144,1,0,0,99.31,99.98
+engine need repair/reinstall/clean,amp2__mean,before,148,130,18,18,0,87.84,86.97
+engine need repair/reinstall/clean,amp2__mean,after,145,130,15,15,0,89.66,91.25
+engine need repair/reinstall/clean,E1 CHT1__mean,before,148,140,8,8,0,94.59,94.95
+engine need repair/reinstall/clean,E1 CHT1__mean,after,145,140,5,5,0,96.55,96.22
+engine need repair/reinstall/clean,E1 CHT2__mean,before,148,129,19,18,0,87.16,86.96
+engine need repair/reinstall/clean,E1 CHT2__mean,after,145,130,15,15,0,89.66,91.23
+engine need repair/reinstall/clean,E1 CHT3__mean,before,148,130,18,18,0,87.84,86.97
+engine need repair/reinstall/clean,E1 CHT3__mean,after,145,130,15,15,0,89.66,91.25
+engine need repair/reinstall/clean,E1 CHT4__mean,before,148,130,18,18,0,87.84,86.97
+engine need repair/reinstall/clean,E1 CHT4__mean,after,145,130,15,15,0,89.66,91.25
+engine need repair/reinstall/clean,E1 EGT1__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 EGT1__mean,after,145,144,1,0,0,99.31,99.98
+engine need repair/reinstall/clean,E1 EGT2__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 EGT2__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,E1 EGT3__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 EGT3__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,E1 EGT4__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 EGT4__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,E1 FFlow__mean,before,148,146,2,0,0,98.65,99.98
+engine need repair/reinstall/clean,E1 FFlow__mean,after,145,144,1,0,0,99.31,99.98
+engine need repair/reinstall/clean,E1 OilP__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 OilP__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,E1 OilT__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 OilT__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,E1 RPM__mean,before,148,146,2,0,0,98.65,99.97
+engine need repair/reinstall/clean,E1 RPM__mean,after,145,144,1,0,0,99.31,99.98
+engine need repair/reinstall/clean,FQtyL__mean,before,148,146,2,0,0,98.65,99.98
+engine need repair/reinstall/clean,FQtyL__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,FQtyR__mean,before,148,146,2,0,0,98.65,99.98
+engine need repair/reinstall/clean,FQtyR__mean,after,145,143,2,0,0,98.62,99.98
+engine need repair/reinstall/clean,IAS__mean,before,148,148,0,0,0,100,99.99
+engine need repair/reinstall/clean,IAS__mean,after,145,145,0,0,0,100,100
+engine need repair/reinstall/clean,NormAc__mean,before,148,118,30,14,0,79.73,99.78
+engine need repair/reinstall/clean,NormAc__mean,after,145,111,34,13,0,76.55,99.79
+engine need repair/reinstall/clean,OAT__mean,before,148,147,1,0,0,99.32,99.99
+engine need repair/reinstall/clean,OAT__mean,after,145,144,1,0,0,99.31,99.99
+engine need repair/reinstall/clean,volt1__mean,before,148,146,2,0,0,98.65,99.98
+engine need repair/reinstall/clean,volt1__mean,after,145,144,1,0,0,99.31,99.98
+engine need repair/reinstall/clean,volt2__mean,before,148,130,18,18,0,87.84,86.97
+engine need repair/reinstall/clean,volt2__mean,after,145,130,15,15,0,89.66,91.25
+engine need repair/reinstall/clean,VSpd__mean,before,148,147,1,0,0,99.32,99.99
+engine need repair/reinstall/clean,VSpd__mean,after,145,144,1,0,0,99.31,99.99
+engine run rough,AltMSL__mean,before,311,271,40,20,0,87.14,99.54
+engine run rough,AltMSL__mean,after,212,182,30,15,0,85.85,99.83
+engine run rough,amp1__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,amp1__mean,after,212,211,1,0,0,99.53,99.99
+engine run rough,amp2__mean,before,311,297,14,13,0,95.5,96.73
+engine run rough,amp2__mean,after,212,206,6,5,0,97.17,98.8
+engine run rough,E1 CHT1__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,E1 CHT1__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 CHT2__mean,before,311,297,14,13,0,95.5,96.73
+engine run rough,E1 CHT2__mean,after,212,206,6,5,0,97.17,98.79
+engine run rough,E1 CHT3__mean,before,311,297,14,13,0,95.5,96.72
+engine run rough,E1 CHT3__mean,after,212,206,6,5,0,97.17,98.79
+engine run rough,E1 CHT4__mean,before,311,297,14,13,0,95.5,96.73
+engine run rough,E1 CHT4__mean,after,212,206,6,5,0,97.17,98.79
+engine run rough,E1 EGT1__mean,before,311,310,1,0,0,99.68,99.98
+engine run rough,E1 EGT1__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 EGT2__mean,before,311,310,1,0,0,99.68,99.98
+engine run rough,E1 EGT2__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 EGT3__mean,before,311,310,1,0,0,99.68,99.98
+engine run rough,E1 EGT3__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 EGT4__mean,before,311,310,1,0,0,99.68,99.98
+engine run rough,E1 EGT4__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 FFlow__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,E1 FFlow__mean,after,212,211,1,0,0,99.53,99.99
+engine run rough,E1 OilP__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,E1 OilP__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 OilT__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,E1 OilT__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,E1 RPM__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,E1 RPM__mean,after,212,211,1,0,0,99.53,99.98
+engine run rough,FQtyL__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,FQtyL__mean,after,212,211,1,0,0,99.53,99.99
+engine run rough,FQtyR__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,FQtyR__mean,after,212,211,1,0,0,99.53,99.99
+engine run rough,IAS__mean,before,311,311,0,0,0,100,100
+engine run rough,IAS__mean,after,212,210,2,0,0,99.06,99.96
+engine run rough,NormAc__mean,before,311,282,29,12,0,90.68,99.88
+engine run rough,NormAc__mean,after,212,190,22,10,0,89.62,99.85
+engine run rough,OAT__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,OAT__mean,after,212,210,2,0,0,99.06,99.96
+engine run rough,volt1__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,volt1__mean,after,212,211,1,0,0,99.53,99.99
+engine run rough,volt2__mean,before,311,297,14,13,0,95.5,96.73
+engine run rough,volt2__mean,after,212,206,6,5,0,97.17,98.8
+engine run rough,VSpd__mean,before,311,310,1,0,0,99.68,99.99
+engine run rough,VSpd__mean,after,212,210,2,0,0,99.06,99.95
+engine seal/tube/bolt loose or damage,AltMSL__mean,before,144,129,15,10,0,89.58,99.79
+engine seal/tube/bolt loose or damage,AltMSL__mean,after,136,115,21,16,0,84.56,99.72
+engine seal/tube/bolt loose or damage,amp1__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,amp1__mean,after,136,132,4,1,0,97.06,99.89
+engine seal/tube/bolt loose or damage,amp2__mean,before,144,129,15,14,0,89.58,89.99
+engine seal/tube/bolt loose or damage,amp2__mean,after,136,124,12,11,0,91.18,95.14
+engine seal/tube/bolt loose or damage,E1 CHT1__mean,before,144,142,2,0,0,98.61,99.98
+engine seal/tube/bolt loose or damage,E1 CHT1__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 CHT2__mean,before,144,129,15,14,0,89.58,89.99
+engine seal/tube/bolt loose or damage,E1 CHT2__mean,after,136,124,12,11,0,91.18,95.14
+engine seal/tube/bolt loose or damage,E1 CHT3__mean,before,144,129,15,14,0,89.58,89.99
+engine seal/tube/bolt loose or damage,E1 CHT3__mean,after,136,124,12,11,0,91.18,95.1
+engine seal/tube/bolt loose or damage,E1 CHT4__mean,before,144,129,15,14,0,89.58,89.99
+engine seal/tube/bolt loose or damage,E1 CHT4__mean,after,136,124,12,11,0,91.18,95.14
+engine seal/tube/bolt loose or damage,E1 EGT1__mean,before,144,142,2,0,0,98.61,99.98
+engine seal/tube/bolt loose or damage,E1 EGT1__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 EGT2__mean,before,144,142,2,0,0,98.61,99.98
+engine seal/tube/bolt loose or damage,E1 EGT2__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 EGT3__mean,before,144,141,3,0,0,97.92,99.76
+engine seal/tube/bolt loose or damage,E1 EGT3__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 EGT4__mean,before,144,142,2,0,0,98.61,99.98
+engine seal/tube/bolt loose or damage,E1 EGT4__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 FFlow__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,E1 FFlow__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 OilP__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,E1 OilP__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 OilT__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,E1 OilT__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,E1 RPM__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,E1 RPM__mean,after,136,131,5,1,0,96.32,99.89
+engine seal/tube/bolt loose or damage,FQtyL__mean,before,144,143,1,0,0,99.31,99.99
+engine seal/tube/bolt loose or damage,FQtyL__mean,after,136,132,4,0,0,97.06,99.89
+engine seal/tube/bolt loose or damage,FQtyR__mean,before,144,143,1,0,0,99.31,99.99
+engine seal/tube/bolt loose or damage,FQtyR__mean,after,136,132,4,0,0,97.06,99.88
+engine seal/tube/bolt loose or damage,IAS__mean,before,144,144,0,0,0,100,99.92
+engine seal/tube/bolt loose or damage,IAS__mean,after,136,134,2,0,0,98.53,99.97
+engine seal/tube/bolt loose or damage,NormAc__mean,before,144,131,13,5,0,90.97,99.82
+engine seal/tube/bolt loose or damage,NormAc__mean,after,136,117,19,10,0,86.03,99.54
+engine seal/tube/bolt loose or damage,OAT__mean,before,144,144,0,0,0,100,99.91
+engine seal/tube/bolt loose or damage,OAT__mean,after,136,134,2,0,0,98.53,99.97
+engine seal/tube/bolt loose or damage,volt1__mean,before,144,142,2,0,0,98.61,99.99
+engine seal/tube/bolt loose or damage,volt1__mean,after,136,132,4,1,0,97.06,99.89
+engine seal/tube/bolt loose or damage,volt2__mean,before,144,129,15,14,0,89.58,89.99
+engine seal/tube/bolt loose or damage,volt2__mean,after,136,124,12,11,0,91.18,95.14
+engine seal/tube/bolt loose or damage,VSpd__mean,before,144,144,0,0,0,100,99.91
+engine seal/tube/bolt loose or damage,VSpd__mean,after,136,134,2,0,0,98.53,99.97
+engine/propeller overspeed or damage,AltMSL__mean,before,137,123,14,7,0,89.78,99.85
+engine/propeller overspeed or damage,AltMSL__mean,after,133,120,13,5,0,90.23,99.82
+engine/propeller overspeed or damage,amp1__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,amp1__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,amp2__mean,before,137,113,24,23,0,82.48,84.23
+engine/propeller overspeed or damage,amp2__mean,after,133,118,15,15,0,88.72,91.78
+engine/propeller overspeed or damage,E1 CHT1__mean,before,137,126,11,10,0,91.97,91.47
+engine/propeller overspeed or damage,E1 CHT1__mean,after,133,123,10,10,0,92.48,92.99
+engine/propeller overspeed or damage,E1 CHT2__mean,before,137,113,24,23,0,82.48,84.23
+engine/propeller overspeed or damage,E1 CHT2__mean,after,133,118,15,15,0,88.72,91.78
+engine/propeller overspeed or damage,E1 CHT3__mean,before,137,113,24,23,0,82.48,84.23
+engine/propeller overspeed or damage,E1 CHT3__mean,after,133,118,15,15,0,88.72,91.75
+engine/propeller overspeed or damage,E1 CHT4__mean,before,137,113,24,23,0,82.48,84.23
+engine/propeller overspeed or damage,E1 CHT4__mean,after,133,118,15,15,0,88.72,91.78
+engine/propeller overspeed or damage,E1 EGT1__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 EGT1__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 EGT2__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 EGT2__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 EGT3__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 EGT3__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 EGT4__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 EGT4__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 FFlow__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 FFlow__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 OilP__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 OilP__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 OilT__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 OilT__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,E1 RPM__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,E1 RPM__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,FQtyL__mean,before,137,136,1,0,0,99.27,99.98
+engine/propeller overspeed or damage,FQtyL__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,FQtyR__mean,before,137,136,1,0,0,99.27,99.98
+engine/propeller overspeed or damage,FQtyR__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,IAS__mean,before,137,137,0,0,0,100,99.97
+engine/propeller overspeed or damage,IAS__mean,after,133,133,0,0,0,100,100
+engine/propeller overspeed or damage,NormAc__mean,before,137,125,12,3,0,91.24,99.86
+engine/propeller overspeed or damage,NormAc__mean,after,133,121,12,3,0,90.98,99.9
+engine/propeller overspeed or damage,OAT__mean,before,137,136,1,0,0,99.27,99.97
+engine/propeller overspeed or damage,OAT__mean,after,133,131,2,0,0,98.5,99.99
+engine/propeller overspeed or damage,volt1__mean,before,137,135,2,0,0,98.54,99.98
+engine/propeller overspeed or damage,volt1__mean,after,133,131,2,0,0,98.5,99.98
+engine/propeller overspeed or damage,volt2__mean,before,137,113,24,23,0,82.48,84.23
+engine/propeller overspeed or damage,volt2__mean,after,133,118,15,15,0,88.72,91.78
+engine/propeller overspeed or damage,VSpd__mean,before,137,136,1,0,0,99.27,99.96
+engine/propeller overspeed or damage,VSpd__mean,after,133,131,2,0,0,98.5,99.99
+induction damage/hardware fail,AltMSL__mean,before,51,40,11,5,0,78.43,99.42
+induction damage/hardware fail,AltMSL__mean,after,50,50,0,0,0,100,99.96
+induction damage/hardware fail,amp1__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,amp1__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,amp2__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,amp2__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 CHT1__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 CHT1__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 CHT2__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 CHT2__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 CHT3__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 CHT3__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 CHT4__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 CHT4__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 EGT1__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 EGT1__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 EGT2__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 EGT2__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 EGT3__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 EGT3__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 EGT4__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 EGT4__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 FFlow__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,E1 FFlow__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 OilP__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 OilP__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 OilT__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 OilT__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,E1 RPM__mean,before,51,51,0,0,0,100,99.98
+induction damage/hardware fail,E1 RPM__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,FQtyL__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,FQtyL__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,FQtyR__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,FQtyR__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,IAS__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,IAS__mean,after,50,50,0,0,0,100,100
+induction damage/hardware fail,NormAc__mean,before,51,41,10,3,0,80.39,99.72
+induction damage/hardware fail,NormAc__mean,after,50,50,0,0,0,100,99.98
+induction damage/hardware fail,OAT__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,OAT__mean,after,50,50,0,0,0,100,100
+induction damage/hardware fail,volt1__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,volt1__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,volt2__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,volt2__mean,after,50,50,0,0,0,100,99.99
+induction damage/hardware fail,VSpd__mean,before,51,51,0,0,0,100,99.99
+induction damage/hardware fail,VSpd__mean,after,50,50,0,0,0,100,100
+intake gasket leak/damage,AltMSL__mean,before,4244,3531,713,432,0,83.2,99.65
+intake gasket leak/damage,AltMSL__mean,after,3622,3147,475,328,0,86.89,99.63
+intake gasket leak/damage,amp1__mean,before,4244,4219,25,1,0,99.41,99.99
+intake gasket leak/damage,amp1__mean,after,3622,3607,15,1,0,99.59,99.97
+intake gasket leak/damage,amp2__mean,before,4244,3788,456,449,0,89.26,91.91
+intake gasket leak/damage,amp2__mean,after,3622,3287,335,331,0,90.75,91.69
+intake gasket leak/damage,E1 CHT1__mean,before,4244,4211,33,14,0,99.22,99.85
+intake gasket leak/damage,E1 CHT1__mean,after,3622,3599,23,11,0,99.36,99.68
+intake gasket leak/damage,E1 CHT2__mean,before,4244,3786,458,449,0,89.21,91.89
+intake gasket leak/damage,E1 CHT2__mean,after,3622,3283,339,331,0,90.64,91.66
+intake gasket leak/damage,E1 CHT3__mean,before,4244,3787,457,449,0,89.23,91.89
+intake gasket leak/damage,E1 CHT3__mean,after,3622,3287,335,331,0,90.75,91.69
+intake gasket leak/damage,E1 CHT4__mean,before,4244,3788,456,449,0,89.26,91.91
+intake gasket leak/damage,E1 CHT4__mean,after,3622,3287,335,331,0,90.75,91.69
+intake gasket leak/damage,E1 EGT1__mean,before,4244,4218,26,1,0,99.39,99.97
+intake gasket leak/damage,E1 EGT1__mean,after,3622,3610,12,1,0,99.67,99.97
+intake gasket leak/damage,E1 EGT2__mean,before,4244,4220,24,1,0,99.43,99.98
+intake gasket leak/damage,E1 EGT2__mean,after,3622,3611,11,1,0,99.7,99.97
+intake gasket leak/damage,E1 EGT3__mean,before,4244,4219,25,1,0,99.41,99.98
+intake gasket leak/damage,E1 EGT3__mean,after,3622,3610,12,1,0,99.67,99.97
+intake gasket leak/damage,E1 EGT4__mean,before,4244,4220,24,1,0,99.43,99.98
+intake gasket leak/damage,E1 EGT4__mean,after,3622,3611,11,1,0,99.7,99.97
+intake gasket leak/damage,E1 FFlow__mean,before,4244,4220,24,1,0,99.43,99.99
+intake gasket leak/damage,E1 FFlow__mean,after,3622,3612,10,1,0,99.72,99.99
+intake gasket leak/damage,E1 OilP__mean,before,4244,4220,24,1,0,99.43,99.98
+intake gasket leak/damage,E1 OilP__mean,after,3622,3609,13,1,0,99.64,99.99
+intake gasket leak/damage,E1 OilT__mean,before,4244,4220,24,1,0,99.43,99.98
+intake gasket leak/damage,E1 OilT__mean,after,3622,3610,12,0,0,99.67,99.99
+intake gasket leak/damage,E1 RPM__mean,before,4244,4220,24,1,0,99.43,99.98
+intake gasket leak/damage,E1 RPM__mean,after,3622,3610,12,1,0,99.67,99.98
+intake gasket leak/damage,FQtyL__mean,before,4244,4221,23,2,0,99.46,99.97
+intake gasket leak/damage,FQtyL__mean,after,3622,3616,6,0,0,99.83,99.99
+intake gasket leak/damage,FQtyR__mean,before,4244,4222,22,1,0,99.48,99.99
+intake gasket leak/damage,FQtyR__mean,after,3622,3614,8,0,0,99.78,99.99
+intake gasket leak/damage,IAS__mean,before,4244,4231,13,0,0,99.69,99.94
+intake gasket leak/damage,IAS__mean,after,3622,3617,5,0,0,99.86,99.95
+intake gasket leak/damage,NormAc__mean,before,4244,3626,618,217,0,85.44,99.69
+intake gasket leak/damage,NormAc__mean,after,3622,3219,403,187,0,88.87,99.82
+intake gasket leak/damage,OAT__mean,before,4244,4203,41,0,0,99.03,99.94
+intake gasket leak/damage,OAT__mean,after,3622,3598,24,0,0,99.34,99.94
+intake gasket leak/damage,volt1__mean,before,4244,4219,25,1,0,99.41,99.99
+intake gasket leak/damage,volt1__mean,after,3622,3611,11,1,0,99.7,99.99
+intake gasket leak/damage,volt2__mean,before,4244,3788,456,449,0,89.26,91.91
+intake gasket leak/damage,volt2__mean,after,3622,3290,332,331,0,90.83,91.71
+intake gasket leak/damage,VSpd__mean,before,4244,4204,40,0,0,99.06,99.94
+intake gasket leak/damage,VSpd__mean,after,3622,3598,24,0,0,99.34,99.94
+intake tube/bolt/seal/boot loose or damage,AltMSL__mean,before,556,465,91,54,0,83.63,99.68
+intake tube/bolt/seal/boot loose or damage,AltMSL__mean,after,491,428,63,41,0,87.17,99.79
+intake tube/bolt/seal/boot loose or damage,amp1__mean,before,556,552,4,0,0,99.28,99.99
+intake tube/bolt/seal/boot loose or damage,amp1__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,amp2__mean,before,556,517,39,37,0,92.99,97.2
+intake tube/bolt/seal/boot loose or damage,amp2__mean,after,491,466,25,25,0,94.91,96.87
+intake tube/bolt/seal/boot loose or damage,E1 CHT1__mean,before,556,547,9,6,0,98.38,99.13
+intake tube/bolt/seal/boot loose or damage,E1 CHT1__mean,after,491,485,6,5,0,98.78,98.93
+intake tube/bolt/seal/boot loose or damage,E1 CHT2__mean,before,556,517,39,37,0,92.99,97.2
+intake tube/bolt/seal/boot loose or damage,E1 CHT2__mean,after,491,466,25,25,0,94.91,96.87
+intake tube/bolt/seal/boot loose or damage,E1 CHT3__mean,before,556,517,39,37,0,92.99,97.2
+intake tube/bolt/seal/boot loose or damage,E1 CHT3__mean,after,491,466,25,25,0,94.91,96.86
+intake tube/bolt/seal/boot loose or damage,E1 CHT4__mean,before,556,517,39,37,0,92.99,97.2
+intake tube/bolt/seal/boot loose or damage,E1 CHT4__mean,after,491,466,25,25,0,94.91,96.87
+intake tube/bolt/seal/boot loose or damage,E1 EGT1__mean,before,556,553,3,0,0,99.46,99.98
+intake tube/bolt/seal/boot loose or damage,E1 EGT1__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 EGT2__mean,before,556,553,3,0,0,99.46,99.98
+intake tube/bolt/seal/boot loose or damage,E1 EGT2__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 EGT3__mean,before,556,553,3,0,0,99.46,99.98
+intake tube/bolt/seal/boot loose or damage,E1 EGT3__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 EGT4__mean,before,556,553,3,0,0,99.46,99.98
+intake tube/bolt/seal/boot loose or damage,E1 EGT4__mean,after,491,489,2,0,0,99.59,99.98
+intake tube/bolt/seal/boot loose or damage,E1 FFlow__mean,before,556,552,4,0,0,99.28,99.98
+intake tube/bolt/seal/boot loose or damage,E1 FFlow__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 OilP__mean,before,556,552,4,0,0,99.28,99.98
+intake tube/bolt/seal/boot loose or damage,E1 OilP__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 OilT__mean,before,556,552,4,0,0,99.28,99.98
+intake tube/bolt/seal/boot loose or damage,E1 OilT__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,E1 RPM__mean,before,556,552,4,0,0,99.28,99.98
+intake tube/bolt/seal/boot loose or damage,E1 RPM__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,FQtyL__mean,before,556,554,2,0,0,99.64,99.99
+intake tube/bolt/seal/boot loose or damage,FQtyL__mean,after,491,490,1,0,0,99.8,99.99
+intake tube/bolt/seal/boot loose or damage,FQtyR__mean,before,556,554,2,0,0,99.64,99.99
+intake tube/bolt/seal/boot loose or damage,FQtyR__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,IAS__mean,before,556,556,0,0,0,100,99.95
+intake tube/bolt/seal/boot loose or damage,IAS__mean,after,491,491,0,0,0,100,99.98
+intake tube/bolt/seal/boot loose or damage,NormAc__mean,before,556,473,83,31,0,85.07,99.76
+intake tube/bolt/seal/boot loose or damage,NormAc__mean,after,491,435,56,23,0,88.59,99.86
+intake tube/bolt/seal/boot loose or damage,OAT__mean,before,556,550,6,0,0,98.92,99.95
+intake tube/bolt/seal/boot loose or damage,OAT__mean,after,491,488,3,0,0,99.39,99.98
+intake tube/bolt/seal/boot loose or damage,volt1__mean,before,556,552,4,0,0,99.28,99.99
+intake tube/bolt/seal/boot loose or damage,volt1__mean,after,491,489,2,0,0,99.59,99.99
+intake tube/bolt/seal/boot loose or damage,volt2__mean,before,556,517,39,37,0,92.99,97.21
+intake tube/bolt/seal/boot loose or damage,volt2__mean,after,491,466,25,25,0,94.91,96.87
+intake tube/bolt/seal/boot loose or damage,VSpd__mean,before,556,550,6,0,0,98.92,99.95
+intake tube/bolt/seal/boot loose or damage,VSpd__mean,after,491,488,3,0,0,99.39,99.98
+magneto failure,AltMSL__mean,before,51,39,12,6,0,76.47,99.67
+magneto failure,AltMSL__mean,after,45,40,5,5,0,88.89,99.91
+magneto failure,amp1__mean,before,51,51,0,0,0,100,99.99
+magneto failure,amp1__mean,after,45,45,0,0,0,100,99.99
+magneto failure,amp2__mean,before,51,51,0,0,0,100,99.99
+magneto failure,amp2__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 CHT1__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 CHT1__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 CHT2__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 CHT2__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 CHT3__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 CHT3__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 CHT4__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 CHT4__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 EGT1__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 EGT1__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 EGT2__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 EGT2__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 EGT3__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 EGT3__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 EGT4__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 EGT4__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 FFlow__mean,before,51,51,0,0,0,100,99.99
+magneto failure,E1 FFlow__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 OilP__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 OilP__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 OilT__mean,before,51,51,0,0,0,100,99.99
+magneto failure,E1 OilT__mean,after,45,45,0,0,0,100,99.99
+magneto failure,E1 RPM__mean,before,51,51,0,0,0,100,99.98
+magneto failure,E1 RPM__mean,after,45,45,0,0,0,100,99.99
+magneto failure,FQtyL__mean,before,51,51,0,0,0,100,99.99
+magneto failure,FQtyL__mean,after,45,45,0,0,0,100,99.99
+magneto failure,FQtyR__mean,before,51,51,0,0,0,100,99.99
+magneto failure,FQtyR__mean,after,45,45,0,0,0,100,99.99
+magneto failure,IAS__mean,before,51,51,0,0,0,100,99.91
+magneto failure,IAS__mean,after,45,45,0,0,0,100,99.97
+magneto failure,NormAc__mean,before,51,41,10,5,0,80.39,99.55
+magneto failure,NormAc__mean,after,45,41,4,2,0,91.11,99.91
+magneto failure,OAT__mean,before,51,51,0,0,0,100,99.91
+magneto failure,OAT__mean,after,45,44,1,0,0,97.78,99.97
+magneto failure,volt1__mean,before,51,51,0,0,0,100,99.99
+magneto failure,volt1__mean,after,45,45,0,0,0,100,99.99
+magneto failure,volt2__mean,before,51,51,0,0,0,100,99.99
+magneto failure,volt2__mean,after,45,45,0,0,0,100,99.99
+magneto failure,VSpd__mean,before,51,51,0,0,0,100,99.91
+magneto failure,VSpd__mean,after,45,44,1,0,0,97.78,99.96
+mixture fail/need adjust,AltMSL__mean,before,17,15,2,2,0,88.24,99.89
+mixture fail/need adjust,AltMSL__mean,after,15,12,3,2,0,80,99.82
+mixture fail/need adjust,amp1__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,amp1__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,amp2__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,amp2__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT1__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT1__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT2__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT2__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT3__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT3__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT4__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 CHT4__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT1__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT1__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT2__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT2__mean,after,15,15,0,0,0,100,99.8
+mixture fail/need adjust,E1 EGT3__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT3__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT4__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 EGT4__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 FFlow__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 FFlow__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 OilP__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 OilP__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 OilT__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 OilT__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,E1 RPM__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,E1 RPM__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,FQtyL__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,FQtyL__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,FQtyR__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,FQtyR__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,IAS__mean,before,17,17,0,0,0,100,100
+mixture fail/need adjust,IAS__mean,after,15,15,0,0,0,100,100
+mixture fail/need adjust,NormAc__mean,before,17,16,1,1,0,94.12,99.93
+mixture fail/need adjust,NormAc__mean,after,15,13,2,1,0,86.67,99.87
+mixture fail/need adjust,OAT__mean,before,17,17,0,0,0,100,100
+mixture fail/need adjust,OAT__mean,after,15,14,1,0,0,93.33,99.99
+mixture fail/need adjust,volt1__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,volt1__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,volt2__mean,before,17,17,0,0,0,100,99.99
+mixture fail/need adjust,volt2__mean,after,15,15,0,0,0,100,99.99
+mixture fail/need adjust,VSpd__mean,before,17,17,0,0,0,100,100
+mixture fail/need adjust,VSpd__mean,after,15,14,1,0,0,93.33,99.99
+oil cooler need maintenance,AltMSL__mean,before,123,106,17,10,0,86.18,99.82
+oil cooler need maintenance,AltMSL__mean,after,110,97,13,9,0,88.18,99.88
+oil cooler need maintenance,amp1__mean,before,123,122,1,0,0,99.19,99.99
+oil cooler need maintenance,amp1__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,amp2__mean,before,123,122,1,0,0,99.19,99.99
+oil cooler need maintenance,amp2__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,E1 CHT1__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 CHT1__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 CHT2__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 CHT2__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 CHT3__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 CHT3__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 CHT4__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 CHT4__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 EGT1__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 EGT1__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 EGT2__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 EGT2__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 EGT3__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 EGT3__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 EGT4__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 EGT4__mean,after,110,109,1,0,0,99.09,99.98
+oil cooler need maintenance,E1 FFlow__mean,before,123,123,0,0,0,100,99.99
+oil cooler need maintenance,E1 FFlow__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,E1 OilP__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 OilP__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,E1 OilT__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 OilT__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,E1 RPM__mean,before,123,123,0,0,0,100,99.98
+oil cooler need maintenance,E1 RPM__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,FQtyL__mean,before,123,123,0,0,0,100,99.99
+oil cooler need maintenance,FQtyL__mean,after,110,110,0,0,0,100,99.99
+oil cooler need maintenance,FQtyR__mean,before,123,123,0,0,0,100,99.99
+oil cooler need maintenance,FQtyR__mean,after,110,110,0,0,0,100,99.99
+oil cooler need maintenance,IAS__mean,before,123,123,0,0,0,100,99.97
+oil cooler need maintenance,IAS__mean,after,110,110,0,0,0,100,100
+oil cooler need maintenance,NormAc__mean,before,123,109,14,4,0,88.62,99.83
+oil cooler need maintenance,NormAc__mean,after,110,97,13,5,0,88.18,99.93
+oil cooler need maintenance,OAT__mean,before,123,123,0,0,0,100,99.97
+oil cooler need maintenance,OAT__mean,after,110,108,2,0,0,98.18,99.99
+oil cooler need maintenance,volt1__mean,before,123,122,1,0,0,99.19,99.99
+oil cooler need maintenance,volt1__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,volt2__mean,before,123,122,1,0,0,99.19,99.99
+oil cooler need maintenance,volt2__mean,after,110,109,1,0,0,99.09,99.99
+oil cooler need maintenance,VSpd__mean,before,123,123,0,0,0,100,99.96
+oil cooler need maintenance,VSpd__mean,after,110,109,1,0,0,99.09,99.99
+oil dipstick/tube need repair,AltMSL__mean,before,20,17,3,3,0,85,99.86
+oil dipstick/tube need repair,AltMSL__mean,after,20,19,1,1,0,95,99.97
+oil dipstick/tube need repair,amp1__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,amp1__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,amp2__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,amp2__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,E1 CHT1__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 CHT1__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 CHT2__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 CHT2__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 CHT3__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 CHT3__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 CHT4__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 CHT4__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 EGT1__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 EGT1__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 EGT2__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 EGT2__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 EGT3__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 EGT3__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 EGT4__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 EGT4__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,E1 FFlow__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 FFlow__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,E1 OilP__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 OilP__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,E1 OilT__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 OilT__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,E1 RPM__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,E1 RPM__mean,after,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,FQtyL__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,FQtyL__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,FQtyR__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,FQtyR__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,IAS__mean,before,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,IAS__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,NormAc__mean,before,20,17,3,1,0,85,99.88
+oil dipstick/tube need repair,NormAc__mean,after,20,19,1,1,0,95,99.97
+oil dipstick/tube need repair,OAT__mean,before,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,OAT__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,volt1__mean,before,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,volt1__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,volt2__mean,before,20,20,0,0,0,100,99.98
+oil dipstick/tube need repair,volt2__mean,after,20,20,0,0,0,100,100
+oil dipstick/tube need repair,VSpd__mean,before,20,20,0,0,0,100,99.99
+oil dipstick/tube need repair,VSpd__mean,after,20,20,0,0,0,100,100
+oil leak/pressure issue,AltMSL__mean,before,53,47,6,5,0,88.68,99.87
+oil leak/pressure issue,AltMSL__mean,after,55,48,7,4,0,87.27,99.92
+oil leak/pressure issue,amp1__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,amp1__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,amp2__mean,before,53,48,5,5,0,90.57,97.29
+oil leak/pressure issue,amp2__mean,after,55,50,5,5,0,90.91,96.03
+oil leak/pressure issue,E1 CHT1__mean,before,53,51,2,1,0,96.23,99.77
+oil leak/pressure issue,E1 CHT1__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 CHT2__mean,before,53,48,5,5,0,90.57,97.29
+oil leak/pressure issue,E1 CHT2__mean,after,55,50,5,5,0,90.91,96.03
+oil leak/pressure issue,E1 CHT3__mean,before,53,48,5,5,0,90.57,97.29
+oil leak/pressure issue,E1 CHT3__mean,after,55,50,5,5,0,90.91,96.03
+oil leak/pressure issue,E1 CHT4__mean,before,53,48,5,5,0,90.57,97.29
+oil leak/pressure issue,E1 CHT4__mean,after,55,50,5,5,0,90.91,96.03
+oil leak/pressure issue,E1 EGT1__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT1__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT2__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT2__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT3__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT3__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 EGT4__mean,before,53,53,0,0,0,100,99.98
+oil leak/pressure issue,E1 EGT4__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 FFlow__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 FFlow__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 OilP__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 OilP__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 OilT__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 OilT__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,E1 RPM__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,E1 RPM__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,FQtyL__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,FQtyL__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,FQtyR__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,FQtyR__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,IAS__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,IAS__mean,after,55,55,0,0,0,100,99.84
+oil leak/pressure issue,NormAc__mean,before,53,47,6,4,0,88.68,99.91
+oil leak/pressure issue,NormAc__mean,after,55,52,3,3,0,94.55,99.81
+oil leak/pressure issue,OAT__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,OAT__mean,after,55,55,0,0,0,100,99.84
+oil leak/pressure issue,volt1__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,volt1__mean,after,55,55,0,0,0,100,99.99
+oil leak/pressure issue,volt2__mean,before,53,48,5,5,0,90.57,97.29
+oil leak/pressure issue,volt2__mean,after,55,50,5,5,0,90.91,96.03
+oil leak/pressure issue,VSpd__mean,before,53,53,0,0,0,100,99.99
+oil leak/pressure issue,VSpd__mean,after,55,55,0,0,0,100,99.84
+oil return line issue,AltMSL__mean,before,37,36,1,1,0,97.3,99.95
+oil return line issue,AltMSL__mean,after,40,33,7,5,0,82.5,99.74
+oil return line issue,amp1__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,amp1__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,amp2__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,amp2__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 CHT1__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 CHT1__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 CHT2__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 CHT2__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 CHT3__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 CHT3__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 CHT4__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 CHT4__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 EGT1__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 EGT1__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 EGT2__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 EGT2__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 EGT3__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 EGT3__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 EGT4__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 EGT4__mean,after,40,39,1,0,0,97.5,99.97
+oil return line issue,E1 FFlow__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,E1 FFlow__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 OilP__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 OilP__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 OilT__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 OilT__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,E1 RPM__mean,before,37,37,0,0,0,100,99.98
+oil return line issue,E1 RPM__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,FQtyL__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,FQtyL__mean,after,40,40,0,0,0,100,99.99
+oil return line issue,FQtyR__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,FQtyR__mean,after,40,40,0,0,0,100,99.99
+oil return line issue,IAS__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,IAS__mean,after,40,40,0,0,0,100,99.99
+oil return line issue,NormAc__mean,before,37,36,1,1,0,97.3,99.98
+oil return line issue,NormAc__mean,after,40,36,4,3,0,90,99.85
+oil return line issue,OAT__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,OAT__mean,after,40,40,0,0,0,100,99.99
+oil return line issue,volt1__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,volt1__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,volt2__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,volt2__mean,after,40,39,1,0,0,97.5,99.98
+oil return line issue,VSpd__mean,before,37,37,0,0,0,100,99.99
+oil return line issue,VSpd__mean,after,40,40,0,0,0,100,99.99
+pilot/in-flight noticed issue,AltMSL__mean,before,317,280,37,20,0,88.33,99.8
+pilot/in-flight noticed issue,AltMSL__mean,after,138,121,17,11,0,87.68,99.8
+pilot/in-flight noticed issue,amp1__mean,before,317,317,0,0,0,100,99.99
+pilot/in-flight noticed issue,amp1__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,amp2__mean,before,317,302,15,15,0,95.27,94.51
+pilot/in-flight noticed issue,amp2__mean,after,138,121,17,15,0,87.68,88.05
+pilot/in-flight noticed issue,E1 CHT1__mean,before,317,311,6,5,0,98.11,99
+pilot/in-flight noticed issue,E1 CHT1__mean,after,138,131,7,5,0,94.93,95.9
+pilot/in-flight noticed issue,E1 CHT2__mean,before,317,301,16,15,0,94.95,94.51
+pilot/in-flight noticed issue,E1 CHT2__mean,after,138,121,17,15,0,87.68,88.05
+pilot/in-flight noticed issue,E1 CHT3__mean,before,317,301,16,15,0,94.95,94.51
+pilot/in-flight noticed issue,E1 CHT3__mean,after,138,121,17,15,0,87.68,88.04
+pilot/in-flight noticed issue,E1 CHT4__mean,before,317,301,16,15,0,94.95,94.51
+pilot/in-flight noticed issue,E1 CHT4__mean,after,138,121,17,15,0,87.68,88.04
+pilot/in-flight noticed issue,E1 EGT1__mean,before,317,316,1,0,0,99.68,99.98
+pilot/in-flight noticed issue,E1 EGT1__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 EGT2__mean,before,317,316,1,0,0,99.68,99.98
+pilot/in-flight noticed issue,E1 EGT2__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 EGT3__mean,before,317,316,1,0,0,99.68,99.98
+pilot/in-flight noticed issue,E1 EGT3__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 EGT4__mean,before,317,316,1,0,0,99.68,99.98
+pilot/in-flight noticed issue,E1 EGT4__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 FFlow__mean,before,317,317,0,0,0,100,99.99
+pilot/in-flight noticed issue,E1 FFlow__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 OilP__mean,before,317,316,1,0,0,99.68,99.99
+pilot/in-flight noticed issue,E1 OilP__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 OilT__mean,before,317,316,1,0,0,99.68,99.99
+pilot/in-flight noticed issue,E1 OilT__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,E1 RPM__mean,before,317,316,1,0,0,99.68,99.99
+pilot/in-flight noticed issue,E1 RPM__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,FQtyL__mean,before,317,317,0,0,0,100,99.99
+pilot/in-flight noticed issue,FQtyL__mean,after,138,137,1,0,0,99.28,99.99
+pilot/in-flight noticed issue,FQtyR__mean,before,317,317,0,0,0,100,99.99
+pilot/in-flight noticed issue,FQtyR__mean,after,138,137,1,0,0,99.28,99.99
+pilot/in-flight noticed issue,IAS__mean,before,317,317,0,0,0,100,99.97
+pilot/in-flight noticed issue,IAS__mean,after,138,138,0,0,0,100,99.99
+pilot/in-flight noticed issue,NormAc__mean,before,317,284,33,8,0,89.59,99.83
+pilot/in-flight noticed issue,NormAc__mean,after,138,122,16,8,0,88.41,99.57
+pilot/in-flight noticed issue,OAT__mean,before,317,316,1,0,0,99.68,99.97
+pilot/in-flight noticed issue,OAT__mean,after,138,137,1,0,0,99.28,99.99
+pilot/in-flight noticed issue,volt1__mean,before,317,317,0,0,0,100,99.99
+pilot/in-flight noticed issue,volt1__mean,after,138,135,3,0,0,97.83,99.98
+pilot/in-flight noticed issue,volt2__mean,before,317,302,15,15,0,95.27,94.51
+pilot/in-flight noticed issue,volt2__mean,after,138,121,17,15,0,87.68,88.05
+pilot/in-flight noticed issue,VSpd__mean,before,317,316,1,0,0,99.68,99.98
+pilot/in-flight noticed issue,VSpd__mean,after,138,137,1,0,0,99.28,99.99
+rocker cover leak/loose/damage,AltMSL__mean,before,2157,1839,318,195,0,85.26,99.54
+rocker cover leak/loose/damage,AltMSL__mean,after,1895,1668,227,139,0,88.02,99.84
+rocker cover leak/loose/damage,amp1__mean,before,2157,2144,13,0,0,99.4,99.99
+rocker cover leak/loose/damage,amp1__mean,after,1895,1886,9,1,0,99.53,99.99
+rocker cover leak/loose/damage,amp2__mean,before,2157,2112,45,43,0,97.91,98.98
+rocker cover leak/loose/damage,amp2__mean,after,1895,1854,41,36,0,97.84,98.4
+rocker cover leak/loose/damage,E1 CHT1__mean,before,2157,2131,26,23,0,98.79,99.47
+rocker cover leak/loose/damage,E1 CHT1__mean,after,1895,1870,25,17,0,98.68,99.22
+rocker cover leak/loose/damage,E1 CHT2__mean,before,2157,2112,45,43,0,97.91,98.98
+rocker cover leak/loose/damage,E1 CHT2__mean,after,1895,1851,44,37,0,97.68,98.37
+rocker cover leak/loose/damage,E1 CHT3__mean,before,2157,2112,45,43,0,97.91,98.98
+rocker cover leak/loose/damage,E1 CHT3__mean,after,1895,1853,42,37,0,97.78,98.4
+rocker cover leak/loose/damage,E1 CHT4__mean,before,2157,2112,45,43,0,97.91,98.98
+rocker cover leak/loose/damage,E1 CHT4__mean,after,1895,1852,43,37,0,97.73,98.38
+rocker cover leak/loose/damage,E1 EGT1__mean,before,2157,2140,17,3,0,99.21,99.87
+rocker cover leak/loose/damage,E1 EGT1__mean,after,1895,1883,12,2,0,99.37,99.98
+rocker cover leak/loose/damage,E1 EGT2__mean,before,2157,2141,16,0,0,99.26,99.95
+rocker cover leak/loose/damage,E1 EGT2__mean,after,1895,1878,17,2,0,99.1,99.78
+rocker cover leak/loose/damage,E1 EGT3__mean,before,2157,2144,13,0,0,99.4,99.98
+rocker cover leak/loose/damage,E1 EGT3__mean,after,1895,1884,11,2,0,99.42,99.98
+rocker cover leak/loose/damage,E1 EGT4__mean,before,2157,2144,13,0,0,99.4,99.98
+rocker cover leak/loose/damage,E1 EGT4__mean,after,1895,1884,11,2,0,99.42,99.98
+rocker cover leak/loose/damage,E1 FFlow__mean,before,2157,2144,13,0,0,99.4,99.99
+rocker cover leak/loose/damage,E1 FFlow__mean,after,1895,1886,9,1,0,99.53,99.99
+rocker cover leak/loose/damage,E1 OilP__mean,before,2157,2144,13,0,0,99.4,99.99
+rocker cover leak/loose/damage,E1 OilP__mean,after,1895,1885,10,2,0,99.47,99.99
+rocker cover leak/loose/damage,E1 OilT__mean,before,2157,2144,13,0,0,99.4,99.99
+rocker cover leak/loose/damage,E1 OilT__mean,after,1895,1885,10,2,0,99.47,99.99
+rocker cover leak/loose/damage,E1 RPM__mean,before,2157,2144,13,0,0,99.4,99.98
+rocker cover leak/loose/damage,E1 RPM__mean,after,1895,1885,10,2,0,99.47,99.99
+rocker cover leak/loose/damage,FQtyL__mean,before,2157,2142,15,0,0,99.3,99.99
+rocker cover leak/loose/damage,FQtyL__mean,after,1895,1887,8,1,0,99.58,99.99
+rocker cover leak/loose/damage,FQtyR__mean,before,2157,2143,14,0,0,99.35,99.99
+rocker cover leak/loose/damage,FQtyR__mean,after,1895,1887,8,1,0,99.58,99.99
+rocker cover leak/loose/damage,IAS__mean,before,2157,2154,3,0,0,99.86,99.94
+rocker cover leak/loose/damage,IAS__mean,after,1895,1889,6,0,0,99.68,99.95
+rocker cover leak/loose/damage,NormAc__mean,before,2157,1880,277,109,0,87.16,99.75
+rocker cover leak/loose/damage,NormAc__mean,after,1895,1712,183,73,0,90.34,99.85
+rocker cover leak/loose/damage,OAT__mean,before,2157,2143,14,0,0,99.35,99.93
+rocker cover leak/loose/damage,OAT__mean,after,1895,1880,15,0,0,99.21,99.95
+rocker cover leak/loose/damage,volt1__mean,before,2157,2144,13,0,0,99.4,99.99
+rocker cover leak/loose/damage,volt1__mean,after,1895,1885,10,1,0,99.47,99.99
+rocker cover leak/loose/damage,volt2__mean,before,2157,2112,45,43,0,97.91,98.98
+rocker cover leak/loose/damage,volt2__mean,after,1895,1854,41,36,0,97.84,98.4
+rocker cover leak/loose/damage,VSpd__mean,before,2157,2145,12,0,0,99.44,99.93
+rocker cover leak/loose/damage,VSpd__mean,after,1895,1878,17,0,0,99.1,99.95
+spark plug need repair/replace,AltMSL__mean,before,15,13,2,0,0,86.67,99.79
+spark plug need repair/replace,AltMSL__mean,after,15,13,2,2,0,86.67,99.92
+spark plug need repair/replace,amp1__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,amp1__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,amp2__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,amp2__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT1__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT1__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT2__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT2__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT3__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT3__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT4__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 CHT4__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 EGT1__mean,before,15,15,0,0,0,100,99.98
+spark plug need repair/replace,E1 EGT1__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 EGT2__mean,before,15,15,0,0,0,100,99.98
+spark plug need repair/replace,E1 EGT2__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 EGT3__mean,before,15,15,0,0,0,100,99.98
+spark plug need repair/replace,E1 EGT3__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 EGT4__mean,before,15,15,0,0,0,100,99.98
+spark plug need repair/replace,E1 EGT4__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 FFlow__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 FFlow__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 OilP__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 OilP__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 OilT__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 OilT__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 RPM__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,E1 RPM__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,FQtyL__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,FQtyL__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,FQtyR__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,FQtyR__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,IAS__mean,before,15,15,0,0,0,100,100
+spark plug need repair/replace,IAS__mean,after,15,15,0,0,0,100,100
+spark plug need repair/replace,NormAc__mean,before,15,14,1,0,0,93.33,99.9
+spark plug need repair/replace,NormAc__mean,after,15,13,2,2,0,86.67,99.92
+spark plug need repair/replace,OAT__mean,before,15,15,0,0,0,100,100
+spark plug need repair/replace,OAT__mean,after,15,15,0,0,0,100,100
+spark plug need repair/replace,volt1__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,volt1__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,volt2__mean,before,15,15,0,0,0,100,99.99
+spark plug need repair/replace,volt2__mean,after,15,15,0,0,0,100,99.99
+spark plug need repair/replace,VSpd__mean,before,15,15,0,0,0,100,100
+spark plug need repair/replace,VSpd__mean,after,15,15,0,0,0,100,100

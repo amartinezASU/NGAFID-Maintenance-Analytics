@@ -1,0 +1,59 @@
+{
+  "scope": "Development-only, separate-category summary-sensor benchmark; not duration/context adjusted.",
+  "input_sha256": {
+    "associations_wide.csv": "1ae0b517fd56b7fff64408b4d25a5b431cb18216cf5da127a13aa6755a68fd75",
+    "split_manifest.csv": "446041bf1bb42a6e2dccbffb79b65067f03f7558eb899fbe6040b8b29c16217d",
+    "preparation_summary.json": "3989d238f743fb5ec6c90e16d8a99de546c4139f3995fa2cbe507cbed1efd6c2"
+  },
+  "counts": {
+    "development_candidates": 863,
+    "development_eligible": 861,
+    "holdout_candidates_reserved": 219,
+    "holdout_eligible_reserved": 219,
+    "holdout_rows_fitted_or_scored": 0
+  },
+  "predictors": [
+    "E1 RPM__mean",
+    "E1 RPM__std",
+    "E1 RPM__min",
+    "E1 RPM__max",
+    "E1 OilP__mean",
+    "E1 OilP__std",
+    "E1 OilP__min",
+    "E1 OilP__max",
+    "E1 OilT__mean",
+    "E1 OilT__std",
+    "E1 OilT__min",
+    "E1 OilT__max",
+    "E1 FFlow__mean",
+    "E1 FFlow__std",
+    "E1 FFlow__min",
+    "E1 FFlow__max"
+  ],
+  "target": "1 before maintenance; 0 after maintenance",
+  "seed": 42,
+  "folds": 5,
+  "models": {
+    "majority_class": "DummyClassifier(strategy='most_frequent')",
+    "logistic_regression": "Pipeline(steps=[('scale', StandardScaler()),\n                ('classifier', LogisticRegression(max_iter=5000))])"
+  },
+  "threshold": "Default classifier predict decision rule; no threshold tuning.",
+  "cross_validation_estimators_fitted": 30,
+  "final_models_fitted": 0,
+  "imputation": false,
+  "balancing": false,
+  "hyperparameter_tuning": false,
+  "holdout_scored": false,
+  "versions": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "limitations": [
+    "Association-level CV does not establish aircraft/event independence or chronological generalization.",
+    "Prior EDA used the full dataset; this is exploratory development evidence.",
+    "Fold standard deviations are descriptive, not confidence intervals or significance tests.",
+    "Pooled out-of-fold scores and mean fold scores are different summaries; neither scores a final single fitted model.",
+    "Timing classification is not fault diagnosis, causation, or a healthy/unhealthy classification."
+  ]
+}

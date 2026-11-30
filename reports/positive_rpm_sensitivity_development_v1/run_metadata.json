@@ -1,0 +1,63 @@
+{
+  "scope": "Same positive-RPM validation IDs and frozen folds; original full-training predictions versus positive-only training.",
+  "input_sha256": {
+    "data/associations_wide.csv": "1ae0b517fd56b7fff64408b4d25a5b431cb18216cf5da127a13aa6755a68fd75",
+    "data/split_manifest.csv": "446041bf1bb42a6e2dccbffb79b65067f03f7558eb899fbe6040b8b29c16217d",
+    "data/preparation_summary.json": "3989d238f743fb5ec6c90e16d8a99de546c4139f3995fa2cbe507cbed1efd6c2",
+    "reference/development_oof_predictions.csv": "eaf67c638cb2fc199a07c0dab4bf9696383fe9d0d10908a2745e8a1c061c82e6",
+    "reference/fold_metrics.csv": "520e758df28415a19318e65ea2bedc0f062f54526a09dfcdb6e9593b56e78ce1",
+    "reference/cv_summary.csv": "b6554dab9f96ec4c975c4ba593bd9f409cfb45c6ab19dfe7a36ae8cb810be558",
+    "reference/run_metadata.json": "ef9e995a46940d2b474f8b702b23305715052eecf9507f6f4734b632cf7fe841"
+  },
+  "counts": {
+    "development_candidates": 863,
+    "development_eligible": 861,
+    "holdout_candidates_reserved": 219,
+    "holdout_eligible_reserved": 219,
+    "holdout_rows_fitted_or_scored": 0,
+    "positive_rpm_development_eligible": 722,
+    "not_in_positive_rpm_sensitivity": 139
+  },
+  "folds": 5,
+  "predictors": [
+    "E1 RPM__mean",
+    "E1 RPM__std",
+    "E1 RPM__min",
+    "E1 RPM__max",
+    "E1 OilP__mean",
+    "E1 OilP__std",
+    "E1 OilP__min",
+    "E1 OilP__max",
+    "E1 OilT__mean",
+    "E1 OilT__std",
+    "E1 OilT__min",
+    "E1 OilT__max",
+    "E1 FFlow__mean",
+    "E1 FFlow__std",
+    "E1 FFlow__min",
+    "E1 FFlow__max"
+  ],
+  "models": {
+    "majority_class": "DummyClassifier(strategy='most_frequent')",
+    "logistic_regression": "Pipeline(steps=[('scale', StandardScaler()),\n                ('classifier', LogisticRegression(max_iter=5000))])"
+  },
+  "new_cv_estimators_fitted": 30,
+  "original_predictions_reused": true,
+  "folds_reassigned": false,
+  "holdout_scored": false,
+  "balancing": false,
+  "imputation": false,
+  "hyperparameter_tuning": false,
+  "versions": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "limitations": [
+    "Both columns score the same positive-RPM validation population; do not directly compare their numbers with full-population CV scores as if populations were identical.",
+    "Changed training size and composition can both affect results. This is not a causal test of the role of zero RPM.",
+    "Positive maximum RPM means some recorded positive RPM, not verified airborne operation or a healthy aircraft.",
+    "Association-level dependence, prior full-source EDA, and unadjusted recording-length/operating context remain limitations.",
+    "Paired fold deltas and standard deviations are descriptive, not significance tests or confidence intervals."
+  ]
+}

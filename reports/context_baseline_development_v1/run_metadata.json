@@ -1,0 +1,94 @@
+{
+  "scope": "Development-only context benchmark; every arm refitted on identical common training and validation IDs in the original folds.",
+  "input_sha256": {
+    "data/associations_wide.csv": "1ae0b517fd56b7fff64408b4d25a5b431cb18216cf5da127a13aa6755a68fd75",
+    "data/split_manifest.csv": "446041bf1bb42a6e2dccbffb79b65067f03f7558eb899fbe6040b8b29c16217d",
+    "data/preparation_summary.json": "3989d238f743fb5ec6c90e16d8a99de546c4139f3995fa2cbe507cbed1efd6c2",
+    "reference/development_oof_predictions.csv": "eaf67c638cb2fc199a07c0dab4bf9696383fe9d0d10908a2745e8a1c061c82e6",
+    "reference/fold_metrics.csv": "520e758df28415a19318e65ea2bedc0f062f54526a09dfcdb6e9593b56e78ce1",
+    "reference/cv_summary.csv": "b6554dab9f96ec4c975c4ba593bd9f409cfb45c6ab19dfe7a36ae8cb810be558",
+    "reference/run_metadata.json": "ef9e995a46940d2b474f8b702b23305715052eecf9507f6f4734b632cf7fe841"
+  },
+  "counts": {
+    "development_candidates": 863,
+    "development_eligible": 861,
+    "holdout_candidates_reserved": 219,
+    "holdout_eligible_reserved": 219,
+    "holdout_rows_fitted_or_scored": 0,
+    "common_development_eligible": 854,
+    "additional_context_exclusions": 7
+  },
+  "folds": 5,
+  "feature_sets": {
+    "majority_class": [
+      "recorded_rows",
+      "OAT__mean"
+    ],
+    "context_only": [
+      "recorded_rows",
+      "OAT__mean"
+    ],
+    "sensors_only": [
+      "E1 RPM__mean",
+      "E1 RPM__std",
+      "E1 RPM__min",
+      "E1 RPM__max",
+      "E1 OilP__mean",
+      "E1 OilP__std",
+      "E1 OilP__min",
+      "E1 OilP__max",
+      "E1 OilT__mean",
+      "E1 OilT__std",
+      "E1 OilT__min",
+      "E1 OilT__max",
+      "E1 FFlow__mean",
+      "E1 FFlow__std",
+      "E1 FFlow__min",
+      "E1 FFlow__max"
+    ],
+    "sensors_plus_context": [
+      "E1 RPM__mean",
+      "E1 RPM__std",
+      "E1 RPM__min",
+      "E1 RPM__max",
+      "E1 OilP__mean",
+      "E1 OilP__std",
+      "E1 OilP__min",
+      "E1 OilP__max",
+      "E1 OilT__mean",
+      "E1 OilT__std",
+      "E1 OilT__min",
+      "E1 OilT__max",
+      "E1 FFlow__mean",
+      "E1 FFlow__std",
+      "E1 FFlow__min",
+      "E1 FFlow__max",
+      "recorded_rows",
+      "OAT__mean"
+    ]
+  },
+  "logistic_regression": "Pipeline(steps=[('scale', StandardScaler()),\n                ('classifier', LogisticRegression(max_iter=5000))])",
+  "new_cv_estimators_fitted": 60,
+  "folds_reassigned": false,
+  "original_sensor_predictions_reused": false,
+  "holdout_scored": false,
+  "final_models_fitted": 0,
+  "imputation": false,
+  "balancing": false,
+  "hyperparameter_tuning": false,
+  "threshold_tuning": false,
+  "positive_rpm_filter_applied": false,
+  "versions": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "limitations": [
+    "Context-only uses recorded rows and OAT mean, not matched operating conditions or verified airborne duration.",
+    "Sensor-only is refitted on the common context-eligible cohort; do not substitute the earlier larger-cohort scores.",
+    "All arms retain original folds and require identical common training and validation populations.",
+    "Association-level splits cannot guarantee aircraft/event independence; earlier EDA used the full source.",
+    "Fold changes and SDs are descriptive, not significance tests, causal effects or confidence intervals.",
+    "Whole-record summaries predict timing labels, not faults, health, onset or future maintenance risk."
+  ]
+}

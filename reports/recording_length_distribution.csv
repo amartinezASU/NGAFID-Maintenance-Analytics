@@ -1,0 +1,145 @@
+"maintenance_label","before_after","cohort","baseline_associations","cohort_associations","retained_pct","min_recorded_rows","p10_recorded_rows","q1_recorded_rows","median_recorded_rows","q3_recorded_rows","p90_recorded_rows","max_recorded_rows"
+"aircraft start/external issue","before","baseline_rpm_eligible",90,90,100.00,14,43.4,403.0,4655.5,5954.8,6553.8,13912
+"aircraft start/external issue","before","positive_rpm_sensitivity",90,67,74.44,232,3393.8,4426.0,5305.0,6128.5,7611.2,13912
+"aircraft start/external issue","after","baseline_rpm_eligible",88,88,100.00,14,55.5,2613.0,4821.0,5777.5,6488.0,11516
+"aircraft start/external issue","after","positive_rpm_sensitivity",88,76,86.36,216,1981.0,4041.0,5159.5,5915.8,6534.0,11516
+"baffle bracket loose/damage","before","baseline_rpm_eligible",35,35,100.00,14,35.4,84.0,4598.0,5425.0,6495.4,7516
+"baffle bracket loose/damage","before","positive_rpm_sensitivity",35,25,71.43,14,539.8,4477.0,5284.0,5906.0,6619.0,7516
+"baffle bracket loose/damage","after","baseline_rpm_eligible",30,30,100.00,29,350.2,3076.8,4679.0,6192.3,8053.1,9782
+"baffle bracket loose/damage","after","positive_rpm_sensitivity",30,27,90.00,372,2678.8,3848.5,4710.0,6602.5,8131.4,9782
+"baffle crack/damage/loose/miss","before","baseline_rpm_eligible",544,544,100.00,14,60.0,2447.8,4790.5,5862.3,7386.3,16024
+"baffle crack/damage/loose/miss","before","positive_rpm_sensitivity",544,468,86.03,14,1446.0,3637.8,5006.5,5972.0,7559.2,13740
+"baffle crack/damage/loose/miss","after","baseline_rpm_eligible",482,482,100.00,14,45.0,2806.5,4898.5,5962.0,8009.8,14651
+"baffle crack/damage/loose/miss","after","positive_rpm_sensitivity",482,399,82.78,14,2823.0,4176.5,5197.0,6276.0,8384.6,14651
+"baffle mount loose/damage","before","baseline_rpm_eligible",41,41,100.00,14,92.0,4309.0,4835.0,5655.0,7671.0,12063
+"baffle mount loose/damage","before","positive_rpm_sensitivity",41,36,87.80,263,2746.0,4488.8,4963.0,5840.0,7788.0,12063
+"baffle mount loose/damage","after","baseline_rpm_eligible",40,40,100.00,29,74.4,1076.8,4237.5,5336.8,7350.1,11498
+"baffle mount loose/damage","after","positive_rpm_sensitivity",40,30,75.00,1104,2694.0,3854.0,4736.0,6045.8,7660.8,11498
+"baffle plug need repair/replace","before","baseline_rpm_eligible",464,464,100.00,14,76.0,2738.0,4667.5,6012.8,8146.9,14566
+"baffle plug need repair/replace","before","positive_rpm_sensitivity",464,400,86.21,14,2160.3,3684.8,5108.5,6230.8,8515.5,14566
+"baffle plug need repair/replace","after","baseline_rpm_eligible",415,415,100.00,14,60.0,3363.5,4963.0,6072.5,7486.6,14913
+"baffle plug need repair/replace","after","positive_rpm_sensitivity",415,356,85.78,14,2535.0,4226.0,5201.0,6211.5,7754.5,14913
+"baffle rivet loose/miss/damage","before","baseline_rpm_eligible",91,91,100.00,14,45.0,450.0,3920.0,5912.5,7920.0,11765
+"baffle rivet loose/miss/damage","before","positive_rpm_sensitivity",91,73,80.22,310,848.2,2877.0,5057.0,6223.0,8629.8,11765
+"baffle rivet loose/miss/damage","after","baseline_rpm_eligible",85,85,100.00,14,60.0,4076.0,5229.0,6223.0,9145.0,11091
+"baffle rivet loose/miss/damage","after","positive_rpm_sensitivity",85,72,84.71,154,3922.1,4586.0,5444.0,6878.5,9474.0,11091
+"baffle screw miss/loose","before","baseline_rpm_eligible",348,348,100.00,14,201.0,3324.3,5032.0,6082.5,8002.8,15299
+"baffle screw miss/loose","before","positive_rpm_sensitivity",348,316,90.80,29,2020.5,4072.0,5166.0,6123.3,8204.5,15299
+"baffle screw miss/loose","after","baseline_rpm_eligible",323,323,100.00,14,45.0,3241.5,4932.0,5919.0,7271.4,13680
+"baffle screw miss/loose","after","positive_rpm_sensitivity",323,277,85.76,14,2983.2,4264.0,5212.0,6066.0,7429.6,13680
+"baffle seal loose/damage","before","baseline_rpm_eligible",335,335,100.00,14,107.0,2472.5,4776.0,6056.5,7923.8,15074
+"baffle seal loose/damage","before","positive_rpm_sensitivity",335,302,90.15,14,1105.1,3554.0,5056.5,6160.0,8178.9,15074
+"baffle seal loose/damage","after","baseline_rpm_eligible",307,307,100.00,14,85.6,3466.0,5161.0,6291.0,8366.2,13219
+"baffle seal loose/damage","after","positive_rpm_sensitivity",307,265,86.32,138,2756.4,4449.0,5446.0,6487.0,8632.4,13219
+"baffle spring damage","before","baseline_rpm_eligible",79,79,100.00,14,29.0,379.5,4260.0,5943.0,8914.4,12012
+"baffle spring damage","before","positive_rpm_sensitivity",79,65,82.28,29,378.0,3625.0,4865.0,6224.0,9641.8,12012
+"baffle spring damage","after","baseline_rpm_eligible",74,74,100.00,14,922.9,3208.5,4750.5,5609.5,6847.0,12634
+"baffle spring damage","after","positive_rpm_sensitivity",74,66,89.19,652,2659.5,4048.5,4929.5,5641.8,7560.0,12634
+"baffle tie/tie rod loose or damage","before","baseline_rpm_eligible",303,303,100.00,14,60.0,1532.0,4754.0,5936.0,8203.6,14980
+"baffle tie/tie rod loose or damage","before","positive_rpm_sensitivity",303,261,86.14,14,434.0,3390.0,4958.0,6114.0,8281.0,14287
+"baffle tie/tie rod loose or damage","after","baseline_rpm_eligible",215,215,100.00,14,45.0,2869.5,4559.0,5629.0,7204.2,11416
+"baffle tie/tie rod loose or damage","after","positive_rpm_sensitivity",215,180,83.72,278,2855.8,3883.8,4916.5,5729.0,7737.1,11416
+"cowling miss/loose/damage","before","baseline_rpm_eligible",89,89,100.00,14,44.0,1896.0,5104.0,6270.0,8731.0,13277
+"cowling miss/loose/damage","before","positive_rpm_sensitivity",89,77,86.52,29,1797.2,3936.0,5409.0,6549.0,8955.0,13277
+"cowling miss/loose/damage","after","baseline_rpm_eligible",77,77,100.00,26,60.0,2224.0,4808.0,5660.0,7010.6,12029
+"cowling miss/loose/damage","after","positive_rpm_sensitivity",77,66,85.71,60,1795.5,3651.5,5116.5,5923.3,7503.0,12029
+"cylinder compression issue","before","baseline_rpm_eligible",301,301,100.00,12,45.0,434.0,3967.0,5521.0,7000.0,14949
+"cylinder compression issue","before","positive_rpm_sensitivity",301,238,79.07,29,455.7,2811.5,4634.0,5774.0,7554.2,13670
+"cylinder compression issue","after","baseline_rpm_eligible",215,215,100.00,14,51.0,2259.0,5072.0,6219.5,7889.6,17632
+"cylinder compression issue","after","positive_rpm_sensitivity",215,175,81.40,76,2420.0,4317.5,5488.0,6387.0,8290.0,17632
+"cylinder crack/fail/need part repair","before","baseline_rpm_eligible",195,195,100.00,14,76.0,2177.0,4854.0,5826.5,6936.2,20307
+"cylinder crack/fail/need part repair","before","positive_rpm_sensitivity",195,170,87.18,14,556.2,3985.8,5116.5,6007.5,7131.0,11392
+"cylinder crack/fail/need part repair","after","baseline_rpm_eligible",163,163,100.00,12,45.0,2861.0,5022.0,5939.5,7740.2,13384
+"cylinder crack/fail/need part repair","after","positive_rpm_sensitivity",163,134,82.21,123,2974.6,4446.8,5337.5,6102.5,7975.8,13384
+"cylinder exhaust valve/stuck valve issue","before","baseline_rpm_eligible",48,48,100.00,14,40.2,235.3,3639.0,5343.3,6199.3,9073
+"cylinder exhaust valve/stuck valve issue","before","positive_rpm_sensitivity",48,39,81.25,60,290.8,730.0,4403.0,5611.5,6577.0,9073
+"cylinder exhaust valve/stuck valve issue","after","baseline_rpm_eligible",30,30,100.00,29,88.8,753.0,5111.0,5997.0,7250.5,9447
+"cylinder exhaust valve/stuck valve issue","after","positive_rpm_sensitivity",30,26,86.67,263,325.0,3905.5,5304.0,6262.5,7436.5,9447
+"cylinder head/exhaust gas temperature issue","before","baseline_rpm_eligible",71,71,100.00,14,60.0,356.0,4535.0,5558.5,6145.0,8809
+"cylinder head/exhaust gas temperature issue","before","positive_rpm_sensitivity",71,64,90.14,14,236.5,605.8,4685.5,5593.5,6166.7,8809
+"cylinder head/exhaust gas temperature issue","after","baseline_rpm_eligible",50,50,100.00,14,281.9,3251.5,4833.5,5908.0,8526.9,10799
+"cylinder head/exhaust gas temperature issue","after","positive_rpm_sensitivity",50,45,90.00,29,2865.2,3703.0,5166.0,5964.0,8596.4,10799
+"cylinder/exhaust push rod/tube damage","before","baseline_rpm_eligible",104,104,100.00,12,33.8,306.0,4426.0,6048.5,7213.5,15562
+"cylinder/exhaust push rod/tube damage","before","positive_rpm_sensitivity",104,85,81.73,14,316.0,1617.0,5112.0,6208.0,7545.2,15562
+"cylinder/exhaust push rod/tube damage","after","baseline_rpm_eligible",94,94,100.00,14,80.8,2122.8,4706.5,5799.0,7264.4,30059
+"cylinder/exhaust push rod/tube damage","after","positive_rpm_sensitivity",94,79,84.04,14,1750.8,3780.0,5005.0,5838.5,7536.8,15978
+"drain line/tube damage","before","baseline_rpm_eligible",125,125,100.00,14,82.4,1026.0,4214.0,5320.0,5999.4,12532
+"drain line/tube damage","before","positive_rpm_sensitivity",125,108,86.40,29,498.0,3474.0,4525.5,5471.0,6164.8,12532
+"drain line/tube damage","after","baseline_rpm_eligible",61,61,100.00,14,154.0,4056.0,5008.0,6013.0,8543.0,14124
+"drain line/tube damage","after","positive_rpm_sensitivity",61,54,88.52,169,3685.3,4359.8,5177.5,6102.8,8596.2,14124
+"engine crankcase/crankshaft/firewall near repair","before","baseline_rpm_eligible",99,99,100.00,14,45.0,542.5,5119.0,6073.0,7624.2,10612
+"engine crankcase/crankshaft/firewall near repair","before","positive_rpm_sensitivity",99,80,80.81,45,491.4,3639.3,5534.5,6195.8,7634.5,10612
+"engine crankcase/crankshaft/firewall near repair","after","baseline_rpm_eligible",57,57,100.00,14,85.6,2971.0,5041.0,5928.0,7385.4,10660
+"engine crankcase/crankshaft/firewall near repair","after","positive_rpm_sensitivity",57,49,85.96,92,1909.8,4045.0,5337.0,6050.0,7588.0,10660
+"engine failure/fire/time out","before","baseline_rpm_eligible",236,236,100.00,12,99.5,3246.5,5102.0,6239.0,8333.5,15614
+"engine failure/fire/time out","before","positive_rpm_sensitivity",236,214,90.68,14,1872.3,3954.8,5267.5,6323.5,8494.3,15614
+"engine failure/fire/time out","after","baseline_rpm_eligible",220,220,100.00,12,92.0,2967.3,4993.5,6085.3,7621.1,15471
+"engine failure/fire/time out","after","positive_rpm_sensitivity",220,192,87.27,60,2098.5,3841.8,5252.5,6217.0,7831.7,15471
+"engine idle/rpm issue","before","baseline_rpm_eligible",150,150,100.00,14,45.0,1104.0,4768.5,6026.0,8008.7,15543
+"engine idle/rpm issue","before","positive_rpm_sensitivity",150,128,85.33,76,567.8,3818.5,5165.5,6192.3,8392.1,15543
+"engine idle/rpm issue","after","baseline_rpm_eligible",127,127,100.00,14,69.6,3383.5,5259.0,6204.5,7861.4,16698
+"engine idle/rpm issue","after","positive_rpm_sensitivity",127,109,85.83,341,3220.0,4320.0,5376.0,6316.0,8246.8,16698
+"engine need repair/reinstall/clean","before","baseline_rpm_eligible",146,146,100.00,12,14.0,310.0,4206.0,5747.5,8257.5,12416
+"engine need repair/reinstall/clean","before","positive_rpm_sensitivity",146,113,77.40,14,496.2,3264.0,5165.0,6327.0,8789.2,12416
+"engine need repair/reinstall/clean","after","baseline_rpm_eligible",144,144,100.00,14,41.5,130.3,4089.0,5851.0,8088.2,14146
+"engine need repair/reinstall/clean","after","positive_rpm_sensitivity",144,101,70.14,76,2924.0,3765.0,5227.0,6613.0,9457.0,14146
+"engine run rough","before","baseline_rpm_eligible",310,310,100.00,14,103.9,2220.8,4946.5,6114.0,8386.4,20679
+"engine run rough","before","positive_rpm_sensitivity",310,278,89.68,14,538.0,3393.8,5257.5,6305.5,8564.2,14447
+"engine run rough","after","baseline_rpm_eligible",211,211,100.00,14,123.0,3070.5,5026.0,6235.0,8346.0,14630
+"engine run rough","after","positive_rpm_sensitivity",211,185,87.68,14,2171.8,4247.0,5213.0,6424.0,8511.0,14630
+"engine seal/tube/bolt loose or damage","before","baseline_rpm_eligible",142,142,100.00,14,108.6,3509.8,5128.0,6069.8,7963.8,11611
+"engine seal/tube/bolt loose or damage","before","positive_rpm_sensitivity",142,126,88.73,29,2915.0,4051.3,5359.5,6360.3,8551.0,11611
+"engine seal/tube/bolt loose or damage","after","baseline_rpm_eligible",131,131,100.00,14,107.0,3515.5,5058.0,6044.5,7122.0,10692
+"engine seal/tube/bolt loose or damage","after","positive_rpm_sensitivity",131,115,87.79,76,2021.4,4237.5,5227.0,6184.5,7389.2,10692
+"engine/propeller overspeed or damage","before","baseline_rpm_eligible",135,135,100.00,14,222.4,3471.0,5085.0,6198.5,8248.4,16715
+"engine/propeller overspeed or damage","before","positive_rpm_sensitivity",135,117,86.67,232,2974.2,4133.0,5312.0,6286.0,8268.8,16715
+"engine/propeller overspeed or damage","after","baseline_rpm_eligible",131,131,100.00,14,201.0,3539.5,5237.0,6076.0,7607.0,12543
+"engine/propeller overspeed or damage","after","positive_rpm_sensitivity",131,119,90.84,14,993.4,4214.5,5336.0,6129.5,7738.6,12543
+"induction damage/hardware fail","before","baseline_rpm_eligible",51,51,100.00,14,201.0,2263.0,4491.0,5394.0,7698.0,13418
+"induction damage/hardware fail","before","positive_rpm_sensitivity",51,43,84.31,310,2239.6,3964.5,4776.0,5606.0,8053.2,13418
+"induction damage/hardware fail","after","baseline_rpm_eligible",50,50,100.00,29,2459.0,3554.5,4679.0,5765.5,6940.2,11233
+"induction damage/hardware fail","after","positive_rpm_sensitivity",50,48,96.00,839,2538.1,3569.5,4805.5,5820.5,7034.6,11233
+"intake gasket leak/damage","before","baseline_rpm_eligible",4220,4220,100.00,12,60.0,1477.0,4642.0,5834.0,7452.2,20209
+"intake gasket leak/damage","before","positive_rpm_sensitivity",4220,3538,83.84,12,812.0,3639.3,5010.0,6047.3,7921.2,17673
+"intake gasket leak/damage","after","baseline_rpm_eligible",3610,3610,100.00,12,45.0,3098.8,4989.0,6145.8,8308.7,27253
+"intake gasket leak/damage","after","positive_rpm_sensitivity",3610,3074,85.15,12,2690.0,4200.3,5304.0,6332.0,8870.4,16621
+"intake tube/bolt/seal/boot loose or damage","before","baseline_rpm_eligible",552,552,100.00,12,45.0,1415.3,4777.0,5973.5,8668.9,15405
+"intake tube/bolt/seal/boot loose or damage","before","positive_rpm_sensitivity",552,479,86.78,12,400.6,3817.5,5081.0,6165.5,9055.0,15405
+"intake tube/bolt/seal/boot loose or damage","after","baseline_rpm_eligible",489,489,100.00,12,60.0,2830.0,4885.0,6113.0,8481.8,14186
+"intake tube/bolt/seal/boot loose or damage","after","positive_rpm_sensitivity",489,422,86.30,12,2427.6,3970.8,5195.0,6355.5,8664.9,13985
+"magneto failure","before","baseline_rpm_eligible",51,51,100.00,14,29.0,115.0,3190.0,5444.5,6292.0,11565
+"magneto failure","before","positive_rpm_sensitivity",51,39,76.47,14,319.2,1998.5,4650.0,5569.5,7452.2,11565
+"magneto failure","after","baseline_rpm_eligible",45,45,100.00,14,51.0,3500.0,5177.0,5634.0,7680.4,11061
+"magneto failure","after","positive_rpm_sensitivity",45,38,84.44,2129,3490.7,4579.8,5397.0,5864.8,8162.8,11061
+"mixture fail/need adjust","before","baseline_rpm_eligible",17,17,100.00,29,381.0,2099.0,4807.0,5693.0,7014.8,7325
+"mixture fail/need adjust","before","positive_rpm_sensitivity",17,15,88.24,605,1931.0,3474.0,5569.0,5927.0,7077.2,7325
+"mixture fail/need adjust","after","baseline_rpm_eligible",15,15,100.00,14,35.4,644.0,4319.0,5558.5,6058.4,9042
+"mixture fail/need adjust","after","positive_rpm_sensitivity",15,11,73.33,1228,2828.0,4298.5,5116.0,5783.5,6146.0,9042
+"oil cooler need maintenance","before","baseline_rpm_eligible",123,123,100.00,14,57.4,2830.5,4932.0,5956.5,6892.8,11623
+"oil cooler need maintenance","before","positive_rpm_sensitivity",123,107,86.99,29,2027.4,4183.0,5244.0,6060.5,7071.6,11623
+"oil cooler need maintenance","after","baseline_rpm_eligible",109,109,100.00,14,29.0,3403.0,5224.0,6084.0,8480.2,14341
+"oil cooler need maintenance","after","positive_rpm_sensitivity",109,92,84.40,14,2621.8,4530.8,5389.0,6386.0,9483.3,14341
+"oil dipstick/tube need repair","before","baseline_rpm_eligible",20,20,100.00,14,41.9,2590.0,4310.0,5653.5,6724.4,13035
+"oil dipstick/tube need repair","before","positive_rpm_sensitivity",20,17,85.00,14,2529.4,3360.0,4785.0,6006.0,7319.6,13035
+"oil dipstick/tube need repair","after","baseline_rpm_eligible",20,20,100.00,29,146.2,4225.0,5760.5,6791.8,9046.9,10677
+"oil dipstick/tube need repair","after","positive_rpm_sensitivity",20,18,90.00,154,3888.1,4636.5,5885.0,6807.3,9408.7,10677
+"oil leak/pressure issue","before","baseline_rpm_eligible",53,53,100.00,12,32.2,325.0,4652.0,5787.0,6092.0,11793
+"oil leak/pressure issue","before","positive_rpm_sensitivity",53,43,81.13,12,1323.8,3615.5,5119.0,5864.5,6377.2,11793
+"oil leak/pressure issue","after","baseline_rpm_eligible",55,55,100.00,12,41.4,2993.5,5227.0,6050.5,8194.4,10177
+"oil leak/pressure issue","after","positive_rpm_sensitivity",55,45,81.82,14,2830.0,4788.0,5303.0,6286.0,8194.4,10177
+"oil return line issue","before","baseline_rpm_eligible",37,37,100.00,14,1047.0,3667.0,4599.0,5629.0,6304.6,10934
+"oil return line issue","before","positive_rpm_sensitivity",37,36,97.30,123,1251.0,3681.3,4695.5,5633.8,6309.5,10934
+"oil return line issue","after","baseline_rpm_eligible",39,39,100.00,14,41.8,1189.0,4139.0,5519.5,7149.6,10538
+"oil return line issue","after","positive_rpm_sensitivity",39,33,84.62,92,1109.8,2831.0,4434.0,5769.0,7856.4,10538
+"pilot/in-flight noticed issue","before","baseline_rpm_eligible",316,316,100.00,14,247.0,2344.5,4955.5,5857.0,7999.0,23219
+"pilot/in-flight noticed issue","before","positive_rpm_sensitivity",316,279,88.29,14,1424.6,3838.5,5163.0,6091.5,8516.0,14047
+"pilot/in-flight noticed issue","after","baseline_rpm_eligible",135,135,100.00,14,76.0,3835.0,5212.0,6293.0,8862.0,13631
+"pilot/in-flight noticed issue","after","positive_rpm_sensitivity",135,115,85.19,166,3811.4,4666.5,5521.0,6563.5,9206.0,13631
+"rocker cover leak/loose/damage","before","baseline_rpm_eligible",2144,2144,100.00,12,76.0,1954.3,4683.0,5725.3,7015.9,16880
+"rocker cover leak/loose/damage","before","positive_rpm_sensitivity",2144,1832,85.45,14,1200.1,3702.0,5009.0,5912.0,7217.8,15983
+"rocker cover leak/loose/damage","after","baseline_rpm_eligible",1885,1885,100.00,12,76.0,3467.0,5041.0,6099.0,8121.8,15314
+"rocker cover leak/loose/damage","after","positive_rpm_sensitivity",1885,1647,87.37,14,2623.0,4269.0,5288.0,6244.5,8419.4,15314
+"spark plug need repair/replace","before","baseline_rpm_eligible",15,15,100.00,60,88.4,924.5,3266.0,5288.0,6331.2,10663
+"spark plug need repair/replace","before","positive_rpm_sensitivity",15,11,73.33,1742,1788.0,2830.5,3779.0,5869.0,6364.0,10663
+"spark plug need repair/replace","after","baseline_rpm_eligible",15,15,100.00,14,1171.8,3313.0,4869.0,6020.5,6911.0,10970
+"spark plug need repair/replace","after","positive_rpm_sensitivity",15,13,86.67,2862,3163.6,4432.0,5273.0,6050.0,7105.0,10970

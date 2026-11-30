@@ -1,0 +1,7 @@
+{
+  "metric_and_id_checks": "passed",
+  "training_models_verified": 240,
+  "raw_temporal_sample_recordings": 16,
+  "holdout_predictions": 0,
+  "protected_inputs_and_papers_unchanged": true
+}

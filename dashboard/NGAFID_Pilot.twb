@@ -1,0 +1,895 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.1022.1144                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='99a1178a1ffa6df13453baf31121edffc485c4d478cb6d750138b5836502e5f1' _.fcp.WorkbookFingerprinting.true...creator-author-id='99a1178a1ffa6df13453baf31121edffc485c4d478cb6d750138b5836502e5f1' _.fcp.WorkbookFingerprinting.true...creator-license-type='paid' _.fcp.WorkbookFingerprinting.true...creator-machine-id='99a1178a1ffa6df13453baf31121edffc485c4d478cb6d750138b5836502e5f1' _.fcp.WorkbookFingerprinting.true...license-type='paid' _.fcp.WorkbookFingerprinting.true...machine-id='99a1178a1ffa6df13453baf31121edffc485c4d478cb6d750138b5836502e5f1' original-version='18.1' source-build='2026.2.4 (20262.26.1022.1144)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='NGAFID Pilot - PostgreSQL' inline='true' name='federated.0hzn8z71y6rm2m12gft2n0apx59k' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.1esrzpc0gkenmb104ch9x1xrlkh3'>
+            <connection authentication='username-password' class='postgres' dbname='ngafid_analytics' one-time-sql='' port='5432' server='localhost' username='ngafid_tableau' />
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.1esrzpc0gkenmb104ch9x1xrlkh3' name='flight_feature_reporting' table='[mart].[flight_feature_reporting]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>flight_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[flight_id]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>flight_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>before_after</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[before_after]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>before_after</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_diff</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[date_diff]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>date_diff</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>flight_length</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[flight_length]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>flight_length</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>maintenance_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[maintenance_label]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>maintenance_label</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>feature</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[feature]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>feature</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>value</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[value]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>value</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_observed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_observed]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>n_observed</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_total]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>n_total</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>finite_coverage_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[finite_coverage_pct]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>finite_coverage_pct</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>eligible_for_analysis</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[eligible_for_analysis]</local-name>
+            <parent-name>[flight_feature_reporting]</parent-name>
+            <remote-alias>eligible_for_analysis</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Flight Associations' datatype='integer' name='[Calculation_7149636206850048]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([flight_id])' />
+      </column>
+      <column caption='Feature Records' datatype='integer' name='[Calculation_7149636207820801]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([feature])' />
+      </column>
+      <column caption='flight_feature_reporting' datatype='table' name='[__tableau_internal_object_id__].[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]' role='measure' type='quantitative' />
+      <column caption='Before After' datatype='string' name='[before_after]' role='dimension' type='nominal' />
+      <column caption='Date Diff' datatype='real' name='[date_diff]' role='measure' type='quantitative' />
+      <column caption='Eligible For Analysis' datatype='boolean' name='[eligible_for_analysis]' role='dimension' type='nominal' />
+      <column caption='Feature' datatype='string' name='[feature]' role='dimension' type='nominal' />
+      <column caption='Finite Coverage Pct' datatype='real' name='[finite_coverage_pct]' role='measure' type='quantitative' />
+      <column caption='Flight Id' datatype='integer' name='[flight_id]' role='dimension' type='ordinal' />
+      <column caption='Flight Length' datatype='real' name='[flight_length]' role='measure' type='quantitative' />
+      <column caption='Maintenance Label' datatype='string' name='[maintenance_label]' role='dimension' type='nominal' />
+      <column caption='N Observed' datatype='integer' name='[n_observed]' role='measure' type='quantitative' />
+      <column caption='N Total' datatype='integer' name='[n_total]' role='measure' type='quantitative' />
+      <column caption='Value' datatype='real' name='[value]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='C:/Users/marti/Desktop/CS Courses/DAT 490 Capstone/Capstone Project/NGAFID Maintenance Analytics/dashboard/NGAFID Pilot - PostgreSQL.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='10/31/2026 10:29:22 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='NGAFID Pilot - PostgreSQL' increment-value='%null%' refresh-type='create' rows-inserted='1840' timestamp-start='2026-10-31 22:29:22.757' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>flight_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[flight_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>flight_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>before_after</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[before_after]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>before_after</remote-alias>
+              <ordinal>1</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date_diff</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[date_diff]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date_diff</remote-alias>
+              <ordinal>2</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>flight_length</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[flight_length]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>flight_length</remote-alias>
+              <ordinal>3</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>maintenance_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[maintenance_label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>maintenance_label</remote-alias>
+              <ordinal>4</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>feature</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[feature]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>feature</remote-alias>
+              <ordinal>5</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>92</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>value</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[value]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>value</remote-alias>
+              <ordinal>6</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1325</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n_observed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[n_observed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n_observed</remote-alias>
+              <ordinal>7</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>43</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n_total</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[n_total]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n_total</remote-alias>
+              <ordinal>8</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>finite_coverage_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[finite_coverage_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>finite_coverage_pct</remote-alias>
+              <ordinal>9</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>eligible_for_analysis</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[eligible_for_analysis]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>eligible_for_analysis</remote-alias>
+              <ordinal>10</ordinal>
+              <family>flight_feature_reporting</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='flight_feature_reporting' id='flight_feature_reporting (mart.flight_feature_reporting)_CA21429633D04C0D9DDCD5E362590405'>
+            <properties context=''>
+              <relation connection='postgres.1esrzpc0gkenmb104ch9x1xrlkh3' name='flight_feature_reporting' table='[mart].[flight_feature_reporting]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Feature Quality Validation'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NGAFID Pilot - PostgreSQL' name='federated.0hzn8z71y6rm2m12gft2n0apx59k' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0hzn8z71y6rm2m12gft2n0apx59k'>
+            <column caption='Feature Records' datatype='integer' name='[Calculation_7149636207820801]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([feature])' />
+            </column>
+            <column caption='Eligible For Analysis' datatype='boolean' name='[eligible_for_analysis]' role='dimension' type='nominal' />
+            <column caption='Feature' datatype='string' name='[feature]' role='dimension' type='nominal' />
+            <column-instance column='[eligible_for_analysis]' derivation='None' name='[none:eligible_for_analysis:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_7149636207820801]' derivation='User' name='[usr:Calculation_7149636207820801:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]' value='128' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[usr:Calculation_7149636207820801:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{E0AFF868-F0CC-4824-A65B-F7241292E949}' />
+    </worksheet>
+    <worksheet name='Pilot Oil Pressure'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NGAFID Pilot - PostgreSQL' name='federated.0hzn8z71y6rm2m12gft2n0apx59k' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0hzn8z71y6rm2m12gft2n0apx59k'>
+            <column caption='Before After' datatype='string' name='[before_after]' role='dimension' type='nominal' />
+            <column caption='Eligible For Analysis' datatype='boolean' name='[eligible_for_analysis]' role='dimension' type='nominal' />
+            <column caption='Feature' datatype='string' name='[feature]' role='dimension' type='nominal' />
+            <column-instance column='[value]' derivation='Median' name='[med:value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[before_after]' derivation='None' name='[none:before_after:nk]' pivot='key' type='nominal' />
+            <column-instance column='[eligible_for_analysis]' derivation='None' name='[none:eligible_for_analysis:nk]' pivot='key' type='nominal' />
+            <column-instance column='[feature]' derivation='None' name='[none:feature:nk]' pivot='key' type='nominal' />
+            <column caption='Value' datatype='real' name='[value]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]'>
+            <groupfilter function='member' level='[none:eligible_for_analysis:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:feature:nk]'>
+            <groupfilter function='member' level='[none:feature:nk]' member='&quot;E1 OilP__mean&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:feature:nk]</column>
+            <column>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[med:value:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:before_after:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{18FD928E-BC0A-49D7-9B49-FE61051032A6}' />
+    </worksheet>
+    <worksheet name='Pilot Validation'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NGAFID Pilot - PostgreSQL' name='federated.0hzn8z71y6rm2m12gft2n0apx59k' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0hzn8z71y6rm2m12gft2n0apx59k'>
+            <column caption='Flight Associations' datatype='integer' name='[Calculation_7149636206850048]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([flight_id])' />
+            </column>
+            <column caption='Before After' datatype='string' name='[before_after]' role='dimension' type='nominal' />
+            <column caption='Flight Id' datatype='integer' name='[flight_id]' role='dimension' type='ordinal' />
+            <column-instance column='[before_after]' derivation='None' name='[none:before_after:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_7149636206850048]' derivation='User' name='[usr:Calculation_7149636206850048:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0hzn8z71y6rm2m12gft2n0apx59k].[usr:Calculation_7149636206850048:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:before_after:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{FFD2A470-EC20-4B15-AF3D-3C3673B8E324}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Pilot Validation'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:before_after:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7862601C-5B44-4634-9798-D2E112DE5E8D}' />
+    </window>
+    <window class='worksheet' name='Feature Quality Validation'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{415892EE-DDE0-4F4D-A617-3F974B9564A0}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Pilot Oil Pressure'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:before_after:nk]</field>
+            <field>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:eligible_for_analysis:nk]</field>
+            <field>[federated.0hzn8z71y6rm2m12gft2n0apx59k].[none:feature:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{00412974-8684-4DD8-B7FF-B31E1005B7CF}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='128' name='Feature Quality Validation' width='384'>
+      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
+    </thumbnail>
+    <thumbnail height='168' name='Pilot Oil Pressure' width='288'>
+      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
+    </thumbnail>
+    <thumbnail height='168' name='Pilot Validation' width='288'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

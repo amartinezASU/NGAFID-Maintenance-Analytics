@@ -1,0 +1,7 @@
+maintenance_label,before_after,baseline_development_associations,positive_rpm_associations,not_in_positive_rpm_sensitivity
+cylinder compression issue,after,172,142,30
+cylinder compression issue,before,240,189,51
+engine failure/fire/time out,after,175,152,23
+engine failure/fire/time out,before,188,170,18
+oil leak/pressure issue,after,44,35,9
+oil leak/pressure issue,before,42,34,8

@@ -1,0 +1,1841 @@
+flight_id,feature,finite_coverage_pct,eligible_for_analysis
+1,volt1__mean,100.0,True
+1,volt1__std,100.0,True
+1,volt1__min,100.0,True
+1,volt1__max,100.0,True
+1,volt2__mean,0.0,False
+1,volt2__std,0.0,False
+1,volt2__min,0.0,False
+1,volt2__max,0.0,False
+1,amp1__mean,100.0,True
+1,amp1__std,100.0,True
+1,amp1__min,100.0,True
+1,amp1__max,100.0,True
+1,amp2__mean,0.0,False
+1,amp2__std,0.0,False
+1,amp2__min,0.0,False
+1,amp2__max,0.0,False
+1,FQtyL__mean,100.0,True
+1,FQtyL__std,100.0,True
+1,FQtyL__min,100.0,True
+1,FQtyL__max,100.0,True
+1,FQtyR__mean,100.0,True
+1,FQtyR__std,100.0,True
+1,FQtyR__min,100.0,True
+1,FQtyR__max,100.0,True
+1,E1 FFlow__mean,100.0,True
+1,E1 FFlow__std,100.0,True
+1,E1 FFlow__min,100.0,True
+1,E1 FFlow__max,100.0,True
+1,E1 OilT__mean,100.0,True
+1,E1 OilT__std,100.0,True
+1,E1 OilT__min,100.0,True
+1,E1 OilT__max,100.0,True
+1,E1 OilP__mean,100.0,True
+1,E1 OilP__std,100.0,True
+1,E1 OilP__min,100.0,True
+1,E1 OilP__max,100.0,True
+1,E1 RPM__mean,100.0,True
+1,E1 RPM__std,100.0,True
+1,E1 RPM__min,100.0,True
+1,E1 RPM__max,100.0,True
+1,E1 CHT1__mean,100.0,True
+1,E1 CHT1__std,100.0,True
+1,E1 CHT1__min,100.0,True
+1,E1 CHT1__max,100.0,True
+1,E1 CHT2__mean,0.0,False
+1,E1 CHT2__std,0.0,False
+1,E1 CHT2__min,0.0,False
+1,E1 CHT2__max,0.0,False
+1,E1 CHT3__mean,0.0,False
+1,E1 CHT3__std,0.0,False
+1,E1 CHT3__min,0.0,False
+1,E1 CHT3__max,0.0,False
+1,E1 CHT4__mean,0.0,False
+1,E1 CHT4__std,0.0,False
+1,E1 CHT4__min,0.0,False
+1,E1 CHT4__max,0.0,False
+1,E1 EGT1__mean,100.0,True
+1,E1 EGT1__std,100.0,True
+1,E1 EGT1__min,100.0,True
+1,E1 EGT1__max,100.0,True
+1,E1 EGT2__mean,100.0,True
+1,E1 EGT2__std,100.0,True
+1,E1 EGT2__min,100.0,True
+1,E1 EGT2__max,100.0,True
+1,E1 EGT3__mean,100.0,True
+1,E1 EGT3__std,100.0,True
+1,E1 EGT3__min,100.0,True
+1,E1 EGT3__max,100.0,True
+1,E1 EGT4__mean,100.0,True
+1,E1 EGT4__std,100.0,True
+1,E1 EGT4__min,100.0,True
+1,E1 EGT4__max,100.0,True
+1,OAT__mean,100.0,True
+1,OAT__std,100.0,True
+1,OAT__min,100.0,True
+1,OAT__max,100.0,True
+1,IAS__mean,100.0,True
+1,IAS__std,100.0,True
+1,IAS__min,100.0,True
+1,IAS__max,100.0,True
+1,VSpd__mean,100.0,True
+1,VSpd__std,100.0,True
+1,VSpd__min,100.0,True
+1,VSpd__max,100.0,True
+1,NormAc__mean,100.0,True
+1,NormAc__std,100.0,True
+1,NormAc__min,100.0,True
+1,NormAc__max,100.0,True
+1,AltMSL__mean,100.0,True
+1,AltMSL__std,100.0,True
+1,AltMSL__min,100.0,True
+1,AltMSL__max,100.0,True
+2,volt1__mean,100.0,True
+2,volt1__std,100.0,True
+2,volt1__min,100.0,True
+2,volt1__max,100.0,True
+2,volt2__mean,100.0,True
+2,volt2__std,100.0,True
+2,volt2__min,100.0,True
+2,volt2__max,100.0,True
+2,amp1__mean,100.0,True
+2,amp1__std,100.0,True
+2,amp1__min,100.0,True
+2,amp1__max,100.0,True
+2,amp2__mean,100.0,True
+2,amp2__std,100.0,True
+2,amp2__min,100.0,True
+2,amp2__max,100.0,True
+2,FQtyL__mean,100.0,True
+2,FQtyL__std,100.0,True
+2,FQtyL__min,100.0,True
+2,FQtyL__max,100.0,True
+2,FQtyR__mean,100.0,True
+2,FQtyR__std,100.0,True
+2,FQtyR__min,100.0,True
+2,FQtyR__max,100.0,True
+2,E1 FFlow__mean,100.0,True
+2,E1 FFlow__std,100.0,True
+2,E1 FFlow__min,100.0,True
+2,E1 FFlow__max,100.0,True
+2,E1 OilT__mean,100.0,True
+2,E1 OilT__std,100.0,True
+2,E1 OilT__min,100.0,True
+2,E1 OilT__max,100.0,True
+2,E1 OilP__mean,100.0,True
+2,E1 OilP__std,100.0,True
+2,E1 OilP__min,100.0,True
+2,E1 OilP__max,100.0,True
+2,E1 RPM__mean,100.0,True
+2,E1 RPM__std,100.0,True
+2,E1 RPM__min,100.0,True
+2,E1 RPM__max,100.0,True
+2,E1 CHT1__mean,100.0,True
+2,E1 CHT1__std,100.0,True
+2,E1 CHT1__min,100.0,True
+2,E1 CHT1__max,100.0,True
+2,E1 CHT2__mean,100.0,True
+2,E1 CHT2__std,100.0,True
+2,E1 CHT2__min,100.0,True
+2,E1 CHT2__max,100.0,True
+2,E1 CHT3__mean,100.0,True
+2,E1 CHT3__std,100.0,True
+2,E1 CHT3__min,100.0,True
+2,E1 CHT3__max,100.0,True
+2,E1 CHT4__mean,100.0,True
+2,E1 CHT4__std,100.0,True
+2,E1 CHT4__min,100.0,True
+2,E1 CHT4__max,100.0,True
+2,E1 EGT1__mean,100.0,True
+2,E1 EGT1__std,100.0,True
+2,E1 EGT1__min,100.0,True
+2,E1 EGT1__max,100.0,True
+2,E1 EGT2__mean,100.0,True
+2,E1 EGT2__std,100.0,True
+2,E1 EGT2__min,100.0,True
+2,E1 EGT2__max,100.0,True
+2,E1 EGT3__mean,100.0,True
+2,E1 EGT3__std,100.0,True
+2,E1 EGT3__min,100.0,True
+2,E1 EGT3__max,100.0,True
+2,E1 EGT4__mean,100.0,True
+2,E1 EGT4__std,100.0,True
+2,E1 EGT4__min,100.0,True
+2,E1 EGT4__max,100.0,True
+2,OAT__mean,100.0,True
+2,OAT__std,100.0,True
+2,OAT__min,100.0,True
+2,OAT__max,100.0,True
+2,IAS__mean,100.0,True
+2,IAS__std,100.0,True
+2,IAS__min,100.0,True
+2,IAS__max,100.0,True
+2,VSpd__mean,100.0,True
+2,VSpd__std,100.0,True
+2,VSpd__min,100.0,True
+2,VSpd__max,100.0,True
+2,NormAc__mean,100.0,True
+2,NormAc__std,100.0,True
+2,NormAc__min,100.0,True
+2,NormAc__max,100.0,True
+2,AltMSL__mean,100.0,True
+2,AltMSL__std,100.0,True
+2,AltMSL__min,100.0,True
+2,AltMSL__max,100.0,True
+3,volt1__mean,95.0,True
+3,volt1__std,95.0,True
+3,volt1__min,95.0,True
+3,volt1__max,95.0,True
+3,volt2__mean,0.0,False
+3,volt2__std,0.0,False
+3,volt2__min,0.0,False
+3,volt2__max,0.0,False
+3,amp1__mean,95.0,True
+3,amp1__std,95.0,True
+3,amp1__min,95.0,True
+3,amp1__max,95.0,True
+3,amp2__mean,0.0,False
+3,amp2__std,0.0,False
+3,amp2__min,0.0,False
+3,amp2__max,0.0,False
+3,FQtyL__mean,100.0,True
+3,FQtyL__std,100.0,True
+3,FQtyL__min,100.0,True
+3,FQtyL__max,100.0,True
+3,FQtyR__mean,97.5,True
+3,FQtyR__std,97.5,True
+3,FQtyR__min,97.5,True
+3,FQtyR__max,97.5,True
+3,E1 FFlow__mean,95.0,True
+3,E1 FFlow__std,95.0,True
+3,E1 FFlow__min,95.0,True
+3,E1 FFlow__max,95.0,True
+3,E1 OilT__mean,95.0,True
+3,E1 OilT__std,95.0,True
+3,E1 OilT__min,95.0,True
+3,E1 OilT__max,95.0,True
+3,E1 OilP__mean,95.0,True
+3,E1 OilP__std,95.0,True
+3,E1 OilP__min,95.0,True
+3,E1 OilP__max,95.0,True
+3,E1 RPM__mean,95.0,True
+3,E1 RPM__std,95.0,True
+3,E1 RPM__min,95.0,True
+3,E1 RPM__max,95.0,True
+3,E1 CHT1__mean,95.0,True
+3,E1 CHT1__std,95.0,True
+3,E1 CHT1__min,95.0,True
+3,E1 CHT1__max,95.0,True
+3,E1 CHT2__mean,0.0,False
+3,E1 CHT2__std,0.0,False
+3,E1 CHT2__min,0.0,False
+3,E1 CHT2__max,0.0,False
+3,E1 CHT3__mean,0.0,False
+3,E1 CHT3__std,0.0,False
+3,E1 CHT3__min,0.0,False
+3,E1 CHT3__max,0.0,False
+3,E1 CHT4__mean,0.0,False
+3,E1 CHT4__std,0.0,False
+3,E1 CHT4__min,0.0,False
+3,E1 CHT4__max,0.0,False
+3,E1 EGT1__mean,95.0,True
+3,E1 EGT1__std,95.0,True
+3,E1 EGT1__min,95.0,True
+3,E1 EGT1__max,95.0,True
+3,E1 EGT2__mean,95.0,True
+3,E1 EGT2__std,95.0,True
+3,E1 EGT2__min,95.0,True
+3,E1 EGT2__max,95.0,True
+3,E1 EGT3__mean,95.0,True
+3,E1 EGT3__std,95.0,True
+3,E1 EGT3__min,95.0,True
+3,E1 EGT3__max,95.0,True
+3,E1 EGT4__mean,95.0,True
+3,E1 EGT4__std,95.0,True
+3,E1 EGT4__min,95.0,True
+3,E1 EGT4__max,95.0,True
+3,OAT__mean,100.0,True
+3,OAT__std,100.0,True
+3,OAT__min,100.0,True
+3,OAT__max,100.0,True
+3,IAS__mean,100.0,True
+3,IAS__std,100.0,True
+3,IAS__min,100.0,True
+3,IAS__max,100.0,True
+3,VSpd__mean,100.0,True
+3,VSpd__std,100.0,True
+3,VSpd__min,100.0,True
+3,VSpd__max,100.0,True
+3,NormAc__mean,20.0,False
+3,NormAc__std,20.0,False
+3,NormAc__min,20.0,False
+3,NormAc__max,20.0,False
+3,AltMSL__mean,0.0,False
+3,AltMSL__std,0.0,False
+3,AltMSL__min,0.0,False
+3,AltMSL__max,0.0,False
+4,volt1__mean,92.8571,True
+4,volt1__std,92.8571,True
+4,volt1__min,92.8571,True
+4,volt1__max,92.8571,True
+4,volt2__mean,92.8571,True
+4,volt2__std,92.8571,True
+4,volt2__min,92.8571,True
+4,volt2__max,92.8571,True
+4,amp1__mean,92.8571,True
+4,amp1__std,92.8571,True
+4,amp1__min,92.8571,True
+4,amp1__max,92.8571,True
+4,amp2__mean,92.8571,True
+4,amp2__std,92.8571,True
+4,amp2__min,92.8571,True
+4,amp2__max,92.8571,True
+4,FQtyL__mean,0.0,False
+4,FQtyL__std,0.0,False
+4,FQtyL__min,0.0,False
+4,FQtyL__max,0.0,False
+4,FQtyR__mean,92.8571,True
+4,FQtyR__std,92.8571,True
+4,FQtyR__min,92.8571,True
+4,FQtyR__max,92.8571,True
+4,E1 FFlow__mean,92.8571,True
+4,E1 FFlow__std,92.8571,True
+4,E1 FFlow__min,92.8571,True
+4,E1 FFlow__max,92.8571,True
+4,E1 OilT__mean,92.8571,True
+4,E1 OilT__std,92.8571,True
+4,E1 OilT__min,92.8571,True
+4,E1 OilT__max,92.8571,True
+4,E1 OilP__mean,92.8571,True
+4,E1 OilP__std,92.8571,True
+4,E1 OilP__min,92.8571,True
+4,E1 OilP__max,92.8571,True
+4,E1 RPM__mean,92.8571,True
+4,E1 RPM__std,92.8571,True
+4,E1 RPM__min,92.8571,True
+4,E1 RPM__max,92.8571,True
+4,E1 CHT1__mean,92.8571,True
+4,E1 CHT1__std,92.8571,True
+4,E1 CHT1__min,92.8571,True
+4,E1 CHT1__max,92.8571,True
+4,E1 CHT2__mean,92.8571,True
+4,E1 CHT2__std,92.8571,True
+4,E1 CHT2__min,92.8571,True
+4,E1 CHT2__max,92.8571,True
+4,E1 CHT3__mean,92.8571,True
+4,E1 CHT3__std,92.8571,True
+4,E1 CHT3__min,92.8571,True
+4,E1 CHT3__max,92.8571,True
+4,E1 CHT4__mean,92.8571,True
+4,E1 CHT4__std,92.8571,True
+4,E1 CHT4__min,92.8571,True
+4,E1 CHT4__max,92.8571,True
+4,E1 EGT1__mean,92.8571,True
+4,E1 EGT1__std,92.8571,True
+4,E1 EGT1__min,92.8571,True
+4,E1 EGT1__max,92.8571,True
+4,E1 EGT2__mean,92.8571,True
+4,E1 EGT2__std,92.8571,True
+4,E1 EGT2__min,92.8571,True
+4,E1 EGT2__max,92.8571,True
+4,E1 EGT3__mean,92.8571,True
+4,E1 EGT3__std,92.8571,True
+4,E1 EGT3__min,92.8571,True
+4,E1 EGT3__max,92.8571,True
+4,E1 EGT4__mean,92.8571,True
+4,E1 EGT4__std,92.8571,True
+4,E1 EGT4__min,92.8571,True
+4,E1 EGT4__max,92.8571,True
+4,OAT__mean,92.8571,True
+4,OAT__std,92.8571,True
+4,OAT__min,92.8571,True
+4,OAT__max,92.8571,True
+4,IAS__mean,92.8571,True
+4,IAS__std,92.8571,True
+4,IAS__min,92.8571,True
+4,IAS__max,92.8571,True
+4,VSpd__mean,92.8571,True
+4,VSpd__std,92.8571,True
+4,VSpd__min,92.8571,True
+4,VSpd__max,92.8571,True
+4,NormAc__mean,92.8571,True
+4,NormAc__std,92.8571,True
+4,NormAc__min,92.8571,True
+4,NormAc__max,92.8571,True
+4,AltMSL__mean,0.0,False
+4,AltMSL__std,0.0,False
+4,AltMSL__min,0.0,False
+4,AltMSL__max,0.0,False
+5,volt1__mean,100.0,True
+5,volt1__std,100.0,True
+5,volt1__min,100.0,True
+5,volt1__max,100.0,True
+5,volt2__mean,100.0,True
+5,volt2__std,100.0,True
+5,volt2__min,100.0,True
+5,volt2__max,100.0,True
+5,amp1__mean,100.0,True
+5,amp1__std,100.0,True
+5,amp1__min,100.0,True
+5,amp1__max,100.0,True
+5,amp2__mean,100.0,True
+5,amp2__std,100.0,True
+5,amp2__min,100.0,True
+5,amp2__max,100.0,True
+5,FQtyL__mean,100.0,True
+5,FQtyL__std,100.0,True
+5,FQtyL__min,100.0,True
+5,FQtyL__max,100.0,True
+5,FQtyR__mean,100.0,True
+5,FQtyR__std,100.0,True
+5,FQtyR__min,100.0,True
+5,FQtyR__max,100.0,True
+5,E1 FFlow__mean,100.0,True
+5,E1 FFlow__std,100.0,True
+5,E1 FFlow__min,100.0,True
+5,E1 FFlow__max,100.0,True
+5,E1 OilT__mean,100.0,True
+5,E1 OilT__std,100.0,True
+5,E1 OilT__min,100.0,True
+5,E1 OilT__max,100.0,True
+5,E1 OilP__mean,100.0,True
+5,E1 OilP__std,100.0,True
+5,E1 OilP__min,100.0,True
+5,E1 OilP__max,100.0,True
+5,E1 RPM__mean,100.0,True
+5,E1 RPM__std,100.0,True
+5,E1 RPM__min,100.0,True
+5,E1 RPM__max,100.0,True
+5,E1 CHT1__mean,100.0,True
+5,E1 CHT1__std,100.0,True
+5,E1 CHT1__min,100.0,True
+5,E1 CHT1__max,100.0,True
+5,E1 CHT2__mean,100.0,True
+5,E1 CHT2__std,100.0,True
+5,E1 CHT2__min,100.0,True
+5,E1 CHT2__max,100.0,True
+5,E1 CHT3__mean,100.0,True
+5,E1 CHT3__std,100.0,True
+5,E1 CHT3__min,100.0,True
+5,E1 CHT3__max,100.0,True
+5,E1 CHT4__mean,100.0,True
+5,E1 CHT4__std,100.0,True
+5,E1 CHT4__min,100.0,True
+5,E1 CHT4__max,100.0,True
+5,E1 EGT1__mean,100.0,True
+5,E1 EGT1__std,100.0,True
+5,E1 EGT1__min,100.0,True
+5,E1 EGT1__max,100.0,True
+5,E1 EGT2__mean,100.0,True
+5,E1 EGT2__std,100.0,True
+5,E1 EGT2__min,100.0,True
+5,E1 EGT2__max,100.0,True
+5,E1 EGT3__mean,100.0,True
+5,E1 EGT3__std,100.0,True
+5,E1 EGT3__min,100.0,True
+5,E1 EGT3__max,100.0,True
+5,E1 EGT4__mean,100.0,True
+5,E1 EGT4__std,100.0,True
+5,E1 EGT4__min,100.0,True
+5,E1 EGT4__max,100.0,True
+5,OAT__mean,100.0,True
+5,OAT__std,100.0,True
+5,OAT__min,100.0,True
+5,OAT__max,100.0,True
+5,IAS__mean,100.0,True
+5,IAS__std,100.0,True
+5,IAS__min,100.0,True
+5,IAS__max,100.0,True
+5,VSpd__mean,100.0,True
+5,VSpd__std,100.0,True
+5,VSpd__min,100.0,True
+5,VSpd__max,100.0,True
+5,NormAc__mean,100.0,True
+5,NormAc__std,100.0,True
+5,NormAc__min,100.0,True
+5,NormAc__max,100.0,True
+5,AltMSL__mean,99.8536,True
+5,AltMSL__std,99.8536,True
+5,AltMSL__min,99.8536,True
+5,AltMSL__max,99.8536,True
+7,volt1__mean,100.0,True
+7,volt1__std,100.0,True
+7,volt1__min,100.0,True
+7,volt1__max,100.0,True
+7,volt2__mean,100.0,True
+7,volt2__std,100.0,True
+7,volt2__min,100.0,True
+7,volt2__max,100.0,True
+7,amp1__mean,100.0,True
+7,amp1__std,100.0,True
+7,amp1__min,100.0,True
+7,amp1__max,100.0,True
+7,amp2__mean,100.0,True
+7,amp2__std,100.0,True
+7,amp2__min,100.0,True
+7,amp2__max,100.0,True
+7,FQtyL__mean,100.0,True
+7,FQtyL__std,100.0,True
+7,FQtyL__min,100.0,True
+7,FQtyL__max,100.0,True
+7,FQtyR__mean,100.0,True
+7,FQtyR__std,100.0,True
+7,FQtyR__min,100.0,True
+7,FQtyR__max,100.0,True
+7,E1 FFlow__mean,100.0,True
+7,E1 FFlow__std,100.0,True
+7,E1 FFlow__min,100.0,True
+7,E1 FFlow__max,100.0,True
+7,E1 OilT__mean,100.0,True
+7,E1 OilT__std,100.0,True
+7,E1 OilT__min,100.0,True
+7,E1 OilT__max,100.0,True
+7,E1 OilP__mean,99.9713,True
+7,E1 OilP__std,99.9713,True
+7,E1 OilP__min,99.9713,True
+7,E1 OilP__max,99.9713,True
+7,E1 RPM__mean,99.9713,True
+7,E1 RPM__std,99.9713,True
+7,E1 RPM__min,99.9713,True
+7,E1 RPM__max,99.9713,True
+7,E1 CHT1__mean,99.9713,True
+7,E1 CHT1__std,99.9713,True
+7,E1 CHT1__min,99.9713,True
+7,E1 CHT1__max,99.9713,True
+7,E1 CHT2__mean,99.9713,True
+7,E1 CHT2__std,99.9713,True
+7,E1 CHT2__min,99.9713,True
+7,E1 CHT2__max,99.9713,True
+7,E1 CHT3__mean,99.9713,True
+7,E1 CHT3__std,99.9713,True
+7,E1 CHT3__min,99.9713,True
+7,E1 CHT3__max,99.9713,True
+7,E1 CHT4__mean,99.9713,True
+7,E1 CHT4__std,99.9713,True
+7,E1 CHT4__min,99.9713,True
+7,E1 CHT4__max,99.9713,True
+7,E1 EGT1__mean,99.9713,True
+7,E1 EGT1__std,99.9713,True
+7,E1 EGT1__min,99.9713,True
+7,E1 EGT1__max,99.9713,True
+7,E1 EGT2__mean,99.9713,True
+7,E1 EGT2__std,99.9713,True
+7,E1 EGT2__min,99.9713,True
+7,E1 EGT2__max,99.9713,True
+7,E1 EGT3__mean,99.9713,True
+7,E1 EGT3__std,99.9713,True
+7,E1 EGT3__min,99.9713,True
+7,E1 EGT3__max,99.9713,True
+7,E1 EGT4__mean,99.9713,True
+7,E1 EGT4__std,99.9713,True
+7,E1 EGT4__min,99.9713,True
+7,E1 EGT4__max,99.9713,True
+7,OAT__mean,100.0,True
+7,OAT__std,100.0,True
+7,OAT__min,100.0,True
+7,OAT__max,100.0,True
+7,IAS__mean,100.0,True
+7,IAS__std,100.0,True
+7,IAS__min,100.0,True
+7,IAS__max,100.0,True
+7,VSpd__mean,100.0,True
+7,VSpd__std,100.0,True
+7,VSpd__min,100.0,True
+7,VSpd__max,100.0,True
+7,NormAc__mean,100.0,True
+7,NormAc__std,100.0,True
+7,NormAc__min,100.0,True
+7,NormAc__max,100.0,True
+7,AltMSL__mean,100.0,True
+7,AltMSL__std,100.0,True
+7,AltMSL__min,100.0,True
+7,AltMSL__max,100.0,True
+8,volt1__mean,100.0,True
+8,volt1__std,100.0,True
+8,volt1__min,100.0,True
+8,volt1__max,100.0,True
+8,volt2__mean,99.6198,True
+8,volt2__std,99.6198,True
+8,volt2__min,99.6198,True
+8,volt2__max,99.6198,True
+8,amp1__mean,99.6198,True
+8,amp1__std,99.6198,True
+8,amp1__min,99.6198,True
+8,amp1__max,99.6198,True
+8,amp2__mean,99.6198,True
+8,amp2__std,99.6198,True
+8,amp2__min,99.6198,True
+8,amp2__max,99.6198,True
+8,FQtyL__mean,99.6198,True
+8,FQtyL__std,99.6198,True
+8,FQtyL__min,99.6198,True
+8,FQtyL__max,99.6198,True
+8,FQtyR__mean,99.6198,True
+8,FQtyR__std,99.6198,True
+8,FQtyR__min,99.6198,True
+8,FQtyR__max,99.6198,True
+8,E1 FFlow__mean,99.6198,True
+8,E1 FFlow__std,99.6198,True
+8,E1 FFlow__min,99.6198,True
+8,E1 FFlow__max,99.6198,True
+8,E1 OilT__mean,99.6198,True
+8,E1 OilT__std,99.6198,True
+8,E1 OilT__min,99.6198,True
+8,E1 OilT__max,99.6198,True
+8,E1 OilP__mean,99.6198,True
+8,E1 OilP__std,99.6198,True
+8,E1 OilP__min,99.6198,True
+8,E1 OilP__max,99.6198,True
+8,E1 RPM__mean,99.6198,True
+8,E1 RPM__std,99.6198,True
+8,E1 RPM__min,99.6198,True
+8,E1 RPM__max,99.6198,True
+8,E1 CHT1__mean,99.6198,True
+8,E1 CHT1__std,99.6198,True
+8,E1 CHT1__min,99.6198,True
+8,E1 CHT1__max,99.6198,True
+8,E1 CHT2__mean,99.6198,True
+8,E1 CHT2__std,99.6198,True
+8,E1 CHT2__min,99.6198,True
+8,E1 CHT2__max,99.6198,True
+8,E1 CHT3__mean,99.6198,True
+8,E1 CHT3__std,99.6198,True
+8,E1 CHT3__min,99.6198,True
+8,E1 CHT3__max,99.6198,True
+8,E1 CHT4__mean,99.6198,True
+8,E1 CHT4__std,99.6198,True
+8,E1 CHT4__min,99.6198,True
+8,E1 CHT4__max,99.6198,True
+8,E1 EGT1__mean,99.6198,True
+8,E1 EGT1__std,99.6198,True
+8,E1 EGT1__min,99.6198,True
+8,E1 EGT1__max,99.6198,True
+8,E1 EGT2__mean,99.6198,True
+8,E1 EGT2__std,99.6198,True
+8,E1 EGT2__min,99.6198,True
+8,E1 EGT2__max,99.6198,True
+8,E1 EGT3__mean,99.6198,True
+8,E1 EGT3__std,99.6198,True
+8,E1 EGT3__min,99.6198,True
+8,E1 EGT3__max,99.6198,True
+8,E1 EGT4__mean,99.6198,True
+8,E1 EGT4__std,99.6198,True
+8,E1 EGT4__min,99.6198,True
+8,E1 EGT4__max,99.6198,True
+8,OAT__mean,100.0,True
+8,OAT__std,100.0,True
+8,OAT__min,100.0,True
+8,OAT__max,100.0,True
+8,IAS__mean,100.0,True
+8,IAS__std,100.0,True
+8,IAS__min,100.0,True
+8,IAS__max,100.0,True
+8,VSpd__mean,100.0,True
+8,VSpd__std,100.0,True
+8,VSpd__min,100.0,True
+8,VSpd__max,100.0,True
+8,NormAc__mean,68.8213,False
+8,NormAc__std,68.8213,False
+8,NormAc__min,68.8213,False
+8,NormAc__max,68.8213,False
+8,AltMSL__mean,86.3118,False
+8,AltMSL__std,86.3118,False
+8,AltMSL__min,86.3118,False
+8,AltMSL__max,86.3118,False
+9,volt1__mean,100.0,True
+9,volt1__std,100.0,True
+9,volt1__min,100.0,True
+9,volt1__max,100.0,True
+9,volt2__mean,100.0,True
+9,volt2__std,100.0,True
+9,volt2__min,100.0,True
+9,volt2__max,100.0,True
+9,amp1__mean,100.0,True
+9,amp1__std,100.0,True
+9,amp1__min,100.0,True
+9,amp1__max,100.0,True
+9,amp2__mean,100.0,True
+9,amp2__std,100.0,True
+9,amp2__min,100.0,True
+9,amp2__max,100.0,True
+9,FQtyL__mean,100.0,True
+9,FQtyL__std,100.0,True
+9,FQtyL__min,100.0,True
+9,FQtyL__max,100.0,True
+9,FQtyR__mean,100.0,True
+9,FQtyR__std,100.0,True
+9,FQtyR__min,100.0,True
+9,FQtyR__max,100.0,True
+9,E1 FFlow__mean,100.0,True
+9,E1 FFlow__std,100.0,True
+9,E1 FFlow__min,100.0,True
+9,E1 FFlow__max,100.0,True
+9,E1 OilT__mean,100.0,True
+9,E1 OilT__std,100.0,True
+9,E1 OilT__min,100.0,True
+9,E1 OilT__max,100.0,True
+9,E1 OilP__mean,100.0,True
+9,E1 OilP__std,100.0,True
+9,E1 OilP__min,100.0,True
+9,E1 OilP__max,100.0,True
+9,E1 RPM__mean,100.0,True
+9,E1 RPM__std,100.0,True
+9,E1 RPM__min,100.0,True
+9,E1 RPM__max,100.0,True
+9,E1 CHT1__mean,99.9799,True
+9,E1 CHT1__std,99.9799,True
+9,E1 CHT1__min,99.9799,True
+9,E1 CHT1__max,99.9799,True
+9,E1 CHT2__mean,99.9799,True
+9,E1 CHT2__std,99.9799,True
+9,E1 CHT2__min,99.9799,True
+9,E1 CHT2__max,99.9799,True
+9,E1 CHT3__mean,99.9799,True
+9,E1 CHT3__std,99.9799,True
+9,E1 CHT3__min,99.9799,True
+9,E1 CHT3__max,99.9799,True
+9,E1 CHT4__mean,99.9799,True
+9,E1 CHT4__std,99.9799,True
+9,E1 CHT4__min,99.9799,True
+9,E1 CHT4__max,99.9799,True
+9,E1 EGT1__mean,99.9799,True
+9,E1 EGT1__std,99.9799,True
+9,E1 EGT1__min,99.9799,True
+9,E1 EGT1__max,99.9799,True
+9,E1 EGT2__mean,99.9799,True
+9,E1 EGT2__std,99.9799,True
+9,E1 EGT2__min,99.9799,True
+9,E1 EGT2__max,99.9799,True
+9,E1 EGT3__mean,99.9799,True
+9,E1 EGT3__std,99.9799,True
+9,E1 EGT3__min,99.9799,True
+9,E1 EGT3__max,99.9799,True
+9,E1 EGT4__mean,99.9799,True
+9,E1 EGT4__std,99.9799,True
+9,E1 EGT4__min,99.9799,True
+9,E1 EGT4__max,99.9799,True
+9,OAT__mean,100.0,True
+9,OAT__std,100.0,True
+9,OAT__min,100.0,True
+9,OAT__max,100.0,True
+9,IAS__mean,100.0,True
+9,IAS__std,100.0,True
+9,IAS__min,100.0,True
+9,IAS__max,100.0,True
+9,VSpd__mean,100.0,True
+9,VSpd__std,100.0,True
+9,VSpd__min,100.0,True
+9,VSpd__max,100.0,True
+9,NormAc__mean,100.0,True
+9,NormAc__std,100.0,True
+9,NormAc__min,100.0,True
+9,NormAc__max,100.0,True
+9,AltMSL__mean,99.9799,True
+9,AltMSL__std,99.9799,True
+9,AltMSL__min,99.9799,True
+9,AltMSL__max,99.9799,True
+11,volt1__mean,99.9808,True
+11,volt1__std,99.9808,True
+11,volt1__min,99.9808,True
+11,volt1__max,99.9808,True
+11,volt2__mean,99.9808,True
+11,volt2__std,99.9808,True
+11,volt2__min,99.9808,True
+11,volt2__max,99.9808,True
+11,amp1__mean,99.9808,True
+11,amp1__std,99.9808,True
+11,amp1__min,99.9808,True
+11,amp1__max,99.9808,True
+11,amp2__mean,99.9808,True
+11,amp2__std,99.9808,True
+11,amp2__min,99.9808,True
+11,amp2__max,99.9808,True
+11,FQtyL__mean,99.9808,True
+11,FQtyL__std,99.9808,True
+11,FQtyL__min,99.9808,True
+11,FQtyL__max,99.9808,True
+11,FQtyR__mean,99.9808,True
+11,FQtyR__std,99.9808,True
+11,FQtyR__min,99.9808,True
+11,FQtyR__max,99.9808,True
+11,E1 FFlow__mean,99.9808,True
+11,E1 FFlow__std,99.9808,True
+11,E1 FFlow__min,99.9808,True
+11,E1 FFlow__max,99.9808,True
+11,E1 OilT__mean,99.9808,True
+11,E1 OilT__std,99.9808,True
+11,E1 OilT__min,99.9808,True
+11,E1 OilT__max,99.9808,True
+11,E1 OilP__mean,99.9808,True
+11,E1 OilP__std,99.9808,True
+11,E1 OilP__min,99.9808,True
+11,E1 OilP__max,99.9808,True
+11,E1 RPM__mean,99.9808,True
+11,E1 RPM__std,99.9808,True
+11,E1 RPM__min,99.9808,True
+11,E1 RPM__max,99.9808,True
+11,E1 CHT1__mean,99.9808,True
+11,E1 CHT1__std,99.9808,True
+11,E1 CHT1__min,99.9808,True
+11,E1 CHT1__max,99.9808,True
+11,E1 CHT2__mean,99.9808,True
+11,E1 CHT2__std,99.9808,True
+11,E1 CHT2__min,99.9808,True
+11,E1 CHT2__max,99.9808,True
+11,E1 CHT3__mean,99.9808,True
+11,E1 CHT3__std,99.9808,True
+11,E1 CHT3__min,99.9808,True
+11,E1 CHT3__max,99.9808,True
+11,E1 CHT4__mean,99.9808,True
+11,E1 CHT4__std,99.9808,True
+11,E1 CHT4__min,99.9808,True
+11,E1 CHT4__max,99.9808,True
+11,E1 EGT1__mean,99.9808,True
+11,E1 EGT1__std,99.9808,True
+11,E1 EGT1__min,99.9808,True
+11,E1 EGT1__max,99.9808,True
+11,E1 EGT2__mean,99.9808,True
+11,E1 EGT2__std,99.9808,True
+11,E1 EGT2__min,99.9808,True
+11,E1 EGT2__max,99.9808,True
+11,E1 EGT3__mean,99.9808,True
+11,E1 EGT3__std,99.9808,True
+11,E1 EGT3__min,99.9808,True
+11,E1 EGT3__max,99.9808,True
+11,E1 EGT4__mean,99.9808,True
+11,E1 EGT4__std,99.9808,True
+11,E1 EGT4__min,99.9808,True
+11,E1 EGT4__max,99.9808,True
+11,OAT__mean,100.0,True
+11,OAT__std,100.0,True
+11,OAT__min,100.0,True
+11,OAT__max,100.0,True
+11,IAS__mean,100.0,True
+11,IAS__std,100.0,True
+11,IAS__min,100.0,True
+11,IAS__max,100.0,True
+11,VSpd__mean,100.0,True
+11,VSpd__std,100.0,True
+11,VSpd__min,100.0,True
+11,VSpd__max,100.0,True
+11,NormAc__mean,99.9808,True
+11,NormAc__std,99.9808,True
+11,NormAc__min,99.9808,True
+11,NormAc__max,99.9808,True
+11,AltMSL__mean,100.0,True
+11,AltMSL__std,100.0,True
+11,AltMSL__min,100.0,True
+11,AltMSL__max,100.0,True
+13,volt1__mean,100.0,True
+13,volt1__std,100.0,True
+13,volt1__min,100.0,True
+13,volt1__max,100.0,True
+13,volt2__mean,100.0,True
+13,volt2__std,100.0,True
+13,volt2__min,100.0,True
+13,volt2__max,100.0,True
+13,amp1__mean,100.0,True
+13,amp1__std,100.0,True
+13,amp1__min,100.0,True
+13,amp1__max,100.0,True
+13,amp2__mean,100.0,True
+13,amp2__std,100.0,True
+13,amp2__min,100.0,True
+13,amp2__max,100.0,True
+13,FQtyL__mean,100.0,True
+13,FQtyL__std,100.0,True
+13,FQtyL__min,100.0,True
+13,FQtyL__max,100.0,True
+13,FQtyR__mean,100.0,True
+13,FQtyR__std,100.0,True
+13,FQtyR__min,100.0,True
+13,FQtyR__max,100.0,True
+13,E1 FFlow__mean,100.0,True
+13,E1 FFlow__std,100.0,True
+13,E1 FFlow__min,100.0,True
+13,E1 FFlow__max,100.0,True
+13,E1 OilT__mean,100.0,True
+13,E1 OilT__std,100.0,True
+13,E1 OilT__min,100.0,True
+13,E1 OilT__max,100.0,True
+13,E1 OilP__mean,100.0,True
+13,E1 OilP__std,100.0,True
+13,E1 OilP__min,100.0,True
+13,E1 OilP__max,100.0,True
+13,E1 RPM__mean,100.0,True
+13,E1 RPM__std,100.0,True
+13,E1 RPM__min,100.0,True
+13,E1 RPM__max,100.0,True
+13,E1 CHT1__mean,100.0,True
+13,E1 CHT1__std,100.0,True
+13,E1 CHT1__min,100.0,True
+13,E1 CHT1__max,100.0,True
+13,E1 CHT2__mean,100.0,True
+13,E1 CHT2__std,100.0,True
+13,E1 CHT2__min,100.0,True
+13,E1 CHT2__max,100.0,True
+13,E1 CHT3__mean,100.0,True
+13,E1 CHT3__std,100.0,True
+13,E1 CHT3__min,100.0,True
+13,E1 CHT3__max,100.0,True
+13,E1 CHT4__mean,100.0,True
+13,E1 CHT4__std,100.0,True
+13,E1 CHT4__min,100.0,True
+13,E1 CHT4__max,100.0,True
+13,E1 EGT1__mean,100.0,True
+13,E1 EGT1__std,100.0,True
+13,E1 EGT1__min,100.0,True
+13,E1 EGT1__max,100.0,True
+13,E1 EGT2__mean,100.0,True
+13,E1 EGT2__std,100.0,True
+13,E1 EGT2__min,100.0,True
+13,E1 EGT2__max,100.0,True
+13,E1 EGT3__mean,100.0,True
+13,E1 EGT3__std,100.0,True
+13,E1 EGT3__min,100.0,True
+13,E1 EGT3__max,100.0,True
+13,E1 EGT4__mean,100.0,True
+13,E1 EGT4__std,100.0,True
+13,E1 EGT4__min,100.0,True
+13,E1 EGT4__max,100.0,True
+13,OAT__mean,100.0,True
+13,OAT__std,100.0,True
+13,OAT__min,100.0,True
+13,OAT__max,100.0,True
+13,IAS__mean,100.0,True
+13,IAS__std,100.0,True
+13,IAS__min,100.0,True
+13,IAS__max,100.0,True
+13,VSpd__mean,100.0,True
+13,VSpd__std,100.0,True
+13,VSpd__min,100.0,True
+13,VSpd__max,100.0,True
+13,NormAc__mean,100.0,True
+13,NormAc__std,100.0,True
+13,NormAc__min,100.0,True
+13,NormAc__max,100.0,True
+13,AltMSL__mean,99.979,True
+13,AltMSL__std,99.979,True
+13,AltMSL__min,99.979,True
+13,AltMSL__max,99.979,True
+16,volt1__mean,99.7778,True
+16,volt1__std,99.7778,True
+16,volt1__min,99.7778,True
+16,volt1__max,99.7778,True
+16,volt2__mean,99.7778,True
+16,volt2__std,99.7778,True
+16,volt2__min,99.7778,True
+16,volt2__max,99.7778,True
+16,amp1__mean,99.7778,True
+16,amp1__std,99.7778,True
+16,amp1__min,99.7778,True
+16,amp1__max,99.7778,True
+16,amp2__mean,99.7778,True
+16,amp2__std,99.7778,True
+16,amp2__min,99.7778,True
+16,amp2__max,99.7778,True
+16,FQtyL__mean,99.7778,True
+16,FQtyL__std,99.7778,True
+16,FQtyL__min,99.7778,True
+16,FQtyL__max,99.7778,True
+16,FQtyR__mean,99.7778,True
+16,FQtyR__std,99.7778,True
+16,FQtyR__min,99.7778,True
+16,FQtyR__max,99.7778,True
+16,E1 FFlow__mean,99.7778,True
+16,E1 FFlow__std,99.7778,True
+16,E1 FFlow__min,99.7778,True
+16,E1 FFlow__max,99.7778,True
+16,E1 OilT__mean,99.7778,True
+16,E1 OilT__std,99.7778,True
+16,E1 OilT__min,99.7778,True
+16,E1 OilT__max,99.7778,True
+16,E1 OilP__mean,99.7778,True
+16,E1 OilP__std,99.7778,True
+16,E1 OilP__min,99.7778,True
+16,E1 OilP__max,99.7778,True
+16,E1 RPM__mean,99.7778,True
+16,E1 RPM__std,99.7778,True
+16,E1 RPM__min,99.7778,True
+16,E1 RPM__max,99.7778,True
+16,E1 CHT1__mean,99.7778,True
+16,E1 CHT1__std,99.7778,True
+16,E1 CHT1__min,99.7778,True
+16,E1 CHT1__max,99.7778,True
+16,E1 CHT2__mean,99.7778,True
+16,E1 CHT2__std,99.7778,True
+16,E1 CHT2__min,99.7778,True
+16,E1 CHT2__max,99.7778,True
+16,E1 CHT3__mean,99.7778,True
+16,E1 CHT3__std,99.7778,True
+16,E1 CHT3__min,99.7778,True
+16,E1 CHT3__max,99.7778,True
+16,E1 CHT4__mean,99.7778,True
+16,E1 CHT4__std,99.7778,True
+16,E1 CHT4__min,99.7778,True
+16,E1 CHT4__max,99.7778,True
+16,E1 EGT1__mean,99.7778,True
+16,E1 EGT1__std,99.7778,True
+16,E1 EGT1__min,99.7778,True
+16,E1 EGT1__max,99.7778,True
+16,E1 EGT2__mean,99.7778,True
+16,E1 EGT2__std,99.7778,True
+16,E1 EGT2__min,99.7778,True
+16,E1 EGT2__max,99.7778,True
+16,E1 EGT3__mean,99.7778,True
+16,E1 EGT3__std,99.7778,True
+16,E1 EGT3__min,99.7778,True
+16,E1 EGT3__max,99.7778,True
+16,E1 EGT4__mean,99.7778,True
+16,E1 EGT4__std,99.7778,True
+16,E1 EGT4__min,99.7778,True
+16,E1 EGT4__max,99.7778,True
+16,OAT__mean,100.0,True
+16,OAT__std,100.0,True
+16,OAT__min,100.0,True
+16,OAT__max,100.0,True
+16,IAS__mean,99.7778,True
+16,IAS__std,99.7778,True
+16,IAS__min,99.7778,True
+16,IAS__max,99.7778,True
+16,VSpd__mean,99.7778,True
+16,VSpd__std,99.7778,True
+16,VSpd__min,99.7778,True
+16,VSpd__max,99.7778,True
+16,NormAc__mean,99.7778,True
+16,NormAc__std,99.7778,True
+16,NormAc__min,99.7778,True
+16,NormAc__max,99.7778,True
+16,AltMSL__mean,94.4444,True
+16,AltMSL__std,94.4444,True
+16,AltMSL__min,94.4444,True
+16,AltMSL__max,94.4444,True
+17,volt1__mean,99.9847,True
+17,volt1__std,99.9847,True
+17,volt1__min,99.9847,True
+17,volt1__max,99.9847,True
+17,volt2__mean,0.0,False
+17,volt2__std,0.0,False
+17,volt2__min,0.0,False
+17,volt2__max,0.0,False
+17,amp1__mean,99.9847,True
+17,amp1__std,99.9847,True
+17,amp1__min,99.9847,True
+17,amp1__max,99.9847,True
+17,amp2__mean,0.0,False
+17,amp2__std,0.0,False
+17,amp2__min,0.0,False
+17,amp2__max,0.0,False
+17,FQtyL__mean,99.9847,True
+17,FQtyL__std,99.9847,True
+17,FQtyL__min,99.9847,True
+17,FQtyL__max,99.9847,True
+17,FQtyR__mean,99.9847,True
+17,FQtyR__std,99.9847,True
+17,FQtyR__min,99.9847,True
+17,FQtyR__max,99.9847,True
+17,E1 FFlow__mean,99.9847,True
+17,E1 FFlow__std,99.9847,True
+17,E1 FFlow__min,99.9847,True
+17,E1 FFlow__max,99.9847,True
+17,E1 OilT__mean,99.9847,True
+17,E1 OilT__std,99.9847,True
+17,E1 OilT__min,99.9847,True
+17,E1 OilT__max,99.9847,True
+17,E1 OilP__mean,99.9847,True
+17,E1 OilP__std,99.9847,True
+17,E1 OilP__min,99.9847,True
+17,E1 OilP__max,99.9847,True
+17,E1 RPM__mean,99.9847,True
+17,E1 RPM__std,99.9847,True
+17,E1 RPM__min,99.9847,True
+17,E1 RPM__max,99.9847,True
+17,E1 CHT1__mean,99.9847,True
+17,E1 CHT1__std,99.9847,True
+17,E1 CHT1__min,99.9847,True
+17,E1 CHT1__max,99.9847,True
+17,E1 CHT2__mean,0.0,False
+17,E1 CHT2__std,0.0,False
+17,E1 CHT2__min,0.0,False
+17,E1 CHT2__max,0.0,False
+17,E1 CHT3__mean,0.0,False
+17,E1 CHT3__std,0.0,False
+17,E1 CHT3__min,0.0,False
+17,E1 CHT3__max,0.0,False
+17,E1 CHT4__mean,0.0,False
+17,E1 CHT4__std,0.0,False
+17,E1 CHT4__min,0.0,False
+17,E1 CHT4__max,0.0,False
+17,E1 EGT1__mean,99.9847,True
+17,E1 EGT1__std,99.9847,True
+17,E1 EGT1__min,99.9847,True
+17,E1 EGT1__max,99.9847,True
+17,E1 EGT2__mean,99.9847,True
+17,E1 EGT2__std,99.9847,True
+17,E1 EGT2__min,99.9847,True
+17,E1 EGT2__max,99.9847,True
+17,E1 EGT3__mean,99.9847,True
+17,E1 EGT3__std,99.9847,True
+17,E1 EGT3__min,99.9847,True
+17,E1 EGT3__max,99.9847,True
+17,E1 EGT4__mean,99.9847,True
+17,E1 EGT4__std,99.9847,True
+17,E1 EGT4__min,99.9847,True
+17,E1 EGT4__max,99.9847,True
+17,OAT__mean,100.0,True
+17,OAT__std,100.0,True
+17,OAT__min,100.0,True
+17,OAT__max,100.0,True
+17,IAS__mean,100.0,True
+17,IAS__std,100.0,True
+17,IAS__min,100.0,True
+17,IAS__max,100.0,True
+17,VSpd__mean,100.0,True
+17,VSpd__std,100.0,True
+17,VSpd__min,100.0,True
+17,VSpd__max,100.0,True
+17,NormAc__mean,99.9847,True
+17,NormAc__std,99.9847,True
+17,NormAc__min,99.9847,True
+17,NormAc__max,99.9847,True
+17,AltMSL__mean,100.0,True
+17,AltMSL__std,100.0,True
+17,AltMSL__min,100.0,True
+17,AltMSL__max,100.0,True
+18,volt1__mean,99.9574,True
+18,volt1__std,99.9574,True
+18,volt1__min,99.9574,True
+18,volt1__max,99.9574,True
+18,volt2__mean,99.9574,True
+18,volt2__std,99.9574,True
+18,volt2__min,99.9574,True
+18,volt2__max,99.9574,True
+18,amp1__mean,99.9574,True
+18,amp1__std,99.9574,True
+18,amp1__min,99.9574,True
+18,amp1__max,99.9574,True
+18,amp2__mean,99.9574,True
+18,amp2__std,99.9574,True
+18,amp2__min,99.9574,True
+18,amp2__max,99.9574,True
+18,FQtyL__mean,99.9574,True
+18,FQtyL__std,99.9574,True
+18,FQtyL__min,99.9574,True
+18,FQtyL__max,99.9574,True
+18,FQtyR__mean,99.9574,True
+18,FQtyR__std,99.9574,True
+18,FQtyR__min,99.9574,True
+18,FQtyR__max,99.9574,True
+18,E1 FFlow__mean,99.9574,True
+18,E1 FFlow__std,99.9574,True
+18,E1 FFlow__min,99.9574,True
+18,E1 FFlow__max,99.9574,True
+18,E1 OilT__mean,99.9574,True
+18,E1 OilT__std,99.9574,True
+18,E1 OilT__min,99.9574,True
+18,E1 OilT__max,99.9574,True
+18,E1 OilP__mean,99.9574,True
+18,E1 OilP__std,99.9574,True
+18,E1 OilP__min,99.9574,True
+18,E1 OilP__max,99.9574,True
+18,E1 RPM__mean,99.9574,True
+18,E1 RPM__std,99.9574,True
+18,E1 RPM__min,99.9574,True
+18,E1 RPM__max,99.9574,True
+18,E1 CHT1__mean,99.9574,True
+18,E1 CHT1__std,99.9574,True
+18,E1 CHT1__min,99.9574,True
+18,E1 CHT1__max,99.9574,True
+18,E1 CHT2__mean,99.9574,True
+18,E1 CHT2__std,99.9574,True
+18,E1 CHT2__min,99.9574,True
+18,E1 CHT2__max,99.9574,True
+18,E1 CHT3__mean,99.9574,True
+18,E1 CHT3__std,99.9574,True
+18,E1 CHT3__min,99.9574,True
+18,E1 CHT3__max,99.9574,True
+18,E1 CHT4__mean,99.9574,True
+18,E1 CHT4__std,99.9574,True
+18,E1 CHT4__min,99.9574,True
+18,E1 CHT4__max,99.9574,True
+18,E1 EGT1__mean,99.9574,True
+18,E1 EGT1__std,99.9574,True
+18,E1 EGT1__min,99.9574,True
+18,E1 EGT1__max,99.9574,True
+18,E1 EGT2__mean,99.9574,True
+18,E1 EGT2__std,99.9574,True
+18,E1 EGT2__min,99.9574,True
+18,E1 EGT2__max,99.9574,True
+18,E1 EGT3__mean,99.9574,True
+18,E1 EGT3__std,99.9574,True
+18,E1 EGT3__min,99.9574,True
+18,E1 EGT3__max,99.9574,True
+18,E1 EGT4__mean,99.9574,True
+18,E1 EGT4__std,99.9574,True
+18,E1 EGT4__min,99.9574,True
+18,E1 EGT4__max,99.9574,True
+18,OAT__mean,100.0,True
+18,OAT__std,100.0,True
+18,OAT__min,100.0,True
+18,OAT__max,100.0,True
+18,IAS__mean,100.0,True
+18,IAS__std,100.0,True
+18,IAS__min,100.0,True
+18,IAS__max,100.0,True
+18,VSpd__mean,100.0,True
+18,VSpd__std,100.0,True
+18,VSpd__min,100.0,True
+18,VSpd__max,100.0,True
+18,NormAc__mean,100.0,True
+18,NormAc__std,100.0,True
+18,NormAc__min,100.0,True
+18,NormAc__max,100.0,True
+18,AltMSL__mean,99.9574,True
+18,AltMSL__std,99.9574,True
+18,AltMSL__min,99.9574,True
+18,AltMSL__max,99.9574,True
+19,volt1__mean,92.8571,True
+19,volt1__std,92.8571,True
+19,volt1__min,92.8571,True
+19,volt1__max,92.8571,True
+19,volt2__mean,92.8571,True
+19,volt2__std,92.8571,True
+19,volt2__min,92.8571,True
+19,volt2__max,92.8571,True
+19,amp1__mean,92.8571,True
+19,amp1__std,92.8571,True
+19,amp1__min,92.8571,True
+19,amp1__max,92.8571,True
+19,amp2__mean,92.8571,True
+19,amp2__std,92.8571,True
+19,amp2__min,92.8571,True
+19,amp2__max,92.8571,True
+19,FQtyL__mean,92.8571,True
+19,FQtyL__std,92.8571,True
+19,FQtyL__min,92.8571,True
+19,FQtyL__max,92.8571,True
+19,FQtyR__mean,92.8571,True
+19,FQtyR__std,92.8571,True
+19,FQtyR__min,92.8571,True
+19,FQtyR__max,92.8571,True
+19,E1 FFlow__mean,92.8571,True
+19,E1 FFlow__std,92.8571,True
+19,E1 FFlow__min,92.8571,True
+19,E1 FFlow__max,92.8571,True
+19,E1 OilT__mean,92.8571,True
+19,E1 OilT__std,92.8571,True
+19,E1 OilT__min,92.8571,True
+19,E1 OilT__max,92.8571,True
+19,E1 OilP__mean,92.8571,True
+19,E1 OilP__std,92.8571,True
+19,E1 OilP__min,92.8571,True
+19,E1 OilP__max,92.8571,True
+19,E1 RPM__mean,92.8571,True
+19,E1 RPM__std,92.8571,True
+19,E1 RPM__min,92.8571,True
+19,E1 RPM__max,92.8571,True
+19,E1 CHT1__mean,92.8571,True
+19,E1 CHT1__std,92.8571,True
+19,E1 CHT1__min,92.8571,True
+19,E1 CHT1__max,92.8571,True
+19,E1 CHT2__mean,92.8571,True
+19,E1 CHT2__std,92.8571,True
+19,E1 CHT2__min,92.8571,True
+19,E1 CHT2__max,92.8571,True
+19,E1 CHT3__mean,92.8571,True
+19,E1 CHT3__std,92.8571,True
+19,E1 CHT3__min,92.8571,True
+19,E1 CHT3__max,92.8571,True
+19,E1 CHT4__mean,92.8571,True
+19,E1 CHT4__std,92.8571,True
+19,E1 CHT4__min,92.8571,True
+19,E1 CHT4__max,92.8571,True
+19,E1 EGT1__mean,92.8571,True
+19,E1 EGT1__std,92.8571,True
+19,E1 EGT1__min,92.8571,True
+19,E1 EGT1__max,92.8571,True
+19,E1 EGT2__mean,92.8571,True
+19,E1 EGT2__std,92.8571,True
+19,E1 EGT2__min,92.8571,True
+19,E1 EGT2__max,92.8571,True
+19,E1 EGT3__mean,92.8571,True
+19,E1 EGT3__std,92.8571,True
+19,E1 EGT3__min,92.8571,True
+19,E1 EGT3__max,92.8571,True
+19,E1 EGT4__mean,92.8571,True
+19,E1 EGT4__std,92.8571,True
+19,E1 EGT4__min,92.8571,True
+19,E1 EGT4__max,92.8571,True
+19,OAT__mean,92.8571,True
+19,OAT__std,92.8571,True
+19,OAT__min,92.8571,True
+19,OAT__max,92.8571,True
+19,IAS__mean,92.8571,True
+19,IAS__std,92.8571,True
+19,IAS__min,92.8571,True
+19,IAS__max,92.8571,True
+19,VSpd__mean,92.8571,True
+19,VSpd__std,92.8571,True
+19,VSpd__min,92.8571,True
+19,VSpd__max,92.8571,True
+19,NormAc__mean,0.0,False
+19,NormAc__std,0.0,False
+19,NormAc__min,0.0,False
+19,NormAc__max,0.0,False
+19,AltMSL__mean,0.0,False
+19,AltMSL__std,0.0,False
+19,AltMSL__min,0.0,False
+19,AltMSL__max,0.0,False
+20,volt1__mean,99.9795,True
+20,volt1__std,99.9795,True
+20,volt1__min,99.9795,True
+20,volt1__max,99.9795,True
+20,volt2__mean,99.9795,True
+20,volt2__std,99.9795,True
+20,volt2__min,99.9795,True
+20,volt2__max,99.9795,True
+20,amp1__mean,99.9795,True
+20,amp1__std,99.9795,True
+20,amp1__min,99.9795,True
+20,amp1__max,99.9795,True
+20,amp2__mean,99.9795,True
+20,amp2__std,99.9795,True
+20,amp2__min,99.9795,True
+20,amp2__max,99.9795,True
+20,FQtyL__mean,99.9795,True
+20,FQtyL__std,99.9795,True
+20,FQtyL__min,99.9795,True
+20,FQtyL__max,99.9795,True
+20,FQtyR__mean,99.9795,True
+20,FQtyR__std,99.9795,True
+20,FQtyR__min,99.9795,True
+20,FQtyR__max,99.9795,True
+20,E1 FFlow__mean,99.9795,True
+20,E1 FFlow__std,99.9795,True
+20,E1 FFlow__min,99.9795,True
+20,E1 FFlow__max,99.9795,True
+20,E1 OilT__mean,99.9795,True
+20,E1 OilT__std,99.9795,True
+20,E1 OilT__min,99.9795,True
+20,E1 OilT__max,99.9795,True
+20,E1 OilP__mean,99.9795,True
+20,E1 OilP__std,99.9795,True
+20,E1 OilP__min,99.9795,True
+20,E1 OilP__max,99.9795,True
+20,E1 RPM__mean,99.9795,True
+20,E1 RPM__std,99.9795,True
+20,E1 RPM__min,99.9795,True
+20,E1 RPM__max,99.9795,True
+20,E1 CHT1__mean,99.9795,True
+20,E1 CHT1__std,99.9795,True
+20,E1 CHT1__min,99.9795,True
+20,E1 CHT1__max,99.9795,True
+20,E1 CHT2__mean,99.9795,True
+20,E1 CHT2__std,99.9795,True
+20,E1 CHT2__min,99.9795,True
+20,E1 CHT2__max,99.9795,True
+20,E1 CHT3__mean,99.9795,True
+20,E1 CHT3__std,99.9795,True
+20,E1 CHT3__min,99.9795,True
+20,E1 CHT3__max,99.9795,True
+20,E1 CHT4__mean,99.9795,True
+20,E1 CHT4__std,99.9795,True
+20,E1 CHT4__min,99.9795,True
+20,E1 CHT4__max,99.9795,True
+20,E1 EGT1__mean,99.9795,True
+20,E1 EGT1__std,99.9795,True
+20,E1 EGT1__min,99.9795,True
+20,E1 EGT1__max,99.9795,True
+20,E1 EGT2__mean,99.9795,True
+20,E1 EGT2__std,99.9795,True
+20,E1 EGT2__min,99.9795,True
+20,E1 EGT2__max,99.9795,True
+20,E1 EGT3__mean,99.9795,True
+20,E1 EGT3__std,99.9795,True
+20,E1 EGT3__min,99.9795,True
+20,E1 EGT3__max,99.9795,True
+20,E1 EGT4__mean,99.9795,True
+20,E1 EGT4__std,99.9795,True
+20,E1 EGT4__min,99.9795,True
+20,E1 EGT4__max,99.9795,True
+20,OAT__mean,100.0,True
+20,OAT__std,100.0,True
+20,OAT__min,100.0,True
+20,OAT__max,100.0,True
+20,IAS__mean,100.0,True
+20,IAS__std,100.0,True
+20,IAS__min,100.0,True
+20,IAS__max,100.0,True
+20,VSpd__mean,100.0,True
+20,VSpd__std,100.0,True
+20,VSpd__min,100.0,True
+20,VSpd__max,100.0,True
+20,NormAc__mean,99.9795,True
+20,NormAc__std,99.9795,True
+20,NormAc__min,99.9795,True
+20,NormAc__max,99.9795,True
+20,AltMSL__mean,100.0,True
+20,AltMSL__std,100.0,True
+20,AltMSL__min,100.0,True
+20,AltMSL__max,100.0,True
+21,volt1__mean,99.9845,True
+21,volt1__std,99.9845,True
+21,volt1__min,99.9845,True
+21,volt1__max,99.9845,True
+21,volt2__mean,99.9845,True
+21,volt2__std,99.9845,True
+21,volt2__min,99.9845,True
+21,volt2__max,99.9845,True
+21,amp1__mean,99.9845,True
+21,amp1__std,99.9845,True
+21,amp1__min,99.9845,True
+21,amp1__max,99.9845,True
+21,amp2__mean,99.9845,True
+21,amp2__std,99.9845,True
+21,amp2__min,99.9845,True
+21,amp2__max,99.9845,True
+21,FQtyL__mean,99.9845,True
+21,FQtyL__std,99.9845,True
+21,FQtyL__min,99.9845,True
+21,FQtyL__max,99.9845,True
+21,FQtyR__mean,99.9845,True
+21,FQtyR__std,99.9845,True
+21,FQtyR__min,99.9845,True
+21,FQtyR__max,99.9845,True
+21,E1 FFlow__mean,99.9845,True
+21,E1 FFlow__std,99.9845,True
+21,E1 FFlow__min,99.9845,True
+21,E1 FFlow__max,99.9845,True
+21,E1 OilT__mean,99.9845,True
+21,E1 OilT__std,99.9845,True
+21,E1 OilT__min,99.9845,True
+21,E1 OilT__max,99.9845,True
+21,E1 OilP__mean,99.9845,True
+21,E1 OilP__std,99.9845,True
+21,E1 OilP__min,99.9845,True
+21,E1 OilP__max,99.9845,True
+21,E1 RPM__mean,99.9845,True
+21,E1 RPM__std,99.9845,True
+21,E1 RPM__min,99.9845,True
+21,E1 RPM__max,99.9845,True
+21,E1 CHT1__mean,99.9845,True
+21,E1 CHT1__std,99.9845,True
+21,E1 CHT1__min,99.9845,True
+21,E1 CHT1__max,99.9845,True
+21,E1 CHT2__mean,99.9845,True
+21,E1 CHT2__std,99.9845,True
+21,E1 CHT2__min,99.9845,True
+21,E1 CHT2__max,99.9845,True
+21,E1 CHT3__mean,99.9845,True
+21,E1 CHT3__std,99.9845,True
+21,E1 CHT3__min,99.9845,True
+21,E1 CHT3__max,99.9845,True
+21,E1 CHT4__mean,99.9845,True
+21,E1 CHT4__std,99.9845,True
+21,E1 CHT4__min,99.9845,True
+21,E1 CHT4__max,99.9845,True
+21,E1 EGT1__mean,99.9845,True
+21,E1 EGT1__std,99.9845,True
+21,E1 EGT1__min,99.9845,True
+21,E1 EGT1__max,99.9845,True
+21,E1 EGT2__mean,99.9845,True
+21,E1 EGT2__std,99.9845,True
+21,E1 EGT2__min,99.9845,True
+21,E1 EGT2__max,99.9845,True
+21,E1 EGT3__mean,99.9845,True
+21,E1 EGT3__std,99.9845,True
+21,E1 EGT3__min,99.9845,True
+21,E1 EGT3__max,99.9845,True
+21,E1 EGT4__mean,99.9845,True
+21,E1 EGT4__std,99.9845,True
+21,E1 EGT4__min,99.9845,True
+21,E1 EGT4__max,99.9845,True
+21,OAT__mean,99.9845,True
+21,OAT__std,99.9845,True
+21,OAT__min,99.9845,True
+21,OAT__max,99.9845,True
+21,IAS__mean,99.9845,True
+21,IAS__std,99.9845,True
+21,IAS__min,99.9845,True
+21,IAS__max,99.9845,True
+21,VSpd__mean,99.9845,True
+21,VSpd__std,99.9845,True
+21,VSpd__min,99.9845,True
+21,VSpd__max,99.9845,True
+21,NormAc__mean,99.9845,True
+21,NormAc__std,99.9845,True
+21,NormAc__min,99.9845,True
+21,NormAc__max,99.9845,True
+21,AltMSL__mean,99.9845,True
+21,AltMSL__std,99.9845,True
+21,AltMSL__min,99.9845,True
+21,AltMSL__max,99.9845,True
+22,volt1__mean,99.9806,True
+22,volt1__std,99.9806,True
+22,volt1__min,99.9806,True
+22,volt1__max,99.9806,True
+22,volt2__mean,99.9806,True
+22,volt2__std,99.9806,True
+22,volt2__min,99.9806,True
+22,volt2__max,99.9806,True
+22,amp1__mean,99.9806,True
+22,amp1__std,99.9806,True
+22,amp1__min,99.9806,True
+22,amp1__max,99.9806,True
+22,amp2__mean,99.9806,True
+22,amp2__std,99.9806,True
+22,amp2__min,99.9806,True
+22,amp2__max,99.9806,True
+22,FQtyL__mean,100.0,True
+22,FQtyL__std,100.0,True
+22,FQtyL__min,100.0,True
+22,FQtyL__max,100.0,True
+22,FQtyR__mean,100.0,True
+22,FQtyR__std,100.0,True
+22,FQtyR__min,100.0,True
+22,FQtyR__max,100.0,True
+22,E1 FFlow__mean,99.9806,True
+22,E1 FFlow__std,99.9806,True
+22,E1 FFlow__min,99.9806,True
+22,E1 FFlow__max,99.9806,True
+22,E1 OilT__mean,99.9806,True
+22,E1 OilT__std,99.9806,True
+22,E1 OilT__min,99.9806,True
+22,E1 OilT__max,99.9806,True
+22,E1 OilP__mean,99.9806,True
+22,E1 OilP__std,99.9806,True
+22,E1 OilP__min,99.9806,True
+22,E1 OilP__max,99.9806,True
+22,E1 RPM__mean,99.9806,True
+22,E1 RPM__std,99.9806,True
+22,E1 RPM__min,99.9806,True
+22,E1 RPM__max,99.9806,True
+22,E1 CHT1__mean,99.9806,True
+22,E1 CHT1__std,99.9806,True
+22,E1 CHT1__min,99.9806,True
+22,E1 CHT1__max,99.9806,True
+22,E1 CHT2__mean,99.9806,True
+22,E1 CHT2__std,99.9806,True
+22,E1 CHT2__min,99.9806,True
+22,E1 CHT2__max,99.9806,True
+22,E1 CHT3__mean,99.9612,True
+22,E1 CHT3__std,99.9612,True
+22,E1 CHT3__min,99.9612,True
+22,E1 CHT3__max,99.9612,True
+22,E1 CHT4__mean,99.9612,True
+22,E1 CHT4__std,99.9612,True
+22,E1 CHT4__min,99.9612,True
+22,E1 CHT4__max,99.9612,True
+22,E1 EGT1__mean,99.9612,True
+22,E1 EGT1__std,99.9612,True
+22,E1 EGT1__min,99.9612,True
+22,E1 EGT1__max,99.9612,True
+22,E1 EGT2__mean,99.9612,True
+22,E1 EGT2__std,99.9612,True
+22,E1 EGT2__min,99.9612,True
+22,E1 EGT2__max,99.9612,True
+22,E1 EGT3__mean,99.9612,True
+22,E1 EGT3__std,99.9612,True
+22,E1 EGT3__min,99.9612,True
+22,E1 EGT3__max,99.9612,True
+22,E1 EGT4__mean,99.9612,True
+22,E1 EGT4__std,99.9612,True
+22,E1 EGT4__min,99.9612,True
+22,E1 EGT4__max,99.9612,True
+22,OAT__mean,100.0,True
+22,OAT__std,100.0,True
+22,OAT__min,100.0,True
+22,OAT__max,100.0,True
+22,IAS__mean,100.0,True
+22,IAS__std,100.0,True
+22,IAS__min,100.0,True
+22,IAS__max,100.0,True
+22,VSpd__mean,100.0,True
+22,VSpd__std,100.0,True
+22,VSpd__min,100.0,True
+22,VSpd__max,100.0,True
+22,NormAc__mean,100.0,True
+22,NormAc__std,100.0,True
+22,NormAc__min,100.0,True
+22,NormAc__max,100.0,True
+22,AltMSL__mean,100.0,True
+22,AltMSL__std,100.0,True
+22,AltMSL__min,100.0,True
+22,AltMSL__max,100.0,True
+23,volt1__mean,99.7318,True
+23,volt1__std,99.7318,True
+23,volt1__min,99.7318,True
+23,volt1__max,99.7318,True
+23,volt2__mean,99.7318,True
+23,volt2__std,99.7318,True
+23,volt2__min,99.7318,True
+23,volt2__max,99.7318,True
+23,amp1__mean,99.7094,True
+23,amp1__std,99.7094,True
+23,amp1__min,99.7094,True
+23,amp1__max,99.7094,True
+23,amp2__mean,99.7318,True
+23,amp2__std,99.7318,True
+23,amp2__min,99.7318,True
+23,amp2__max,99.7318,True
+23,FQtyL__mean,42.3335,False
+23,FQtyL__std,42.3335,False
+23,FQtyL__min,42.3335,False
+23,FQtyL__max,42.3335,False
+23,FQtyR__mean,100.0,True
+23,FQtyR__std,100.0,True
+23,FQtyR__min,100.0,True
+23,FQtyR__max,100.0,True
+23,E1 FFlow__mean,99.7094,True
+23,E1 FFlow__std,99.7094,True
+23,E1 FFlow__min,99.7094,True
+23,E1 FFlow__max,99.7094,True
+23,E1 OilT__mean,99.6871,True
+23,E1 OilT__std,99.6871,True
+23,E1 OilT__min,99.6871,True
+23,E1 OilT__max,99.6871,True
+23,E1 OilP__mean,99.6871,True
+23,E1 OilP__std,99.6871,True
+23,E1 OilP__min,99.6871,True
+23,E1 OilP__max,99.6871,True
+23,E1 RPM__mean,99.6871,True
+23,E1 RPM__std,99.6871,True
+23,E1 RPM__min,99.6871,True
+23,E1 RPM__max,99.6871,True
+23,E1 CHT1__mean,99.6871,True
+23,E1 CHT1__std,99.6871,True
+23,E1 CHT1__min,99.6871,True
+23,E1 CHT1__max,99.6871,True
+23,E1 CHT2__mean,99.6871,True
+23,E1 CHT2__std,99.6871,True
+23,E1 CHT2__min,99.6871,True
+23,E1 CHT2__max,99.6871,True
+23,E1 CHT3__mean,99.6871,True
+23,E1 CHT3__std,99.6871,True
+23,E1 CHT3__min,99.6871,True
+23,E1 CHT3__max,99.6871,True
+23,E1 CHT4__mean,99.6871,True
+23,E1 CHT4__std,99.6871,True
+23,E1 CHT4__min,99.6871,True
+23,E1 CHT4__max,99.6871,True
+23,E1 EGT1__mean,99.6871,True
+23,E1 EGT1__std,99.6871,True
+23,E1 EGT1__min,99.6871,True
+23,E1 EGT1__max,99.6871,True
+23,E1 EGT2__mean,99.6871,True
+23,E1 EGT2__std,99.6871,True
+23,E1 EGT2__min,99.6871,True
+23,E1 EGT2__max,99.6871,True
+23,E1 EGT3__mean,99.6871,True
+23,E1 EGT3__std,99.6871,True
+23,E1 EGT3__min,99.6871,True
+23,E1 EGT3__max,99.6871,True
+23,E1 EGT4__mean,99.6871,True
+23,E1 EGT4__std,99.6871,True
+23,E1 EGT4__min,99.6871,True
+23,E1 EGT4__max,99.6871,True
+23,OAT__mean,100.0,True
+23,OAT__std,100.0,True
+23,OAT__min,100.0,True
+23,OAT__max,100.0,True
+23,IAS__mean,100.0,True
+23,IAS__std,100.0,True
+23,IAS__min,100.0,True
+23,IAS__max,100.0,True
+23,VSpd__mean,100.0,True
+23,VSpd__std,100.0,True
+23,VSpd__min,100.0,True
+23,VSpd__max,100.0,True
+23,NormAc__mean,100.0,True
+23,NormAc__std,100.0,True
+23,NormAc__min,100.0,True
+23,NormAc__max,100.0,True
+23,AltMSL__mean,100.0,True
+23,AltMSL__std,100.0,True
+23,AltMSL__min,100.0,True
+23,AltMSL__max,100.0,True
+24,volt1__mean,100.0,True
+24,volt1__std,100.0,True
+24,volt1__min,100.0,True
+24,volt1__max,100.0,True
+24,volt2__mean,100.0,True
+24,volt2__std,100.0,True
+24,volt2__min,100.0,True
+24,volt2__max,100.0,True
+24,amp1__mean,100.0,True
+24,amp1__std,100.0,True
+24,amp1__min,100.0,True
+24,amp1__max,100.0,True
+24,amp2__mean,100.0,True
+24,amp2__std,100.0,True
+24,amp2__min,100.0,True
+24,amp2__max,100.0,True
+24,FQtyL__mean,100.0,True
+24,FQtyL__std,100.0,True
+24,FQtyL__min,100.0,True
+24,FQtyL__max,100.0,True
+24,FQtyR__mean,100.0,True
+24,FQtyR__std,100.0,True
+24,FQtyR__min,100.0,True
+24,FQtyR__max,100.0,True
+24,E1 FFlow__mean,100.0,True
+24,E1 FFlow__std,100.0,True
+24,E1 FFlow__min,100.0,True
+24,E1 FFlow__max,100.0,True
+24,E1 OilT__mean,100.0,True
+24,E1 OilT__std,100.0,True
+24,E1 OilT__min,100.0,True
+24,E1 OilT__max,100.0,True
+24,E1 OilP__mean,100.0,True
+24,E1 OilP__std,100.0,True
+24,E1 OilP__min,100.0,True
+24,E1 OilP__max,100.0,True
+24,E1 RPM__mean,100.0,True
+24,E1 RPM__std,100.0,True
+24,E1 RPM__min,100.0,True
+24,E1 RPM__max,100.0,True
+24,E1 CHT1__mean,100.0,True
+24,E1 CHT1__std,100.0,True
+24,E1 CHT1__min,100.0,True
+24,E1 CHT1__max,100.0,True
+24,E1 CHT2__mean,100.0,True
+24,E1 CHT2__std,100.0,True
+24,E1 CHT2__min,100.0,True
+24,E1 CHT2__max,100.0,True
+24,E1 CHT3__mean,100.0,True
+24,E1 CHT3__std,100.0,True
+24,E1 CHT3__min,100.0,True
+24,E1 CHT3__max,100.0,True
+24,E1 CHT4__mean,100.0,True
+24,E1 CHT4__std,100.0,True
+24,E1 CHT4__min,100.0,True
+24,E1 CHT4__max,100.0,True
+24,E1 EGT1__mean,100.0,True
+24,E1 EGT1__std,100.0,True
+24,E1 EGT1__min,100.0,True
+24,E1 EGT1__max,100.0,True
+24,E1 EGT2__mean,100.0,True
+24,E1 EGT2__std,100.0,True
+24,E1 EGT2__min,100.0,True
+24,E1 EGT2__max,100.0,True
+24,E1 EGT3__mean,100.0,True
+24,E1 EGT3__std,100.0,True
+24,E1 EGT3__min,100.0,True
+24,E1 EGT3__max,100.0,True
+24,E1 EGT4__mean,100.0,True
+24,E1 EGT4__std,100.0,True
+24,E1 EGT4__min,100.0,True
+24,E1 EGT4__max,100.0,True
+24,OAT__mean,100.0,True
+24,OAT__std,100.0,True
+24,OAT__min,100.0,True
+24,OAT__max,100.0,True
+24,IAS__mean,100.0,True
+24,IAS__std,100.0,True
+24,IAS__min,100.0,True
+24,IAS__max,100.0,True
+24,VSpd__mean,100.0,True
+24,VSpd__std,100.0,True
+24,VSpd__min,100.0,True
+24,VSpd__max,100.0,True
+24,NormAc__mean,100.0,True
+24,NormAc__std,100.0,True
+24,NormAc__min,100.0,True
+24,NormAc__max,100.0,True
+24,AltMSL__mean,100.0,True
+24,AltMSL__std,100.0,True
+24,AltMSL__min,100.0,True
+24,AltMSL__max,100.0,True
+25,volt1__mean,99.9763,True
+25,volt1__std,99.9763,True
+25,volt1__min,99.9763,True
+25,volt1__max,99.9763,True
+25,volt2__mean,99.9763,True
+25,volt2__std,99.9763,True
+25,volt2__min,99.9763,True
+25,volt2__max,99.9763,True
+25,amp1__mean,99.9763,True
+25,amp1__std,99.9763,True
+25,amp1__min,99.9763,True
+25,amp1__max,99.9763,True
+25,amp2__mean,99.9763,True
+25,amp2__std,99.9763,True
+25,amp2__min,99.9763,True
+25,amp2__max,99.9763,True
+25,FQtyL__mean,99.9763,True
+25,FQtyL__std,99.9763,True
+25,FQtyL__min,99.9763,True
+25,FQtyL__max,99.9763,True
+25,FQtyR__mean,99.9763,True
+25,FQtyR__std,99.9763,True
+25,FQtyR__min,99.9763,True
+25,FQtyR__max,99.9763,True
+25,E1 FFlow__mean,99.9763,True
+25,E1 FFlow__std,99.9763,True
+25,E1 FFlow__min,99.9763,True
+25,E1 FFlow__max,99.9763,True
+25,E1 OilT__mean,99.9763,True
+25,E1 OilT__std,99.9763,True
+25,E1 OilT__min,99.9763,True
+25,E1 OilT__max,99.9763,True
+25,E1 OilP__mean,99.9763,True
+25,E1 OilP__std,99.9763,True
+25,E1 OilP__min,99.9763,True
+25,E1 OilP__max,99.9763,True
+25,E1 RPM__mean,99.9763,True
+25,E1 RPM__std,99.9763,True
+25,E1 RPM__min,99.9763,True
+25,E1 RPM__max,99.9763,True
+25,E1 CHT1__mean,99.9763,True
+25,E1 CHT1__std,99.9763,True
+25,E1 CHT1__min,99.9763,True
+25,E1 CHT1__max,99.9763,True
+25,E1 CHT2__mean,99.9763,True
+25,E1 CHT2__std,99.9763,True
+25,E1 CHT2__min,99.9763,True
+25,E1 CHT2__max,99.9763,True
+25,E1 CHT3__mean,99.9763,True
+25,E1 CHT3__std,99.9763,True
+25,E1 CHT3__min,99.9763,True
+25,E1 CHT3__max,99.9763,True
+25,E1 CHT4__mean,99.9763,True
+25,E1 CHT4__std,99.9763,True
+25,E1 CHT4__min,99.9763,True
+25,E1 CHT4__max,99.9763,True
+25,E1 EGT1__mean,99.9763,True
+25,E1 EGT1__std,99.9763,True
+25,E1 EGT1__min,99.9763,True
+25,E1 EGT1__max,99.9763,True
+25,E1 EGT2__mean,99.9763,True
+25,E1 EGT2__std,99.9763,True
+25,E1 EGT2__min,99.9763,True
+25,E1 EGT2__max,99.9763,True
+25,E1 EGT3__mean,99.9763,True
+25,E1 EGT3__std,99.9763,True
+25,E1 EGT3__min,99.9763,True
+25,E1 EGT3__max,99.9763,True
+25,E1 EGT4__mean,99.9763,True
+25,E1 EGT4__std,99.9763,True
+25,E1 EGT4__min,99.9763,True
+25,E1 EGT4__max,99.9763,True
+25,OAT__mean,99.9763,True
+25,OAT__std,99.9763,True
+25,OAT__min,99.9763,True
+25,OAT__max,99.9763,True
+25,IAS__mean,99.9763,True
+25,IAS__std,99.9763,True
+25,IAS__min,99.9763,True
+25,IAS__max,99.9763,True
+25,VSpd__mean,99.9763,True
+25,VSpd__std,99.9763,True
+25,VSpd__min,99.9763,True
+25,VSpd__max,99.9763,True
+25,NormAc__mean,99.9763,True
+25,NormAc__std,99.9763,True
+25,NormAc__min,99.9763,True
+25,NormAc__max,99.9763,True
+25,AltMSL__mean,99.9526,True
+25,AltMSL__std,99.9526,True
+25,AltMSL__min,99.9526,True
+25,AltMSL__max,99.9526,True

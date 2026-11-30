@@ -1,0 +1,26 @@
+Master Index,before_after,date_diff,flight_length,label,hierarchy,number_flights_before
+1,before,-1,4723.0,intake gasket leak/damage,,0
+2,before,-2,4649.0,intake gasket leak/damage,,3
+3,same,0,40.0,intake gasket leak/damage,,-1
+4,before,0,14.0,intake gasket leak/damage,,0
+5,same,0,683.0,intake gasket leak/damage,,-1
+7,after,1,3482.0,intake gasket leak/damage,,-1
+8,same,0,263.0,intake gasket leak/damage,,-1
+9,before,-1,4979.0,intake gasket leak/damage,,0
+11,after,2,5204.0,intake gasket leak/damage,,-1
+13,after,5,4770.0,intake gasket leak/damage,,-1
+16,before,0,450.0,intake gasket leak/damage,,0
+17,before,-4,6525.0,intake gasket leak/damage,,3
+18,before,-3,2349.0,intake gasket leak/damage,,2
+19,same,0,14.0,intake gasket leak/damage,,-1
+20,after,1,4870.0,intake gasket leak/damage,,-1
+21,same,0,6442.0,intake gasket leak/damage,,-1
+22,after,1,5149.0,intake gasket leak/damage,,-1
+23,before,0,4474.0,intake gasket leak/damage,,0
+24,before,0,5127.0,intake gasket leak/damage,,0
+25,after,1,4216.0,intake gasket leak/damage,,-1
+27,after,3,5493.0,intake gasket leak/damage,,-1
+28,before,-2,9962.0,intake gasket leak/damage,,2
+30,before,0,605.0,intake gasket leak/damage,,0
+31,before,0,574.0,intake gasket leak/damage,,0
+32,after,1,5569.0,intake gasket leak/damage,,-1

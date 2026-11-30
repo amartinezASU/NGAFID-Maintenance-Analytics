@@ -1,0 +1,21 @@
+Master Index,source_rows,saved_rows,excluded_rows,first_timestep,last_timestep,output_file
+1,4723,4723,0,0,4722,data/derived/flights/1.parquet
+2,4649,4649,0,0,4648,data/derived/flights/2.parquet
+3,40,40,0,0,39,data/derived/flights/3.parquet
+4,14,14,0,0,13,data/derived/flights/4.parquet
+5,683,683,0,0,682,data/derived/flights/5.parquet
+7,3482,3482,0,0,3481,data/derived/flights/7.parquet
+8,263,263,0,0,262,data/derived/flights/8.parquet
+9,4979,4979,0,0,4978,data/derived/flights/9.parquet
+11,5204,5204,0,0,5203,data/derived/flights/11.parquet
+13,4770,4770,0,0,4769,data/derived/flights/13.parquet
+16,450,450,0,0,449,data/derived/flights/16.parquet
+17,6525,6525,0,0,6524,data/derived/flights/17.parquet
+18,2349,2349,0,0,2348,data/derived/flights/18.parquet
+19,14,14,0,0,13,data/derived/flights/19.parquet
+20,4870,4870,0,0,4869,data/derived/flights/20.parquet
+21,6442,6442,0,0,6441,data/derived/flights/21.parquet
+22,5149,5149,0,0,5148,data/derived/flights/22.parquet
+23,4474,4474,0,0,4473,data/derived/flights/23.parquet
+24,5127,5127,0,0,5126,data/derived/flights/24.parquet
+25,4216,4216,0,0,4215,data/derived/flights/25.parquet

@@ -1,0 +1,10 @@
+question,maintenance_label,comparison,mean_paired_macro_f1_change,sd_paired_change,folds_improved,folds_declined
+RQ1,engine failure/fire/time out,length_specific_summary16 minus pooled_summary16,-0.07739031119181893,0.07225524437404147,1,4
+RQ1,cylinder compression issue,length_specific_summary16 minus pooled_summary16,0.008324794250515289,0.058015329092226016,3,2
+RQ1,oil leak/pressure issue,length_specific_summary16 minus pooled_summary16,0.005674376363230848,0.18672316619325036,3,2
+RQ2,engine failure/fire/time out,length_temporal30_context minus length_summary18_context,0.009754828149107053,0.04480487762048467,3,2
+RQ2,cylinder compression issue,length_temporal30_context minus length_summary18_context,0.016294084888299577,0.06587618581298256,3,2
+RQ2,oil leak/pressure issue,length_temporal30_context minus length_summary18_context,0.0037044817927170738,0.11212646979698726,2,2
+RQ2,engine failure/fire/time out,length_temporal28_sensitivity minus length_summary16_sensitivity,-0.003534687450574481,0.044164808833371254,2,3
+RQ2,cylinder compression issue,length_temporal28_sensitivity minus length_summary16_sensitivity,0.01505502663375895,0.060389504244666596,3,1
+RQ2,oil leak/pressure issue,length_temporal28_sensitivity minus length_summary16_sensitivity,0.007196545284780554,0.127268794900522,3,2

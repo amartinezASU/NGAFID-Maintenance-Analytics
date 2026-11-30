@@ -1,0 +1,16 @@
+maintenance_label,fold,original_training,balanced_training,training_per_class,validation,selected_ids_sha256
+engine failure/fire/time out,1,290,280,140,73,a01ce36e07fdc31319e335c0470dd71de928d732782b0b4a5fd44fd3a3cb896d
+engine failure/fire/time out,2,290,280,140,73,83152a0b1e8603a3b54be6c3f71e779c12403c778e3409113cb39632c497664b
+engine failure/fire/time out,3,290,280,140,73,81e35c2f691be75319268b35e8a12bdd4c99eddf443844d00633678eddb84158
+engine failure/fire/time out,4,291,280,140,72,84b14f4f5c56ba19022bd02c234109fc48b5771c63f62df7f481620df5a2a323
+engine failure/fire/time out,5,291,280,140,72,c53fd211b7de390bab7ebbeed974cfbd9883460a6bbae6543d553a25e175be3b
+cylinder compression issue,1,329,274,137,83,3b58cabe075fd3df44c0a6b7ac469f20c09b53d0f0863e97a01db9182644b507
+cylinder compression issue,2,329,274,137,83,8302e4724ca06becde0060da1a698eb2d348c60fd3ceac5c629b3bb6c5b35e46
+cylinder compression issue,3,330,276,138,82,80f3ccb840b5166be7a85f9616ef89223339dfd3ef8d346566a2d3066489d81e
+cylinder compression issue,4,330,276,138,82,d152c254e8aa660ab6e28142a45d79e05848a18c948a8a478387e8e0bdaa0d7c
+cylinder compression issue,5,330,276,138,82,778ab4945781e16aa2a048d30a54d8e4c73cade3afdca08d936792083f1a0d3f
+oil leak/pressure issue,1,68,66,33,18,a9e0eb3f5457952411c54fc1541519b912889f5c13561760dc45bb2f8cfd9ae8
+oil leak/pressure issue,2,69,66,33,17,832a416bc03bb2a8cccf729f25bae02670a61ec2da86cfc5896145e658f973c7
+oil leak/pressure issue,3,69,68,34,17,ac6d9dfd53c45d7ed27999a5520fd832ec5ba1042449dc00f4c7bda7c4815673
+oil leak/pressure issue,4,69,68,34,17,1f4823a780ea55647c06ef633bdac9fbc2247e862c4688ff3dbfe8634b9e9d1d
+oil leak/pressure issue,5,69,68,34,17,1e87e78c8848398e5ffa9ca1db1632576173d1d54c71ae7d13c4431b6204340d

@@ -1,0 +1,35 @@
+{
+  "purpose": "Complete the equal-class training sensitivity proposed in the rough draft",
+  "scope": "Retrospective development-only sensitivity after final test scoring; not model selection",
+  "population": "Original 861 eligible development records; no later length filter",
+  "folds": "Original saved category-specific five folds",
+  "rule": "Within each training fold, retain all minority-class records and an equal count from the majority class",
+  "selection": "Seed-42 SHA256 rank of category, fold, class, ID; no values or outcomes from validation used",
+  "predictors": [
+    "E1 RPM__mean",
+    "E1 RPM__std",
+    "E1 RPM__min",
+    "E1 RPM__max",
+    "E1 OilP__mean",
+    "E1 OilP__std",
+    "E1 OilP__min",
+    "E1 OilP__max",
+    "E1 OilT__mean",
+    "E1 OilT__std",
+    "E1 OilT__min",
+    "E1 OilT__max",
+    "E1 FFlow__mean",
+    "E1 FFlow__std",
+    "E1 FFlow__min",
+    "E1 FFlow__max"
+  ],
+  "model": "Original standardized logistic regression with unchanged settings",
+  "validation": "All original validation records, with their original class distribution",
+  "reserved_records_loaded": 0,
+  "final_model_or_results_changed": false,
+  "protected_final_sha256": {
+    "protocol.json": "8139ccb0fba9f6ec463419b3baed7581f92693354dd161f322d8bccfdb03af5f",
+    "predictions.csv": "e5b2f0d8c8a5b20b69f5b9f36a76ebdd1da04b1897b8a18c4e6385fcffdd7aa3",
+    "model_summary.csv": "4f3eacd34a4e6722d5ae6e4b7d5f37c9f2c1bdfa2a5e192505477a18d2200f3f"
+  }
+}

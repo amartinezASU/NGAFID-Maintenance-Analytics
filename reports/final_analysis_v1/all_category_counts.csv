@@ -1,0 +1,37 @@
+maintenance_label,after,before,same
+aircraft start/external issue,88,90,74
+baffle bracket loose/damage,30,35,17
+baffle crack/damage/loose/miss,487,545,262
+baffle mount loose/damage,40,42,30
+baffle plug need repair/replace,417,465,260
+baffle rivet loose/miss/damage,85,92,47
+baffle screw miss/loose,325,348,221
+baffle seal loose/damage,307,336,216
+baffle spring damage,74,79,35
+baffle tie/tie rod loose or damage,215,303,138
+cowling miss/loose/damage,77,89,45
+cylinder compression issue,215,302,100
+cylinder crack/fail/need part repair,163,196,106
+cylinder exhaust valve/stuck valve issue,30,48,14
+cylinder head/exhaust gas temperature issue,50,71,32
+cylinder/exhaust push rod/tube damage,95,106,50
+drain line/tube damage,65,127,36
+engine crankcase/crankshaft/firewall near repair,58,99,32
+engine failure/fire/time out,221,236,186
+engine idle/rpm issue,127,150,101
+engine need repair/reinstall/clean,145,148,78
+engine run rough,212,311,147
+engine seal/tube/bolt loose or damage,136,144,65
+engine/propeller overspeed or damage,133,137,93
+induction damage/hardware fail,50,51,32
+intake gasket leak/damage,3622,4244,2274
+intake tube/bolt/seal/boot loose or damage,491,556,325
+magneto failure,45,51,45
+mixture fail/need adjust,15,17,8
+oil cooler need maintenance,110,123,79
+oil dipstick/tube need repair,20,20,11
+oil leak/pressure issue,55,53,22
+oil return line issue,40,37,23
+pilot/in-flight noticed issue,138,317,124
+rocker cover leak/loose/damage,1895,2157,1167
+spark plug need repair/replace,15,15,9

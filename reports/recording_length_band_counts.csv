@@ -1,0 +1,490 @@
+"maintenance_label","band_start_rows","band_end_rows","baseline_before","baseline_after","positive_rpm_before","positive_rpm_after","baseline_equal_n_per_side","positive_rpm_equal_n_per_side"
+"aircraft start/external issue",0,999,26,16,5,5,16,5
+"aircraft start/external issue",1000,1999,2,3,1,3,2,1
+"aircraft start/external issue",2000,2999,0,5,0,4,0,0
+"aircraft start/external issue",3000,3999,5,7,5,7,5,5
+"aircraft start/external issue",4000,4999,21,18,21,18,18,18
+"aircraft start/external issue",5000,5999,14,21,14,21,14,14
+"aircraft start/external issue",6000,6999,13,14,13,14,13,13
+"aircraft start/external issue",7000,7999,2,0,1,0,0,0
+"aircraft start/external issue",8000,8999,1,0,1,0,0,0
+"aircraft start/external issue",9000,9999,1,2,1,2,1,1
+"aircraft start/external issue",10000,10999,2,1,2,1,1,1
+"aircraft start/external issue",11000,11999,1,1,1,1,1,1
+"aircraft start/external issue",12000,12999,1,0,1,0,0,0
+"aircraft start/external issue",13000,13999,1,0,1,0,0,0
+"baffle bracket loose/damage",0,999,14,5,4,2,5,2
+"baffle bracket loose/damage",2000,2999,0,3,0,3,0,0
+"baffle bracket loose/damage",3000,3999,1,2,1,2,1,1
+"baffle bracket loose/damage",4000,4999,5,9,5,9,5,5
+"baffle bracket loose/damage",5000,5999,9,3,9,3,3,3
+"baffle bracket loose/damage",6000,6999,4,2,4,2,2,2
+"baffle bracket loose/damage",7000,7999,2,2,2,2,2,2
+"baffle bracket loose/damage",8000,8999,0,3,0,3,0,0
+"baffle bracket loose/damage",9000,9999,0,1,0,1,0,0
+"baffle crack/damage/loose/miss",0,999,112,94,42,14,94,14
+"baffle crack/damage/loose/miss",1000,1999,16,4,14,3,4,3
+"baffle crack/damage/loose/miss",2000,2999,28,27,27,27,27,27
+"baffle crack/damage/loose/miss",3000,3999,49,49,49,49,49,49
+"baffle crack/damage/loose/miss",4000,4999,103,79,102,79,79,79
+"baffle crack/damage/loose/miss",5000,5999,124,110,124,110,110,110
+"baffle crack/damage/loose/miss",6000,6999,43,48,43,48,43,43
+"baffle crack/damage/loose/miss",7000,7999,24,22,24,21,22,21
+"baffle crack/damage/loose/miss",8000,8999,15,19,15,19,15,15
+"baffle crack/damage/loose/miss",9000,9999,12,13,12,13,12,12
+"baffle crack/damage/loose/miss",10000,10999,9,4,9,3,4,3
+"baffle crack/damage/loose/miss",11000,11999,2,3,2,3,2,2
+"baffle crack/damage/loose/miss",12000,12999,2,6,2,6,2,2
+"baffle crack/damage/loose/miss",13000,13999,3,2,3,2,2,2
+"baffle crack/damage/loose/miss",14000,14999,0,2,0,2,0,0
+"baffle crack/damage/loose/miss",15000,15999,1,0,0,0,0,0
+"baffle crack/damage/loose/miss",16000,16999,1,0,0,0,0,0
+"baffle mount loose/damage",0,999,6,10,1,0,6,0
+"baffle mount loose/damage",1000,1999,2,2,2,2,2,2
+"baffle mount loose/damage",2000,2999,2,2,2,2,2,2
+"baffle mount loose/damage",3000,3999,0,4,0,4,0,0
+"baffle mount loose/damage",4000,4999,14,10,14,10,10,10
+"baffle mount loose/damage",5000,5999,9,4,9,4,4,4
+"baffle mount loose/damage",6000,6999,3,3,3,3,3,3
+"baffle mount loose/damage",7000,7999,2,3,2,3,2,2
+"baffle mount loose/damage",8000,8999,1,0,1,0,0,0
+"baffle mount loose/damage",9000,9999,1,0,1,0,0,0
+"baffle mount loose/damage",10000,10999,0,1,0,1,0,0
+"baffle mount loose/damage",11000,11999,0,1,0,1,0,0
+"baffle mount loose/damage",12000,12999,1,0,1,0,0,0
+"baffle plug need repair/replace",0,999,87,72,27,15,72,15
+"baffle plug need repair/replace",1000,1999,14,8,11,8,8,8
+"baffle plug need repair/replace",2000,2999,22,17,22,17,17,17
+"baffle plug need repair/replace",3000,3999,56,40,56,39,40,39
+"baffle plug need repair/replace",4000,4999,77,74,77,74,74,74
+"baffle plug need repair/replace",5000,5999,91,94,91,94,91,91
+"baffle plug need repair/replace",6000,6999,53,57,53,57,53,53
+"baffle plug need repair/replace",7000,7999,17,22,17,22,17,17
+"baffle plug need repair/replace",8000,8999,16,11,16,11,11,11
+"baffle plug need repair/replace",9000,9999,16,9,15,9,9,9
+"baffle plug need repair/replace",10000,10999,7,6,7,6,6,6
+"baffle plug need repair/replace",11000,11999,4,2,4,2,2,2
+"baffle plug need repair/replace",12000,12999,0,1,0,0,0,0
+"baffle plug need repair/replace",13000,13999,3,1,3,1,1,1
+"baffle plug need repair/replace",14000,14999,1,1,1,1,1,1
+"baffle rivet loose/miss/damage",0,999,26,16,8,3,16,3
+"baffle rivet loose/miss/damage",1000,1999,4,1,4,1,1,1
+"baffle rivet loose/miss/damage",2000,2999,9,2,9,2,2,2
+"baffle rivet loose/miss/damage",3000,3999,8,2,8,2,2,2
+"baffle rivet loose/miss/damage",4000,4999,6,18,6,18,6,6
+"baffle rivet loose/miss/damage",5000,5999,16,20,16,20,16,16
+"baffle rivet loose/miss/damage",6000,6999,10,9,10,9,9,9
+"baffle rivet loose/miss/damage",7000,7999,3,5,3,5,3,3
+"baffle rivet loose/miss/damage",8000,8999,2,3,2,3,2,2
+"baffle rivet loose/miss/damage",9000,9999,3,5,3,5,3,3
+"baffle rivet loose/miss/damage",10000,10999,1,3,1,3,1,1
+"baffle rivet loose/miss/damage",11000,11999,3,1,3,1,1,1
+"baffle screw miss/loose",0,999,56,55,24,13,55,13
+"baffle screw miss/loose",1000,1999,7,9,7,9,7,7
+"baffle screw miss/loose",2000,2999,13,6,13,6,6,6
+"baffle screw miss/loose",3000,3999,33,37,33,35,33,33
+"baffle screw miss/loose",4000,4999,61,60,61,60,60,60
+"baffle screw miss/loose",5000,5999,81,82,81,81,81,81
+"baffle screw miss/loose",6000,6999,47,36,47,35,36,35
+"baffle screw miss/loose",7000,7999,15,18,15,18,15,15
+"baffle screw miss/loose",8000,8999,12,9,12,9,9,9
+"baffle screw miss/loose",9000,9999,11,4,11,4,4,4
+"baffle screw miss/loose",10000,10999,6,4,6,4,4,4
+"baffle screw miss/loose",11000,11999,2,2,2,2,2,2
+"baffle screw miss/loose",12000,12999,2,0,2,0,0,0
+"baffle screw miss/loose",13000,13999,1,1,1,1,1,1
+"baffle screw miss/loose",15000,15999,1,0,1,0,0,0
+"baffle seal loose/damage",0,999,63,49,30,9,49,9
+"baffle seal loose/damage",1000,1999,10,9,10,9,9,9
+"baffle seal loose/damage",2000,2999,21,11,21,10,11,10
+"baffle seal loose/damage",3000,3999,33,17,33,17,17,17
+"baffle seal loose/damage",4000,4999,55,53,55,53,53,53
+"baffle seal loose/damage",5000,5999,64,72,64,72,64,64
+"baffle seal loose/damage",6000,6999,42,44,42,44,42,42
+"baffle seal loose/damage",7000,7999,14,14,14,14,14,14
+"baffle seal loose/damage",8000,8999,9,13,9,13,9,9
+"baffle seal loose/damage",9000,9999,14,12,14,11,12,11
+"baffle seal loose/damage",10000,10999,4,6,4,6,4,4
+"baffle seal loose/damage",11000,11999,3,3,3,3,3,3
+"baffle seal loose/damage",12000,12999,1,3,1,3,1,1
+"baffle seal loose/damage",13000,13999,1,1,1,1,1,1
+"baffle seal loose/damage",15000,15999,1,0,1,0,0,0
+"baffle spring damage",0,999,22,8,8,1,8,1
+"baffle spring damage",1000,1999,2,3,2,2,2,2
+"baffle spring damage",2000,2999,4,7,4,7,4,4
+"baffle spring damage",3000,3999,8,6,8,6,6,6
+"baffle spring damage",4000,4999,15,19,15,19,15,15
+"baffle spring damage",5000,5999,8,17,8,17,8,8
+"baffle spring damage",6000,6999,7,6,7,6,6,6
+"baffle spring damage",7000,7999,3,1,3,1,1,1
+"baffle spring damage",8000,8999,2,5,2,5,2,2
+"baffle spring damage",9000,9999,2,0,2,0,0,0
+"baffle spring damage",10000,10999,3,0,3,0,0,0
+"baffle spring damage",11000,11999,2,1,2,1,1,1
+"baffle spring damage",12000,12999,1,1,1,1,1,1
+"baffle tie/tie rod loose or damage",0,999,71,37,34,2,37,2
+"baffle tie/tie rod loose or damage",1000,1999,8,5,7,5,5,5
+"baffle tie/tie rod loose or damage",2000,2999,10,14,10,14,10,10
+"baffle tie/tie rod loose or damage",3000,3999,32,29,32,29,29,29
+"baffle tie/tie rod loose or damage",4000,4999,51,45,51,45,45,45
+"baffle tie/tie rod loose or damage",5000,5999,58,52,56,52,52,52
+"baffle tie/tie rod loose or damage",6000,6999,35,10,35,10,10,10
+"baffle tie/tie rod loose or damage",7000,7999,4,6,4,6,4,4
+"baffle tie/tie rod loose or damage",8000,8999,12,5,11,5,5,5
+"baffle tie/tie rod loose or damage",9000,9999,5,8,5,8,5,5
+"baffle tie/tie rod loose or damage",10000,10999,7,2,7,2,2,2
+"baffle tie/tie rod loose or damage",11000,11999,3,2,3,2,2,2
+"baffle tie/tie rod loose or damage",12000,12999,3,0,3,0,0,0
+"baffle tie/tie rod loose or damage",13000,13999,1,0,1,0,0,0
+"baffle tie/tie rod loose or damage",14000,14999,3,0,2,0,0,0
+"cowling miss/loose/damage",0,999,18,16,6,6,16,6
+"cowling miss/loose/damage",1000,1999,5,1,5,1,1,1
+"cowling miss/loose/damage",2000,2999,1,8,1,8,1,1
+"cowling miss/loose/damage",3000,3999,9,6,9,5,6,5
+"cowling miss/loose/damage",4000,4999,11,10,11,10,10,10
+"cowling miss/loose/damage",5000,5999,16,21,16,21,16,16
+"cowling miss/loose/damage",6000,6999,12,7,12,7,7,7
+"cowling miss/loose/damage",7000,7999,3,2,3,2,2,2
+"cowling miss/loose/damage",8000,8999,6,2,6,2,2,2
+"cowling miss/loose/damage",9000,9999,2,2,2,2,2,2
+"cowling miss/loose/damage",10000,10999,4,1,4,1,1,1
+"cowling miss/loose/damage",12000,12999,1,1,1,1,1,1
+"cowling miss/loose/damage",13000,13999,1,0,1,0,0,0
+"cylinder compression issue",0,999,103,43,45,6,43,6
+"cylinder compression issue",1000,1999,9,9,7,9,9,7
+"cylinder compression issue",2000,2999,11,8,10,7,8,7
+"cylinder compression issue",3000,3999,29,15,28,14,15,14
+"cylinder compression issue",4000,4999,45,26,45,26,26,26
+"cylinder compression issue",5000,5999,54,55,54,55,54,54
+"cylinder compression issue",6000,6999,19,29,19,29,19,19
+"cylinder compression issue",7000,7999,7,10,7,9,7,7
+"cylinder compression issue",8000,8999,11,6,11,6,6,6
+"cylinder compression issue",9000,9999,6,2,6,2,2,2
+"cylinder compression issue",10000,10999,2,4,2,4,2,2
+"cylinder compression issue",11000,11999,2,4,2,4,2,2
+"cylinder compression issue",12000,12999,1,1,1,1,1,1
+"cylinder compression issue",13000,13999,1,1,1,1,1,1
+"cylinder compression issue",14000,14999,1,1,0,1,1,0
+"cylinder compression issue",17000,17999,0,1,0,1,0,0
+"cylinder crack/fail/need part repair",0,999,43,34,20,6,34,6
+"cylinder crack/fail/need part repair",1000,1999,4,1,4,1,1,1
+"cylinder crack/fail/need part repair",2000,2999,5,7,5,7,5,5
+"cylinder crack/fail/need part repair",3000,3999,15,11,15,11,11,11
+"cylinder crack/fail/need part repair",4000,4999,36,26,36,26,26,26
+"cylinder crack/fail/need part repair",5000,5999,48,47,47,47,47,47
+"cylinder crack/fail/need part repair",6000,6999,24,17,24,17,17,17
+"cylinder crack/fail/need part repair",7000,7999,5,5,5,5,5,5
+"cylinder crack/fail/need part repair",8000,8999,3,5,3,5,3,3
+"cylinder crack/fail/need part repair",9000,9999,4,6,4,5,4,4
+"cylinder crack/fail/need part repair",10000,10999,3,1,3,1,1,1
+"cylinder crack/fail/need part repair",11000,11999,4,1,4,1,1,1
+"cylinder crack/fail/need part repair",12000,12999,0,1,0,1,0,0
+"cylinder crack/fail/need part repair",13000,13999,0,1,0,1,0,0
+"cylinder crack/fail/need part repair",20000,20999,1,0,0,0,0,0
+"cylinder exhaust valve/stuck valve issue",0,999,20,8,11,4,8,4
+"cylinder exhaust valve/stuck valve issue",1000,1999,0,1,0,1,0,0
+"cylinder exhaust valve/stuck valve issue",2000,2999,1,0,1,0,0,0
+"cylinder exhaust valve/stuck valve issue",3000,3999,5,3,5,3,3,3
+"cylinder exhaust valve/stuck valve issue",4000,4999,6,2,6,2,2,2
+"cylinder exhaust valve/stuck valve issue",5000,5999,10,8,10,8,8,8
+"cylinder exhaust valve/stuck valve issue",6000,6999,3,4,3,4,3,3
+"cylinder exhaust valve/stuck valve issue",7000,7999,1,3,1,3,1,1
+"cylinder exhaust valve/stuck valve issue",8000,8999,1,0,1,0,0,0
+"cylinder exhaust valve/stuck valve issue",9000,9999,1,1,1,1,1,1
+"cylinder head/exhaust gas temperature issue",0,999,25,6,18,2,6,2
+"cylinder head/exhaust gas temperature issue",1000,1999,1,2,1,2,1,1
+"cylinder head/exhaust gas temperature issue",2000,2999,3,2,3,2,2,2
+"cylinder head/exhaust gas temperature issue",3000,3999,5,8,5,7,5,5
+"cylinder head/exhaust gas temperature issue",4000,4999,8,8,8,8,8,8
+"cylinder head/exhaust gas temperature issue",5000,5999,18,13,18,13,13,13
+"cylinder head/exhaust gas temperature issue",6000,6999,8,5,8,5,5,5
+"cylinder head/exhaust gas temperature issue",7000,7999,2,0,2,0,0,0
+"cylinder head/exhaust gas temperature issue",8000,8999,1,2,1,2,1,1
+"cylinder head/exhaust gas temperature issue",9000,9999,0,2,0,2,0,0
+"cylinder head/exhaust gas temperature issue",10000,10999,0,2,0,2,0,0
+"cylinder/exhaust push rod/tube damage",0,999,39,21,20,7,21,7
+"cylinder/exhaust push rod/tube damage",1000,1999,3,2,3,2,2,2
+"cylinder/exhaust push rod/tube damage",2000,2999,3,5,3,5,3,3
+"cylinder/exhaust push rod/tube damage",3000,3999,6,9,6,9,6,6
+"cylinder/exhaust push rod/tube damage",4000,4999,8,15,8,15,8,8
+"cylinder/exhaust push rod/tube damage",5000,5999,18,25,18,25,18,18
+"cylinder/exhaust push rod/tube damage",6000,6999,15,7,15,7,7,7
+"cylinder/exhaust push rod/tube damage",7000,7999,5,2,5,2,2,2
+"cylinder/exhaust push rod/tube damage",8000,8999,1,1,1,1,1,1
+"cylinder/exhaust push rod/tube damage",9000,9999,2,2,2,2,2,2
+"cylinder/exhaust push rod/tube damage",10000,10999,1,0,1,0,0,0
+"cylinder/exhaust push rod/tube damage",11000,11999,0,1,0,1,0,0
+"cylinder/exhaust push rod/tube damage",14000,14999,2,1,2,1,1,1
+"cylinder/exhaust push rod/tube damage",15000,15999,1,2,1,2,1,1
+"cylinder/exhaust push rod/tube damage",30000,30999,0,1,0,0,0,0
+"drain line/tube damage",0,999,31,8,14,1,8,1
+"drain line/tube damage",1000,1999,3,0,3,0,0,0
+"drain line/tube damage",2000,2999,7,2,7,2,2,2
+"drain line/tube damage",3000,3999,17,5,17,5,5,5
+"drain line/tube damage",4000,4999,27,15,27,15,15,15
+"drain line/tube damage",5000,5999,27,15,27,15,15,15
+"drain line/tube damage",6000,6999,7,7,7,7,7,7
+"drain line/tube damage",7000,7999,3,1,3,1,1,1
+"drain line/tube damage",8000,8999,2,3,2,3,2,2
+"drain line/tube damage",9000,9999,0,2,0,2,0,0
+"drain line/tube damage",11000,11999,0,1,0,1,0,0
+"drain line/tube damage",12000,12999,1,1,1,1,1,1
+"drain line/tube damage",14000,14999,0,1,0,1,0,0
+"engine crankcase/crankshaft/firewall near repair",0,999,28,10,13,3,10,3
+"engine crankcase/crankshaft/firewall near repair",1000,1999,1,2,0,2,1,0
+"engine crankcase/crankshaft/firewall near repair",2000,2999,3,4,3,3,3,3
+"engine crankcase/crankshaft/firewall near repair",3000,3999,6,4,5,4,4,4
+"engine crankcase/crankshaft/firewall near repair",4000,4999,9,8,9,8,8,8
+"engine crankcase/crankshaft/firewall near repair",5000,5999,24,15,24,15,15,15
+"engine crankcase/crankshaft/firewall near repair",6000,6999,15,7,15,7,7,7
+"engine crankcase/crankshaft/firewall near repair",7000,7999,7,2,5,2,2,2
+"engine crankcase/crankshaft/firewall near repair",8000,8999,2,2,2,2,2,2
+"engine crankcase/crankshaft/firewall near repair",9000,9999,1,1,1,1,1,1
+"engine crankcase/crankshaft/firewall near repair",10000,10999,3,2,3,2,2,2
+"engine failure/fire/time out",0,999,41,41,19,15,41,15
+"engine failure/fire/time out",1000,1999,3,4,3,3,3,3
+"engine failure/fire/time out",2000,2999,11,11,11,11,11,11
+"engine failure/fire/time out",3000,3999,21,23,21,23,21,21
+"engine failure/fire/time out",4000,4999,34,31,34,31,31,31
+"engine failure/fire/time out",5000,5999,58,51,58,51,51,51
+"engine failure/fire/time out",6000,6999,26,29,26,29,26,26
+"engine failure/fire/time out",7000,7999,14,10,14,10,10,10
+"engine failure/fire/time out",8000,8999,13,7,13,7,7,7
+"engine failure/fire/time out",9000,9999,8,3,8,3,3,3
+"engine failure/fire/time out",10000,10999,1,5,1,4,1,1
+"engine failure/fire/time out",11000,11999,2,2,2,2,2,2
+"engine failure/fire/time out",12000,12999,0,1,0,1,0,0
+"engine failure/fire/time out",13000,13999,1,0,1,0,0,0
+"engine failure/fire/time out",14000,14999,2,1,2,1,1,1
+"engine failure/fire/time out",15000,15999,1,1,1,1,1,1
+"engine idle/rpm issue",0,999,37,22,16,4,22,4
+"engine idle/rpm issue",1000,1999,2,3,1,3,2,1
+"engine idle/rpm issue",2000,2999,6,3,6,3,3,3
+"engine idle/rpm issue",3000,3999,14,13,14,13,13,13
+"engine idle/rpm issue",4000,4999,22,16,22,16,16,16
+"engine idle/rpm issue",5000,5999,30,34,30,34,30,30
+"engine idle/rpm issue",6000,6999,13,20,13,20,13,13
+"engine idle/rpm issue",7000,7999,11,4,11,4,4,4
+"engine idle/rpm issue",8000,8999,6,4,6,4,4,4
+"engine idle/rpm issue",9000,9999,3,3,3,3,3,3
+"engine idle/rpm issue",10000,10999,3,3,3,3,3,3
+"engine idle/rpm issue",11000,11999,1,1,1,1,1,1
+"engine idle/rpm issue",12000,12999,1,0,1,0,0,0
+"engine idle/rpm issue",15000,15999,1,0,1,0,0,0
+"engine idle/rpm issue",16000,16999,0,1,0,1,0,0
+"engine need repair/reinstall/clean",0,999,44,48,13,6,44,6
+"engine need repair/reinstall/clean",1000,1999,8,3,8,2,3,2
+"engine need repair/reinstall/clean",2000,2999,6,6,5,6,6,5
+"engine need repair/reinstall/clean",3000,3999,12,15,12,15,12,12
+"engine need repair/reinstall/clean",4000,4999,14,15,14,15,14,14
+"engine need repair/reinstall/clean",5000,5999,29,23,28,23,23,23
+"engine need repair/reinstall/clean",6000,6999,14,15,14,15,14,14
+"engine need repair/reinstall/clean",7000,7999,3,3,3,3,3,3
+"engine need repair/reinstall/clean",8000,8999,8,5,8,5,5,5
+"engine need repair/reinstall/clean",9000,9999,5,3,5,3,3,3
+"engine need repair/reinstall/clean",10000,10999,1,2,1,2,1,1
+"engine need repair/reinstall/clean",11000,11999,1,3,1,3,1,1
+"engine need repair/reinstall/clean",12000,12999,1,2,1,2,1,1
+"engine need repair/reinstall/clean",14000,14999,0,1,0,1,0,0
+"engine run rough",0,999,65,35,35,11,35,11
+"engine run rough",1000,1999,11,8,10,6,8,6
+"engine run rough",2000,2999,16,10,16,10,10,10
+"engine run rough",3000,3999,23,14,23,14,14,14
+"engine run rough",4000,4999,43,38,43,38,38,38
+"engine run rough",5000,5999,65,47,65,47,47,47
+"engine run rough",6000,6999,33,25,33,25,25,25
+"engine run rough",7000,7999,16,11,16,11,11,11
+"engine run rough",8000,8999,15,8,15,8,8,8
+"engine run rough",9000,9999,15,5,15,5,5,5
+"engine run rough",10000,10999,2,3,2,3,2,2
+"engine run rough",11000,11999,2,2,2,2,2,2
+"engine run rough",12000,12999,1,2,1,2,1,1
+"engine run rough",13000,13999,0,2,0,2,0,0
+"engine run rough",14000,14999,2,1,2,1,1,1
+"engine run rough",20000,20999,1,0,0,0,0,0
+"engine seal/tube/bolt loose or damage",0,999,22,20,7,6,20,6
+"engine seal/tube/bolt loose or damage",1000,1999,6,7,5,6,6,5
+"engine seal/tube/bolt loose or damage",2000,2999,1,3,1,3,1,1
+"engine seal/tube/bolt loose or damage",3000,3999,18,7,18,7,7,7
+"engine seal/tube/bolt loose or damage",4000,4999,22,27,22,27,22,22
+"engine seal/tube/bolt loose or damage",5000,5999,35,32,35,31,32,31
+"engine seal/tube/bolt loose or damage",6000,6999,14,21,14,21,14,14
+"engine seal/tube/bolt loose or damage",7000,7999,10,4,10,4,4,4
+"engine seal/tube/bolt loose or damage",8000,8999,3,6,3,6,3,3
+"engine seal/tube/bolt loose or damage",9000,9999,7,1,7,1,1,1
+"engine seal/tube/bolt loose or damage",10000,10999,1,3,1,3,1,1
+"engine seal/tube/bolt loose or damage",11000,11999,3,0,3,0,0,0
+"engine/propeller overspeed or damage",0,999,18,23,3,12,18,3
+"engine/propeller overspeed or damage",1000,1999,7,2,6,2,2,2
+"engine/propeller overspeed or damage",2000,2999,3,4,3,4,3,3
+"engine/propeller overspeed or damage",3000,3999,13,8,13,8,8,8
+"engine/propeller overspeed or damage",4000,4999,21,23,20,22,21,20
+"engine/propeller overspeed or damage",5000,5999,34,33,34,33,33,33
+"engine/propeller overspeed or damage",6000,6999,14,23,14,23,14,14
+"engine/propeller overspeed or damage",7000,7999,9,5,9,5,5,5
+"engine/propeller overspeed or damage",8000,8999,8,2,8,2,2,2
+"engine/propeller overspeed or damage",9000,9999,1,3,1,3,1,1
+"engine/propeller overspeed or damage",10000,10999,2,3,2,3,2,2
+"engine/propeller overspeed or damage",11000,11999,2,1,2,1,1,1
+"engine/propeller overspeed or damage",12000,12999,1,1,1,1,1,1
+"engine/propeller overspeed or damage",13000,13999,1,0,0,0,0,0
+"engine/propeller overspeed or damage",16000,16999,1,0,1,0,0,0
+"induction damage/hardware fail",0,999,12,2,4,1,2,1
+"induction damage/hardware fail",1000,1999,0,1,0,1,0,0
+"induction damage/hardware fail",2000,2999,2,7,2,7,2,2
+"induction damage/hardware fail",3000,3999,5,10,5,9,5,5
+"induction damage/hardware fail",4000,4999,13,9,13,9,9,9
+"induction damage/hardware fail",5000,5999,9,10,9,10,9,9
+"induction damage/hardware fail",6000,6999,3,6,3,6,3,3
+"induction damage/hardware fail",7000,7999,2,1,2,1,1,1
+"induction damage/hardware fail",8000,8999,2,0,2,0,0,0
+"induction damage/hardware fail",9000,9999,1,1,1,1,1,1
+"induction damage/hardware fail",10000,10999,1,2,1,2,1,1
+"induction damage/hardware fail",11000,11999,0,1,0,1,0,0
+"induction damage/hardware fail",13000,13999,1,0,1,0,0,0
+"intake gasket leak/damage",0,999,1010,653,366,145,653,145
+"intake gasket leak/damage",1000,1999,127,70,112,65,70,65
+"intake gasket leak/damage",2000,2999,219,159,215,152,159,152
+"intake gasket leak/damage",3000,3999,360,317,355,315,317,315
+"intake gasket leak/damage",4000,4999,711,618,707,616,618,616
+"intake gasket leak/damage",5000,5999,869,808,868,808,808,808
+"intake gasket leak/damage",6000,6999,428,444,425,442,428,425
+"intake gasket leak/damage",7000,7999,153,144,152,139,144,139
+"intake gasket leak/damage",8000,8999,107,103,104,101,103,101
+"intake gasket leak/damage",9000,9999,104,124,103,124,104,103
+"intake gasket leak/damage",10000,10999,51,80,51,80,51,51
+"intake gasket leak/damage",11000,11999,33,40,33,39,33,33
+"intake gasket leak/damage",12000,12999,21,25,21,25,21,21
+"intake gasket leak/damage",13000,13999,13,10,13,10,10,10
+"intake gasket leak/damage",14000,14999,7,9,7,9,7,7
+"intake gasket leak/damage",15000,15999,4,3,4,3,3,3
+"intake gasket leak/damage",16000,16999,0,1,0,1,0,0
+"intake gasket leak/damage",17000,17999,2,0,2,0,0,0
+"intake gasket leak/damage",20000,20999,1,0,0,0,0,0
+"intake gasket leak/damage",22000,22999,0,1,0,0,0,0
+"intake gasket leak/damage",27000,27999,0,1,0,0,0,0
+"intake tube/bolt/seal/boot loose or damage",0,999,137,86,65,21,86,21
+"intake tube/bolt/seal/boot loose or damage",1000,1999,11,11,11,11,11,11
+"intake tube/bolt/seal/boot loose or damage",2000,2999,17,33,17,33,17,17
+"intake tube/bolt/seal/boot loose or damage",3000,3999,38,43,37,42,38,37
+"intake tube/bolt/seal/boot loose or damage",4000,4999,101,80,101,80,80,80
+"intake tube/bolt/seal/boot loose or damage",5000,5999,113,104,113,104,104,104
+"intake tube/bolt/seal/boot loose or damage",6000,6999,54,53,54,53,53,53
+"intake tube/bolt/seal/boot loose or damage",7000,7999,16,20,16,20,16,16
+"intake tube/bolt/seal/boot loose or damage",8000,8999,16,21,16,21,16,16
+"intake tube/bolt/seal/boot loose or damage",9000,9999,19,12,19,12,12,12
+"intake tube/bolt/seal/boot loose or damage",10000,10999,19,12,19,12,12,12
+"intake tube/bolt/seal/boot loose or damage",11000,11999,3,6,3,6,3,3
+"intake tube/bolt/seal/boot loose or damage",12000,12999,5,3,5,3,3,3
+"intake tube/bolt/seal/boot loose or damage",13000,13999,1,4,1,4,1,1
+"intake tube/bolt/seal/boot loose or damage",14000,14999,1,1,1,0,1,0
+"intake tube/bolt/seal/boot loose or damage",15000,15999,1,0,1,0,0,0
+"magneto failure",0,999,20,7,8,0,7,0
+"magneto failure",1000,1999,2,0,2,0,0,0
+"magneto failure",2000,2999,2,2,2,2,2,2
+"magneto failure",3000,3999,5,3,5,3,3,3
+"magneto failure",4000,4999,6,9,6,9,6,6
+"magneto failure",5000,5999,10,15,10,15,10,10
+"magneto failure",6000,6999,1,3,1,3,1,1
+"magneto failure",7000,7999,1,1,1,1,1,1
+"magneto failure",8000,8999,1,2,1,2,1,1
+"magneto failure",9000,9999,1,1,1,1,1,1
+"magneto failure",10000,10999,1,1,1,1,1,1
+"magneto failure",11000,11999,1,1,1,1,1,1
+"mixture fail/need adjust",0,999,3,4,1,0,3,0
+"mixture fail/need adjust",1000,1999,1,1,1,1,1,1
+"mixture fail/need adjust",2000,2999,1,1,1,1,1,1
+"mixture fail/need adjust",3000,3999,2,0,2,0,0,0
+"mixture fail/need adjust",4000,4999,2,2,2,2,2,2
+"mixture fail/need adjust",5000,5999,4,5,4,5,4,4
+"mixture fail/need adjust",6000,6999,2,1,2,1,1,1
+"mixture fail/need adjust",7000,7999,2,0,2,0,0,0
+"mixture fail/need adjust",9000,9999,0,1,0,1,0,0
+"oil cooler need maintenance",0,999,22,23,7,6,22,6
+"oil cooler need maintenance",1000,1999,4,2,4,2,2,2
+"oil cooler need maintenance",2000,2999,7,2,7,2,2,2
+"oil cooler need maintenance",3000,3999,6,4,6,4,4,4
+"oil cooler need maintenance",4000,4999,23,19,23,19,19,19
+"oil cooler need maintenance",5000,5999,31,29,31,29,29,29
+"oil cooler need maintenance",6000,6999,18,13,17,13,13,13
+"oil cooler need maintenance",7000,7999,5,4,5,4,4,4
+"oil cooler need maintenance",8000,8999,5,3,5,3,3,3
+"oil cooler need maintenance",9000,9999,1,2,1,2,1,1
+"oil cooler need maintenance",10000,10999,0,5,0,5,0,0
+"oil cooler need maintenance",11000,11999,1,1,1,1,1,1
+"oil cooler need maintenance",13000,13999,0,1,0,1,0,0
+"oil cooler need maintenance",14000,14999,0,1,0,1,0,0
+"oil dipstick/tube need repair",0,999,4,3,1,1,3,1
+"oil dipstick/tube need repair",2000,2999,2,0,2,0,0,0
+"oil dipstick/tube need repair",3000,3999,3,1,3,1,1,1
+"oil dipstick/tube need repair",4000,4999,5,5,5,5,5,5
+"oil dipstick/tube need repair",5000,5999,1,3,1,3,1,1
+"oil dipstick/tube need repair",6000,6999,3,4,3,4,3,3
+"oil dipstick/tube need repair",7000,7999,0,1,0,1,0,0
+"oil dipstick/tube need repair",8000,8999,1,1,1,1,1,1
+"oil dipstick/tube need repair",10000,10999,0,2,0,2,0,0
+"oil dipstick/tube need repair",13000,13999,1,0,1,0,0,0
+"oil leak/pressure issue",0,999,14,11,4,2,11,2
+"oil leak/pressure issue",1000,1999,5,1,5,1,1,1
+"oil leak/pressure issue",2000,2999,0,2,0,2,0,0
+"oil leak/pressure issue",3000,3999,5,2,5,2,2,2
+"oil leak/pressure issue",4000,4999,6,10,6,10,6,6
+"oil leak/pressure issue",5000,5999,15,14,15,14,14,14
+"oil leak/pressure issue",6000,6999,6,6,6,6,6,6
+"oil leak/pressure issue",7000,7999,0,2,0,2,0,0
+"oil leak/pressure issue",8000,8999,0,2,0,2,0,0
+"oil leak/pressure issue",9000,9999,1,4,1,3,1,1
+"oil leak/pressure issue",10000,10999,0,1,0,1,0,0
+"oil leak/pressure issue",11000,11999,1,0,1,0,0,0
+"oil return line issue",0,999,4,9,3,3,4,3
+"oil return line issue",1000,1999,2,3,2,3,2,2
+"oil return line issue",2000,2999,2,3,2,3,2,2
+"oil return line issue",3000,3999,4,2,4,2,2,2
+"oil return line issue",4000,4999,10,8,10,8,8,8
+"oil return line issue",5000,5999,8,6,8,6,6,6
+"oil return line issue",6000,6999,4,4,4,4,4,4
+"oil return line issue",7000,7999,1,0,1,0,0,0
+"oil return line issue",8000,8999,1,2,1,2,1,1
+"oil return line issue",10000,10999,1,2,1,2,1,1
+"pilot/in-flight noticed issue",0,999,56,21,25,2,21,2
+"pilot/in-flight noticed issue",1000,1999,18,5,14,5,5,5
+"pilot/in-flight noticed issue",2000,2999,15,2,15,2,2,2
+"pilot/in-flight noticed issue",3000,3999,21,9,21,8,9,8
+"pilot/in-flight noticed issue",4000,4999,49,21,48,21,21,21
+"pilot/in-flight noticed issue",5000,5999,84,34,84,34,34,34
+"pilot/in-flight noticed issue",6000,6999,22,22,22,22,22,22
+"pilot/in-flight noticed issue",7000,7999,19,5,19,5,5,5
+"pilot/in-flight noticed issue",8000,8999,9,3,9,3,3,3
+"pilot/in-flight noticed issue",9000,9999,8,4,8,4,4,4
+"pilot/in-flight noticed issue",10000,10999,2,3,2,3,2,2
+"pilot/in-flight noticed issue",11000,11999,4,3,4,3,3,3
+"pilot/in-flight noticed issue",12000,12999,6,2,6,2,2,2
+"pilot/in-flight noticed issue",13000,13999,1,1,1,1,1,1
+"pilot/in-flight noticed issue",14000,14999,1,0,1,0,0,0
+"pilot/in-flight noticed issue",23000,23999,1,0,0,0,0,0
+"rocker cover leak/loose/damage",0,999,467,298,177,68,298,68
+"rocker cover leak/loose/damage",1000,1999,75,43,66,42,43,42
+"rocker cover leak/loose/damage",2000,2999,110,83,104,82,83,82
+"rocker cover leak/loose/damage",3000,3999,197,166,194,164,166,164
+"rocker cover leak/loose/damage",4000,4999,371,329,371,329,329,329
+"rocker cover leak/loose/damage",5000,5999,489,461,489,460,461,460
+"rocker cover leak/loose/damage",6000,6999,219,223,219,223,219,219
+"rocker cover leak/loose/damage",7000,7999,76,88,75,88,76,75
+"rocker cover leak/loose/damage",8000,8999,46,55,44,53,46,44
+"rocker cover leak/loose/damage",9000,9999,27,52,27,51,27,27
+"rocker cover leak/loose/damage",10000,10999,23,33,23,33,23,23
+"rocker cover leak/loose/damage",11000,11999,16,27,16,27,16,16
+"rocker cover leak/loose/damage",12000,12999,16,14,16,14,14,14
+"rocker cover leak/loose/damage",13000,13999,8,6,8,6,6,6
+"rocker cover leak/loose/damage",14000,14999,1,6,1,6,1,1
+"rocker cover leak/loose/damage",15000,15999,2,1,2,1,1,1
+"rocker cover leak/loose/damage",16000,16999,1,0,0,0,0,0
+"spark plug need repair/replace",0,999,4,2,0,0,2,0
+"spark plug need repair/replace",1000,1999,2,0,2,0,0,0
+"spark plug need repair/replace",2000,2999,1,1,1,1,1,1
+"spark plug need repair/replace",3000,3999,3,2,3,2,2,2
+"spark plug need repair/replace",4000,4999,0,3,0,3,0,0
+"spark plug need repair/replace",5000,5999,2,3,2,3,2,2
+"spark plug need repair/replace",6000,6999,2,2,2,2,2,2
+"spark plug need repair/replace",7000,7999,0,1,0,1,0,0
+"spark plug need repair/replace",10000,10999,1,1,1,1,1,1

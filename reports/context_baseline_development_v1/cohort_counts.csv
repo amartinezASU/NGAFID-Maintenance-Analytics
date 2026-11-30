@@ -1,0 +1,7 @@
+maintenance_label,before_after,baseline_development_associations,common_context_eligible,excluded_from_all_comparison_arms
+cylinder compression issue,after,172,172,0
+cylinder compression issue,before,240,236,4
+engine failure/fire/time out,after,175,173,2
+engine failure/fire/time out,before,188,187,1
+oil leak/pressure issue,after,44,44,0
+oil leak/pressure issue,before,42,42,0

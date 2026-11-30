@@ -1,0 +1,5 @@
+# Dependencies for PDF reporting and the historical Word visualization builder.
+-r requirements.txt
+python-docx
+reportlab
+Pillow

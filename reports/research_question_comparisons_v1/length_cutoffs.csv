@@ -1,0 +1,16 @@
+maintenance_label,fold,short_max_rows,medium_max_rows,training_recordings,validation_recordings
+engine failure/fire/time out,1,4575.0,5860.333333333333,255,61
+engine failure/fire/time out,2,4557.666666666667,5852.0,248,68
+engine failure/fire/time out,3,4611.0,5965.0,255,61
+engine failure/fire/time out,4,4512.0,5850.0,253,63
+engine failure/fire/time out,5,4620.0,5959.0,253,63
+cylinder compression issue,1,4098.666666666666,5762.666666666666,266,64
+cylinder compression issue,2,4129.0,5690.0,262,68
+cylinder compression issue,3,4059.0,5735.0,259,71
+cylinder compression issue,4,4115.666666666667,5696.333333333333,270,60
+cylinder compression issue,5,4094.333333333333,5698.666666666667,263,67
+oil leak/pressure issue,1,5242.666666666667,5940.666666666666,50,15
+oil leak/pressure issue,2,4824.0,5837.0,53,12
+oil leak/pressure issue,3,4898.0,5892.0,55,10
+oil leak/pressure issue,4,5179.666666666666,5916.333333333333,51,14
+oil leak/pressure issue,5,5067.0,5885.333333333333,51,14

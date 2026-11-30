@@ -1,0 +1,10 @@
+maintenance_label,comparison,paired_macro_f1_change_mean,paired_macro_f1_change_sd
+engine failure/fire/time out,sensors_only minus context_only,0.13798423693458367,0.053398531342362984
+engine failure/fire/time out,sensors_plus_context minus context_only,0.13789495558433773,0.05753868442627987
+engine failure/fire/time out,sensors_plus_context minus sensors_only,-8.928135024592887e-05,0.029612796203846985
+cylinder compression issue,sensors_only minus context_only,0.10575720226975968,0.07679972125434385
+cylinder compression issue,sensors_plus_context minus context_only,0.12066592874175305,0.055900651197364884
+cylinder compression issue,sensors_plus_context minus sensors_only,0.014908726471993372,0.03189926300648594
+oil leak/pressure issue,sensors_only minus context_only,0.007862275323575663,0.13236305935568554
+oil leak/pressure issue,sensors_plus_context minus context_only,0.04721946354299296,0.1008542467441879
+oil leak/pressure issue,sensors_plus_context minus sensors_only,0.03935718821941729,0.11821809106482149

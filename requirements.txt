@@ -1,0 +1,10 @@
+# Versions used by the completed analytical runs with Python 3.13.
+numpy==2.5.4
+pandas==3.1.0
+pyarrow==26.0.0
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+dask[dataframe]==2026.8.0
+pytest==9.2.0

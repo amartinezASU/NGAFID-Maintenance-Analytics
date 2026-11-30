@@ -1,0 +1,3 @@
+flight_id,maintenance_label,before_after,target_pre_maintenance,recorded_rows,band_start_rows,band_end_rows,failed_baseline_features,reason
+15645,engine failure/fire/time out,after,0,14,0,999,E1 OilT__mean; E1 OilT__std; E1 OilT__min; E1 OilT__max; E1 OilP__mean; E1 OilP__std; E1 OilP__min; E1 OilP__max; E1 RPM__mean; E1 RPM__std; E1 RPM__min; E1 RPM__max,One or more baseline features undefined or below 90% finite coverage
+26755,cylinder compression issue,before,1,14,0,999,E1 FFlow__mean; E1 FFlow__std; E1 FFlow__min; E1 FFlow__max; E1 OilT__mean; E1 OilT__std; E1 OilT__min; E1 OilT__max; E1 OilP__mean; E1 OilP__std; E1 OilP__min; E1 OilP__max; E1 RPM__mean; E1 RPM__std; E1 RPM__min; E1 RPM__max,One or more baseline features undefined or below 90% finite coverage

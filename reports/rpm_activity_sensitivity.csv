@@ -1,0 +1,73 @@
+"maintenance_label","before_after","baseline_associations","activity_present_associations","no_positive_rpm_associations","maximum_needs_review_associations","retained_pct","baseline_median_rpm_mean","activity_present_median_rpm_mean"
+"aircraft start/external issue","before",90,67,23,0,74.44,1857.590,1887.728
+"aircraft start/external issue","after",88,76,12,0,86.36,1819.038,1881.747
+"baffle bracket loose/damage","before",35,25,10,0,71.43,1754.295,1836.497
+"baffle bracket loose/damage","after",30,27,3,0,90.00,1839.704,1863.956
+"baffle crack/damage/loose/miss","before",544,468,76,0,86.03,1829.610,1860.886
+"baffle crack/damage/loose/miss","after",482,399,83,0,82.78,1813.221,1855.109
+"baffle mount loose/damage","before",41,36,5,0,87.80,1847.106,1877.760
+"baffle mount loose/damage","after",40,30,10,0,75.00,1757.998,1864.552
+"baffle plug need repair/replace","before",464,400,64,0,86.21,1848.857,1882.755
+"baffle plug need repair/replace","after",415,356,59,0,85.78,1849.864,1878.454
+"baffle rivet loose/miss/damage","before",91,73,18,0,80.22,1791.179,1833.922
+"baffle rivet loose/miss/damage","after",85,72,13,0,84.71,1862.791,1901.766
+"baffle screw miss/loose","before",348,316,32,0,90.80,1879.238,1890.157
+"baffle screw miss/loose","after",323,277,46,0,85.76,1838.352,1867.380
+"baffle seal loose/damage","before",335,302,33,0,90.15,1838.616,1872.409
+"baffle seal loose/damage","after",307,265,42,0,86.32,1874.422,1906.749
+"baffle spring damage","before",79,65,14,0,82.28,1814.645,1859.433
+"baffle spring damage","after",74,66,8,0,89.19,1822.265,1849.320
+"baffle tie/tie rod loose or damage","before",303,261,42,0,86.14,1801.512,1845.932
+"baffle tie/tie rod loose or damage","after",215,180,35,0,83.72,1781.975,1825.703
+"cowling miss/loose/damage","before",89,77,12,0,86.52,1797.333,1830.270
+"cowling miss/loose/damage","after",77,66,11,0,85.71,1792.592,1809.385
+"cylinder compression issue","before",301,238,63,0,79.07,1760.470,1843.558
+"cylinder compression issue","after",215,175,40,0,81.40,1842.417,1903.172
+"cylinder crack/fail/need part repair","before",195,170,25,0,87.18,1788.637,1828.018
+"cylinder crack/fail/need part repair","after",163,134,29,0,82.21,1832.276,1881.392
+"cylinder exhaust valve/stuck valve issue","before",48,39,9,0,81.25,1658.666,1804.800
+"cylinder exhaust valve/stuck valve issue","after",30,26,4,0,86.67,1861.425,1881.247
+"cylinder head/exhaust gas temperature issue","before",71,64,7,0,90.14,1801.414,1839.343
+"cylinder head/exhaust gas temperature issue","after",50,45,5,0,90.00,1858.815,1891.578
+"cylinder/exhaust push rod/tube damage","before",104,85,19,0,81.73,1750.253,1869.026
+"cylinder/exhaust push rod/tube damage","after",94,79,15,0,84.04,1787.735,1826.836
+"drain line/tube damage","before",125,108,17,0,86.40,1834.124,1863.787
+"drain line/tube damage","after",61,54,7,0,88.52,1871.992,1900.626
+"engine crankcase/crankshaft/firewall near repair","before",99,80,19,0,80.81,1772.082,1854.040
+"engine crankcase/crankshaft/firewall near repair","after",57,49,8,0,85.96,1813.436,1853.588
+"engine failure/fire/time out","before",236,214,22,0,90.68,1875.930,1896.939
+"engine failure/fire/time out","after",220,192,28,0,87.27,1851.697,1891.209
+"engine idle/rpm issue","before",150,128,22,0,85.33,1834.696,1879.835
+"engine idle/rpm issue","after",127,109,18,0,85.83,1855.720,1908.522
+"engine need repair/reinstall/clean","before",146,113,33,0,77.40,1767.644,1842.425
+"engine need repair/reinstall/clean","after",144,101,43,0,70.14,1788.472,1851.235
+"engine run rough","before",310,278,32,0,89.68,1834.321,1876.691
+"engine run rough","after",211,185,26,0,87.68,1851.579,1879.310
+"engine seal/tube/bolt loose or damage","before",142,126,16,0,88.73,1857.863,1890.340
+"engine seal/tube/bolt loose or damage","after",131,115,16,0,87.79,1854.656,1886.554
+"engine/propeller overspeed or damage","before",135,117,18,0,86.67,1893.391,1912.596
+"engine/propeller overspeed or damage","after",131,119,12,0,90.84,1870.781,1892.101
+"induction damage/hardware fail","before",51,43,8,0,84.31,1805.240,1849.394
+"induction damage/hardware fail","after",50,48,2,0,96.00,1799.082,1814.271
+"intake gasket leak/damage","before",4220,3538,682,0,83.84,1822.821,1869.174
+"intake gasket leak/damage","after",3610,3074,536,0,85.15,1854.736,1890.157
+"intake tube/bolt/seal/boot loose or damage","before",552,479,73,0,86.78,1823.376,1865.826
+"intake tube/bolt/seal/boot loose or damage","after",489,422,67,0,86.30,1828.417,1865.763
+"magneto failure","before",51,39,12,0,76.47,1526.234,1793.156
+"magneto failure","after",45,38,7,0,84.44,1783.580,1821.238
+"mixture fail/need adjust","before",17,15,2,0,88.24,1645.712,1828.208
+"mixture fail/need adjust","after",15,11,4,0,73.33,1788.779,1882.738
+"oil cooler need maintenance","before",123,107,16,0,86.99,1808.412,1866.764
+"oil cooler need maintenance","after",109,92,17,0,84.40,1859.139,1883.897
+"oil dipstick/tube need repair","before",20,17,3,0,85.00,1729.906,1759.602
+"oil dipstick/tube need repair","after",20,18,2,0,90.00,1790.485,1804.388
+"oil leak/pressure issue","before",53,43,10,0,81.13,1784.463,1850.122
+"oil leak/pressure issue","after",55,45,10,0,81.82,1801.139,1903.722
+"oil return line issue","before",37,36,1,0,97.30,1822.195,1826.235
+"oil return line issue","after",39,33,6,0,84.62,1707.014,1806.363
+"pilot/in-flight noticed issue","before",316,279,37,0,88.29,1815.916,1852.608
+"pilot/in-flight noticed issue","after",135,115,20,0,85.19,1856.342,1889.662
+"rocker cover leak/loose/damage","before",2144,1832,312,0,85.45,1817.707,1862.775
+"rocker cover leak/loose/damage","after",1885,1647,238,0,87.37,1850.677,1876.057
+"spark plug need repair/replace","before",15,11,4,0,73.33,1667.293,1802.437
+"spark plug need repair/replace","after",15,13,2,0,86.67,1818.460,1838.010

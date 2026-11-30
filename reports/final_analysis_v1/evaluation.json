@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4"
+  },
+  "original_test_records": 219,
+  "rq1_test_records": 183,
+  "rq2_test_records": 183,
+  "rq2_development_records": 710,
+  "test_length_exclusions": 36,
+  "raw_test_rows": 949610,
+  "protected_inputs_unchanged": true,
+  "training_test_id_overlap": 0,
+  "raw_test_summary_reconciliation": "all 16 summaries passed for all 183 recordings",
+  "tuning_after_test": false,
+  "estimators_fitted": 39,
+  "output_sha256": {
+    "predictions.csv": "e5b2f0d8c8a5b20b69f5b9f36a76ebdd1da04b1897b8a18c4e6385fcffdd7aa3",
+    "model_summary.csv": "4f3eacd34a4e6722d5ae6e4b7d5f37c9f2c1bdfa2a5e192505477a18d2200f3f",
+    "subgroup_metrics.csv": "f1fdfc9f1a99dad7ce3dec5bf7e7d73773b98f705859ab401b772ed80f4b2d30",
+    "training_support.csv": "2760b205520d2003eee000ccdce95039b56e89ffd101ae97bdd36fd006412ae6",
+    "length_cutoffs.csv": "6b415114eebc086a3298ff5d531eaf6e8749c4795aab04f385b739005be6f91f",
+    "temporal_quality.csv": "608fa66da94fb65600de951487cb3a1d815ec5dccad39d1463b9b04b673bb727",
+    "temporal_test_features.csv": "5ab12fe5e7a0f08d8c29efdef11d668a0397b9c789ed5a214289a8843d8f8eb2",
+    "rq2_test_exclusions.csv": "447bc96d325c3e8887e1996477f066e2679469045acafd55a75b85ad313010c9",
+    "selected_model_coefficients.csv": "e30f0cc3319e1632829f950c319354c0e43ca21e11421a639378e4a2287e5a88",
+    "cohort_counts.csv": "3e0cf1eafcc8bcf1a4846c4fa5ee712c070d8e25c260f11ddc0ab743f46b6711"
+  }
+}

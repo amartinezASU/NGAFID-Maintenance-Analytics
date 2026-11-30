@@ -1,0 +1,14 @@
+Dataset attribution
+
+Yang, H. (2022). A large-scale annotated multivariate time series aviation
+maintenance dataset from the NGAFID (Version 1) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.6624956
+
+Dataset license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The original source is available at https://zenodo.org/records/6624956.
+This repository includes calculated summaries and analytical outputs derived
+from that dataset. It does not include the multi-gigabyte original download.
+The license attribution above describes the dataset; it does not assert a
+separate license for the team's original code or course report.

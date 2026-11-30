@@ -1,0 +1,8 @@
+flight_id,maintenance_label,before_after,fold,recorded_rows,OAT__mean,eligible__OAT__mean,reason
+15682,engine failure/fire/time out,after,3,29,-17.5,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+15818,engine failure/fire/time out,before,4,76,20.900000000000002,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+15930,engine failure/fire/time out,after,4,29,-18.8,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+26762,cylinder compression issue,before,4,45,7.195,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+26936,cylinder compression issue,before,2,92,11.595121951219513,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+27086,cylinder compression issue,before,5,29,17.8,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
+27280,cylinder compression issue,before,2,76,20.392537313432836,False,OAT mean undefined or below 90% finite coverage; excluded from every comparison arm
