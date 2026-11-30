@@ -39,6 +39,15 @@ retrospective development sensitivity. It did not change the selected model or
 reserved predictions. All 50 existing tests passed, and the saved final metrics
 were independently checked against the predictions.
 
+## Final report
+
+[Read the final report](docs/NGAFID_Final_Report.pdf). The GitHub-link edition
+contains 63 pages, including all 35 figures and 11 tables. Its final appendix
+links to this repository and records the exact analytical-code commit.
+The original full-code PDF is preserved separately in the submission folder.
+Because this repository is private, the instructor needs repository access
+to review its linked code and results.
+
 ## Where to start
 
 | Folder or file | Contents |
