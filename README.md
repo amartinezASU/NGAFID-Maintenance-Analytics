@@ -43,10 +43,7 @@ were independently checked against the predictions.
 
 [Read the final report](docs/Final%20Report.pdf). This is the saved 61-page PDF
 with the completed analysis, pasted figures and tables, corrected contents,
-and the link to the analytical code. It replaces the earlier report PDF.
-Word files and earlier report drafts are kept locally and excluded from Git.
-This repository is public, so the instructor and other readers can view the
-report, code, and results without a GitHub account.
+and the link to the analytical code. Word files and earlier report drafts are kept locally and excluded from Git.
 
 ## Where to start
 
